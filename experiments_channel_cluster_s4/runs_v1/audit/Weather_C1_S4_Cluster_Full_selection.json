@@ -1,0 +1,12 @@
+{
+  "dataset": "Weather",
+  "scenario": "C1",
+  "model": "S4_Cluster_Full",
+  "best_epoch": 11,
+  "best_validation_mae": 0.26946861375837866,
+  "epochs": 15,
+  "train_windows": 9174,
+  "validation_windows": 1294,
+  "parameters": 4695874,
+  "train_seconds": 82.89945850000367
+}

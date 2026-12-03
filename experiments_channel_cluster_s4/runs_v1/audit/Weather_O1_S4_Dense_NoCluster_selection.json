@@ -1,0 +1,12 @@
+{
+  "dataset": "Weather",
+  "scenario": "O1",
+  "model": "S4_Dense_NoCluster",
+  "best_epoch": 10,
+  "best_validation_mae": 0.3017685577781151,
+  "epochs": 14,
+  "train_windows": 9174,
+  "validation_windows": 1294,
+  "parameters": 4695451,
+  "train_seconds": 74.15884310001275
+}

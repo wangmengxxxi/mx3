@@ -1,0 +1,64 @@
+{
+  "B0": {
+    "input_max_error": 0.0,
+    "forecast_max_error": 0.0,
+    "repeat_prediction_max_error": 0.0,
+    "loo_max_error": 0.0,
+    "observed_fidelity": true,
+    "no_peer_fallback": true
+  },
+  "B1": {
+    "input_max_error": 0.0,
+    "forecast_max_error": 0.0,
+    "repeat_prediction_max_error": 0.0,
+    "loo_max_error": 0.0,
+    "observed_fidelity": true,
+    "no_peer_fallback": true
+  },
+  "S3_Base": {
+    "input_max_error": 0.0,
+    "forecast_max_error": 0.0,
+    "repeat_prediction_max_error": 0.0,
+    "loo_max_error": 0.0,
+    "observed_fidelity": true,
+    "no_peer_fallback": true
+  },
+  "S4_Dense_NoCluster": {
+    "input_max_error": 0.0,
+    "forecast_max_error": 0.0,
+    "repeat_prediction_max_error": 0.0,
+    "loo_max_error": 0.0,
+    "observed_fidelity": true,
+    "no_peer_fallback": true
+  },
+  "S4_Cluster_Full": {
+    "input_max_error": 0.0,
+    "forecast_max_error": 0.0,
+    "repeat_prediction_max_error": 0.0,
+    "loo_max_error": 0.0,
+    "observed_fidelity": true,
+    "no_peer_fallback": true
+  },
+  "cross_origin_isolation": {
+    "B0": {
+      "other_origins_max_error": 0.0,
+      "byte_equal": true
+    },
+    "B1": {
+      "other_origins_max_error": 0.0,
+      "byte_equal": true
+    },
+    "S3_Base": {
+      "other_origins_max_error": 0.0,
+      "byte_equal": true
+    },
+    "S4_Dense_NoCluster": {
+      "other_origins_max_error": 0.0,
+      "byte_equal": true
+    },
+    "S4_Cluster_Full": {
+      "other_origins_max_error": 0.0,
+      "byte_equal": true
+    }
+  }
+}

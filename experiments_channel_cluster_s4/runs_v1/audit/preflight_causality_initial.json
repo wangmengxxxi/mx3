@@ -1,0 +1,775 @@
+{
+  "cpu": {
+    "7": {
+      "96": {
+        "B0": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "B1": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "S3_Base": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "S4_Dense_NoCluster": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "S4_Cluster_Full": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        }
+      },
+      "179": {
+        "B0": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "B1": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "S3_Base": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "S4_Dense_NoCluster": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "S4_Cluster_Full": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        }
+      },
+      "281": {
+        "B0": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "B1": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "S3_Base": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "S4_Dense_NoCluster": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "S4_Cluster_Full": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        }
+      }
+    },
+    "11": {
+      "96": {
+        "B0": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "B1": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "S3_Base": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "S4_Dense_NoCluster": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "S4_Cluster_Full": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        }
+      },
+      "179": {
+        "B0": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "B1": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "S3_Base": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "S4_Dense_NoCluster": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "S4_Cluster_Full": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        }
+      },
+      "281": {
+        "B0": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "B1": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "S3_Base": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "S4_Dense_NoCluster": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "S4_Cluster_Full": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        }
+      }
+    },
+    "21": {
+      "96": {
+        "B0": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "B1": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "S3_Base": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "S4_Dense_NoCluster": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "S4_Cluster_Full": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        }
+      },
+      "179": {
+        "B0": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "B1": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "S3_Base": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "S4_Dense_NoCluster": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "S4_Cluster_Full": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        }
+      },
+      "281": {
+        "B0": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "B1": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "S3_Base": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "S4_Dense_NoCluster": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "S4_Cluster_Full": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        }
+      }
+    }
+  },
+  "cuda": {
+    "7": {
+      "96": {
+        "B0": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "B1": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "S3_Base": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "S4_Dense_NoCluster": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "S4_Cluster_Full": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        }
+      },
+      "179": {
+        "B0": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "B1": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "S3_Base": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "S4_Dense_NoCluster": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "S4_Cluster_Full": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        }
+      },
+      "281": {
+        "B0": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "B1": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "S3_Base": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "S4_Dense_NoCluster": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "S4_Cluster_Full": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        }
+      }
+    },
+    "11": {
+      "96": {
+        "B0": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "B1": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "S3_Base": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "S4_Dense_NoCluster": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "S4_Cluster_Full": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        }
+      },
+      "179": {
+        "B0": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "B1": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "S3_Base": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "S4_Dense_NoCluster": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "S4_Cluster_Full": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        }
+      },
+      "281": {
+        "B0": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "B1": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "S3_Base": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "S4_Dense_NoCluster": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "S4_Cluster_Full": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        }
+      }
+    },
+    "21": {
+      "96": {
+        "B0": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "B1": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "S3_Base": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "S4_Dense_NoCluster": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "S4_Cluster_Full": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        }
+      },
+      "179": {
+        "B0": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "B1": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "S3_Base": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "S4_Dense_NoCluster": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "S4_Cluster_Full": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        }
+      },
+      "281": {
+        "B0": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "B1": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "S3_Base": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "S4_Dense_NoCluster": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        },
+        "S4_Cluster_Full": {
+          "input_max_error": 0.0,
+          "forecast_max_error": 0.0,
+          "repeat_prediction_max_error": 0.0,
+          "loo_max_error": 0.0,
+          "observed_fidelity": true,
+          "no_peer_fallback": true
+        }
+      }
+    }
+  },
+  "augmentation_and_stream_boundary": "passed"
+}

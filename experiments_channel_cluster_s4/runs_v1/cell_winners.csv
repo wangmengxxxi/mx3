@@ -1,0 +1,13 @@
+dataset,scenario,best_mse_model
+AQShunyi,C1,S4_Dense_NoCluster
+AQShunyi,O1,S4_Cluster_Full
+AQShunyi,O2,S4_Cluster_Full
+ETTh1,C1,S4_Cluster_Full
+ETTh1,O1,S4_Cluster_Full
+ETTh1,O2,S4_Cluster_Full
+ETTh2,C1,S4_Cluster_Full
+ETTh2,O1,S3_Base
+ETTh2,O2,S3_Base
+Weather,C1,S4_Cluster_Full
+Weather,O1,S3_Base
+Weather,O2,S4_Cluster_Full

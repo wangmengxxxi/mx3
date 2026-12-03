@@ -1,0 +1,20 @@
+{
+  "complete": true,
+  "scored_models": 60,
+  "valid_scored_cells": 12,
+  "invalidated_prior_cells": 6,
+  "literal_single_test_pass": false,
+  "all_trained_future_and_cross_origin_errors_zero": true,
+  "locked_checkpoints_unchanged": 33,
+  "protected_files_unchanged": 1294,
+  "core_source_hashes_match": true,
+  "all_origins_and_point_weighted_metrics_verified": true,
+  "sources": {
+    "audit_outputs.py": "d814ea5fa561318bc9cd970c178b3b0742a40df164fe1b47ea66d41af04b68b8",
+    "channel_cluster_collab.py": "5e215719ac5c462bdee5d22b34140e6f530e1ed0df2231376cef4a0e67cf890b",
+    "export_report.py": "bbfa84bc11834ee967d23c4bfae16f6b1f0a7db659ba489d962904470b17c9a6",
+    "protocol.py": "30973b2d321952808dc1219b2fe07cb79c0733608086972007d23c67208506cd",
+    "run_experiment.py": "3477ac00fef86449bf64c1141c67fb5911143722a8dc2748550f2f55e9dc06da",
+    "test_s4_causality.py": "8bd6519fd80147d8f964982d697388f85d98adfc58537f9662d40ff514e4701f"
+  }
+}

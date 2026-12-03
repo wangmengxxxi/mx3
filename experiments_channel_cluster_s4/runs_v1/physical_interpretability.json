@@ -1,0 +1,99 @@
+[
+  {
+    "dataset": "ETTh1",
+    "scenario": "O2",
+    "within_family_overlap": 0.3420586911043672,
+    "all_pair_overlap": 0.17334495125091326,
+    "margin": 0.16871373985345395,
+    "passes": true,
+    "matched_families": [
+      [
+        "HUFL",
+        "MUFL",
+        "LUFL"
+      ],
+      [
+        "HULL",
+        "MULL",
+        "LULL"
+      ]
+    ],
+    "pairs": 6
+  },
+  {
+    "dataset": "ETTh2",
+    "scenario": "O2",
+    "within_family_overlap": 0.369149143073624,
+    "all_pair_overlap": 0.3653229684204533,
+    "margin": 0.0038261746531706997,
+    "passes": false,
+    "matched_families": [
+      [
+        "HUFL",
+        "MUFL",
+        "LUFL"
+      ],
+      [
+        "HULL",
+        "MULL",
+        "LULL"
+      ]
+    ],
+    "pairs": 6
+  },
+  {
+    "dataset": "AQShunyi",
+    "scenario": "O2",
+    "within_family_overlap": 0.5837428427124425,
+    "all_pair_overlap": 0.32526425615419263,
+    "margin": 0.25847858655824985,
+    "passes": true,
+    "matched_families": [
+      [
+        "PM2.5",
+        "PM10"
+      ],
+      [
+        "SO2",
+        "NO2",
+        "CO",
+        "O3"
+      ],
+      [
+        "TEMP",
+        "DEWP"
+      ]
+    ],
+    "pairs": 8
+  },
+  {
+    "dataset": "Weather",
+    "scenario": "O2",
+    "within_family_overlap": 0.9549457816232799,
+    "all_pair_overlap": 0.2283983529446552,
+    "margin": 0.7265474286786248,
+    "passes": true,
+    "matched_families": [
+      [
+        "T (degC)",
+        "Tpot (K)",
+        "Tlog (degC)"
+      ],
+      [
+        "VPact (mbar)",
+        "sh (g/kg)",
+        "H2OC (mmol/mol)"
+      ],
+      [
+        "SWDR (W/m�)",
+        "PAR (�mol/m�/s)",
+        "max. PAR (�mol/m�/s)"
+      ],
+      [
+        "wv (m/s)",
+        "max. wv (m/s)"
+      ]
+    ],
+    "pairs": 10
+  }
+]

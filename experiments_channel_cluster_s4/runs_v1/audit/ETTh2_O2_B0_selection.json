@@ -1,0 +1,12 @@
+{
+  "dataset": "ETTh2",
+  "scenario": "O2",
+  "model": "B0",
+  "best_epoch": 7,
+  "best_validation_mae": 0.5562941700674789,
+  "epochs": 11,
+  "train_windows": 6002,
+  "validation_windows": 824,
+  "parameters": 4681183,
+  "train_seconds": 14.894426900020335
+}

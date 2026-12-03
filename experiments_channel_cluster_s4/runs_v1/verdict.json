@@ -1,0 +1,16 @@
+{
+  "verdict": "B. 未达预期，继续更换",
+  "criteria": {
+    "outage_overall_gain_ge_5pct": false,
+    "outage_fault_gain_ge_10pct": false,
+    "outage_gain_ci_positive": false,
+    "cluster_gain_ci_positive": false,
+    "c1_each_cell_regression_le_1pct": false,
+    "physical_margin_passes_ge_3_of_4": true,
+    "literal_single_test_pass": false
+  },
+  "performance_and_interpretability_pass": false,
+  "long_outage_gain": -0.005927896090103177,
+  "fault_gain": 0.006619181185474901,
+  "cluster_gain": -0.0002971682371366857
+}

@@ -1,0 +1,6 @@
+{
+  "paired_identical_models_exact_zero": true,
+  "constant_error_exact": true,
+  "trimmed_block_exact_length": true,
+  "replicates": 2000
+}

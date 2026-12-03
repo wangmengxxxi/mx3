@@ -1,0 +1,84 @@
+{
+  "seed": 2021,
+  "L": 96,
+  "H": 96,
+  "width": 512,
+  "epochs": 15,
+  "patience": 4,
+  "batch_size": 64,
+  "split": "7:1:2",
+  "stride_hourly": 2,
+  "stride_weather": 4,
+  "bootstrap_replicates": 2000,
+  "bootstrap_block_steps": 384,
+  "threshold_total_gain": 0.05,
+  "threshold_fault_gain": 0.1,
+  "threshold_c1_regression": 0.01,
+  "threshold_cluster_physical_margin": 0.05,
+  "aggregate": "equal-cell mean relative MSE reduction",
+  "significance": "aggregate 95% block-bootstrap lower bound > 0 for S4/S3 and S4/Dense",
+  "physical": "O2 U: predefined within-family overlap minus all-pair overlap > .05 in >=3/4 datasets",
+  "physical_families": {
+    "ETTh1": [
+      [
+        "HUFL",
+        "MUFL",
+        "LUFL"
+      ],
+      [
+        "HULL",
+        "MULL",
+        "LULL"
+      ]
+    ],
+    "ETTh2": [
+      [
+        "HUFL",
+        "MUFL",
+        "LUFL"
+      ],
+      [
+        "HULL",
+        "MULL",
+        "LULL"
+      ]
+    ],
+    "AQShunyi": [
+      [
+        "PM2.5",
+        "PM10"
+      ],
+      [
+        "SO2",
+        "NO2",
+        "CO",
+        "O3"
+      ],
+      [
+        "TEMP",
+        "DEWP"
+      ]
+    ],
+    "Weather": [
+      [
+        "T (degC)",
+        "Tpot (K)",
+        "Tlog (degC)"
+      ],
+      [
+        "VPact (mbar)",
+        "sh (g/kg)",
+        "H2OC (mmol/mol)"
+      ],
+      [
+        "SWDR",
+        "PAR",
+        "max. PAR"
+      ],
+      [
+        "wv (m/s)",
+        "max. wv (m/s)"
+      ]
+    ]
+  }
+}

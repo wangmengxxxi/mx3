@@ -1,0 +1,12 @@
+{
+  "dataset": "AQShunyi",
+  "scenario": "O1",
+  "model": "S4_Cluster_Full",
+  "best_epoch": 10,
+  "best_validation_mae": 0.5929875359809117,
+  "epochs": 14,
+  "train_windows": 12177,
+  "validation_windows": 1706,
+  "parameters": 4688932,
+  "train_seconds": 85.20229750001454
+}

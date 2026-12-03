@@ -1,0 +1,12 @@
+{
+  "dataset": "ETTh1",
+  "scenario": "O1",
+  "model": "S3_Base",
+  "best_epoch": 10,
+  "best_validation_mae": 0.4108282434019952,
+  "epochs": 14,
+  "train_windows": 6002,
+  "validation_windows": 824,
+  "parameters": 4681183,
+  "train_seconds": 25.143742600019323
+}

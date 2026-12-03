@@ -1,0 +1,5 @@
+{
+  "torch": "2.11.0+cu128",
+  "gpu": "NVIDIA GeForce RTX 5060",
+  "git_head": "9f1cb3436d26ed535ebcdb975c6c487b2dd5f0ec"
+}

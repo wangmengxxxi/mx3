@@ -1,0 +1,12 @@
+{
+  "dataset": "ETTh2",
+  "scenario": "O2",
+  "model": "S4_Cluster_Full",
+  "best_epoch": 1,
+  "best_validation_mae": 0.4830522365279072,
+  "epochs": 5,
+  "train_windows": 6002,
+  "validation_windows": 824,
+  "parameters": 4686136,
+  "train_seconds": 14.432608500006609
+}

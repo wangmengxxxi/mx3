@@ -1,0 +1,13 @@
+{
+  "status": "complete",
+  "valid_test_passes": 1,
+  "invalidated_test_passes": 0,
+  "models": [
+    "B0",
+    "B1",
+    "S3_Base",
+    "S4_Dense_NoCluster",
+    "S4_Cluster_Full"
+  ],
+  "origins": 2612
+}
