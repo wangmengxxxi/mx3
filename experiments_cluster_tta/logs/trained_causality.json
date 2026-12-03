@@ -1,0 +1,66 @@
+{
+  "passed": true,
+  "cells": [
+    {
+      "dataset": "ETTh1",
+      "scenario": "C1",
+      "origin": 16551,
+      "trained_backbone": true,
+      "output_max_abs_difference": 0.0,
+      "online_parameters_bitwise_equal": true,
+      "zero_init_equals_base": true,
+      "updates": 3
+    },
+    {
+      "dataset": "ETTh1",
+      "scenario": "C2",
+      "origin": 16549,
+      "trained_backbone": true,
+      "output_max_abs_difference": 0.0,
+      "online_parameters_bitwise_equal": true,
+      "zero_init_equals_base": true,
+      "updates": 3
+    },
+    {
+      "dataset": "Weather",
+      "scenario": "C1",
+      "origin": 47460,
+      "trained_backbone": true,
+      "output_max_abs_difference": 0.0,
+      "online_parameters_bitwise_equal": true,
+      "zero_init_equals_base": true,
+      "updates": 3
+    },
+    {
+      "dataset": "Weather",
+      "scenario": "C2",
+      "origin": 51999,
+      "trained_backbone": true,
+      "output_max_abs_difference": 0.0,
+      "online_parameters_bitwise_equal": true,
+      "zero_init_equals_base": true,
+      "updates": 3
+    },
+    {
+      "dataset": "AQShunyi",
+      "scenario": "C1",
+      "origin": 32706,
+      "trained_backbone": true,
+      "output_max_abs_difference": 0.0,
+      "online_parameters_bitwise_equal": true,
+      "zero_init_equals_base": true,
+      "updates": 3
+    },
+    {
+      "dataset": "AQShunyi",
+      "scenario": "C2",
+      "origin": 32230,
+      "trained_backbone": true,
+      "output_max_abs_difference": 0.0,
+      "online_parameters_bitwise_equal": true,
+      "zero_init_equals_base": true,
+      "updates": 3
+    }
+  ],
+  "metric_reaggregation": true
+}

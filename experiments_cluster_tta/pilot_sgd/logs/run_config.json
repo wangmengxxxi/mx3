@@ -1,0 +1,18 @@
+{
+  "args": {
+    "epochs": 20,
+    "patience": 5,
+    "width": 128,
+    "batch_size": 64,
+    "train_stride": 8,
+    "val_stride": 24,
+    "test_stride": 8,
+    "tta_lr": 0.001
+  },
+  "seed": 2021,
+  "torch": "2.11.0+cu128",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 5060",
+  "started_utc": "2026-12-03T08:54:17.284563+00:00",
+  "protocol": "persistent-stream-v1"
+}

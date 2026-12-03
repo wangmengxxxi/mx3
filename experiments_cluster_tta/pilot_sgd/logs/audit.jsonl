@@ -1,0 +1,9 @@
+{"dataset": "ETTh1", "scenario": "C1", "model": "TTA_Naive_K1", "updates": 53, "feedback_samples": 212, "max_target_end_minus_t": 0, "partial_samples": 53, "valid_points": 115752, "backbone_has_grad": true}
+{"dataset": "ETTh1", "scenario": "C1", "model": "TTA_Robust_K1", "updates": 53, "feedback_samples": 212, "max_target_end_minus_t": 0, "partial_samples": 53, "valid_points": 71874, "backbone_has_grad": true}
+{"dataset": "ETTh1", "scenario": "C1", "model": "TTA_Cluster_Full", "updates": 53, "feedback_samples": 212, "max_target_end_minus_t": 0, "partial_samples": 53, "valid_points": 71874, "backbone_has_grad": true}
+{"dataset": "ETTh1", "scenario": "C2", "model": "TTA_Naive_K1", "updates": 53, "feedback_samples": 212, "max_target_end_minus_t": 0, "partial_samples": 53, "valid_points": 115752, "backbone_has_grad": true}
+{"dataset": "ETTh1", "scenario": "C2", "model": "TTA_Robust_K1", "updates": 53, "feedback_samples": 212, "max_target_end_minus_t": 0, "partial_samples": 53, "valid_points": 84828, "backbone_has_grad": true}
+{"dataset": "ETTh1", "scenario": "C2", "model": "TTA_Cluster_Full", "updates": 53, "feedback_samples": 212, "max_target_end_minus_t": 0, "partial_samples": 53, "valid_points": 84828, "backbone_has_grad": true}
+{"dataset": "Weather", "scenario": "C1", "model": "TTA_Naive_K1", "updates": 164, "feedback_samples": 656, "max_target_end_minus_t": 0, "partial_samples": 164, "valid_points": 1074528, "backbone_has_grad": true}
+{"dataset": "Weather", "scenario": "C1", "model": "TTA_Robust_K1", "updates": 164, "feedback_samples": 656, "max_target_end_minus_t": 0, "partial_samples": 164, "valid_points": 634858, "backbone_has_grad": true}
+{"dataset": "Weather", "scenario": "C1", "model": "TTA_Cluster_Full", "updates": 164, "feedback_samples": 656, "max_target_end_minus_t": 0, "partial_samples": 164, "valid_points": 634858, "backbone_has_grad": true}

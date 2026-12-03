@@ -1,0 +1,177 @@
+{
+  "binding": "Raw records bound by the fixed run loop order; original data.jsonl preserved.",
+  "records": [
+    {
+      "train_end": 10452,
+      "val_end": 13936,
+      "columns": [
+        "HUFL",
+        "HULL",
+        "MUFL",
+        "MULL",
+        "LUFL",
+        "LULL",
+        "OT"
+      ],
+      "outage": [
+        5,
+        4
+      ],
+      "source_sha256": "aaf53becad03ad8a7e93cf96452244f423480df960d769e12d66d4a5c570ddb0",
+      "native_missing": 0,
+      "dataset": "ETTh1",
+      "scenario": "C1"
+    },
+    {
+      "train_end": 10452,
+      "val_end": 13936,
+      "columns": [
+        "HUFL",
+        "HULL",
+        "MUFL",
+        "MULL",
+        "LUFL",
+        "LULL",
+        "OT"
+      ],
+      "outage": [
+        5,
+        4
+      ],
+      "source_sha256": "aaf53becad03ad8a7e93cf96452244f423480df960d769e12d66d4a5c570ddb0",
+      "native_missing": 0,
+      "dataset": "ETTh1",
+      "scenario": "C2"
+    },
+    {
+      "train_end": 36886,
+      "val_end": 42156,
+      "columns": [
+        "p (mbar)",
+        "T (degC)",
+        "Tpot (K)",
+        "Tdew (degC)",
+        "rh (%)",
+        "VPmax (mbar)",
+        "VPact (mbar)",
+        "VPdef (mbar)",
+        "sh (g/kg)",
+        "H2OC (mmol/mol)",
+        "rho (g/m**3)",
+        "wv (m/s)",
+        "max. wv (m/s)",
+        "wd (deg)",
+        "rain (mm)",
+        "raining (s)",
+        "SWDR (W/m\ufffd)",
+        "PAR (\ufffdmol/m\ufffd/s)",
+        "max. PAR (\ufffdmol/m\ufffd/s)",
+        "Tlog (degC)",
+        "OT"
+      ],
+      "outage": [
+        12,
+        20,
+        13,
+        8,
+        16,
+        17
+      ],
+      "source_sha256": "34ee981d07313e51da2a50bb600072c8ae4a69cb4b0651f4cb93a069d7a2ba63",
+      "native_missing": 0,
+      "dataset": "Weather",
+      "scenario": "C1"
+    },
+    {
+      "train_end": 36886,
+      "val_end": 42156,
+      "columns": [
+        "p (mbar)",
+        "T (degC)",
+        "Tpot (K)",
+        "Tdew (degC)",
+        "rh (%)",
+        "VPmax (mbar)",
+        "VPact (mbar)",
+        "VPdef (mbar)",
+        "sh (g/kg)",
+        "H2OC (mmol/mol)",
+        "rho (g/m**3)",
+        "wv (m/s)",
+        "max. wv (m/s)",
+        "wd (deg)",
+        "rain (mm)",
+        "raining (s)",
+        "SWDR (W/m\ufffd)",
+        "PAR (\ufffdmol/m\ufffd/s)",
+        "max. PAR (\ufffdmol/m\ufffd/s)",
+        "Tlog (degC)",
+        "OT"
+      ],
+      "outage": [
+        12,
+        20,
+        13,
+        8,
+        16,
+        17
+      ],
+      "source_sha256": "34ee981d07313e51da2a50bb600072c8ae4a69cb4b0651f4cb93a069d7a2ba63",
+      "native_missing": 0,
+      "dataset": "Weather",
+      "scenario": "C2"
+    },
+    {
+      "train_end": 21038,
+      "val_end": 28051,
+      "columns": [
+        "PM2.5",
+        "PM10",
+        "SO2",
+        "NO2",
+        "CO",
+        "O3",
+        "TEMP",
+        "PRES",
+        "DEWP",
+        "RAIN",
+        "WSPM"
+      ],
+      "outage": [
+        6,
+        7,
+        5
+      ],
+      "source_sha256": "73c8a9b3fea4caa87f48e845280f68c6c0f9aa71e9004fd1cf98e52bf132efee",
+      "native_missing": 8040,
+      "dataset": "AQShunyi",
+      "scenario": "C1"
+    },
+    {
+      "train_end": 21038,
+      "val_end": 28051,
+      "columns": [
+        "PM2.5",
+        "PM10",
+        "SO2",
+        "NO2",
+        "CO",
+        "O3",
+        "TEMP",
+        "PRES",
+        "DEWP",
+        "RAIN",
+        "WSPM"
+      ],
+      "outage": [
+        6,
+        7,
+        5
+      ],
+      "source_sha256": "73c8a9b3fea4caa87f48e845280f68c6c0f9aa71e9004fd1cf98e52bf132efee",
+      "native_missing": 8040,
+      "dataset": "AQShunyi",
+      "scenario": "C2"
+    }
+  ]
+}
