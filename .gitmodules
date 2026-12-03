@@ -1,0 +1,3 @@
+[submodule "code/DUET"]
+	path = code/DUET
+	url = https://github.com/decisionintelligence/DUET.git
