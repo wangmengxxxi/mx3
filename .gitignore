@@ -22,6 +22,8 @@ datasets/raw_csv/*.csv
 *.mmdb
 *.dat
 *.db
+# 实验产出仅排除 runs/（临时日志与权重缓存）；experiments_mvp/ 下其余内容必须入库
+/experiments_mvp/runs/
 
 # 下载残留与压缩包
 *.zip
@@ -54,3 +56,10 @@ code/references/
 方向检索/read_notes.json
 **/papernotes_read.txt
 **/papernotes_matches.*
+
+# 实验产出白名单：论文级配图（含矢量 PDF）、原始指标表、关键训练日志、汇总报告必须入库
+!experiments_mvp/figures/*.png
+!experiments_mvp/figures/*.pdf
+!experiments_mvp/tables/*.csv
+!experiments_mvp/logs/*
+!experiments_mvp/*.md
