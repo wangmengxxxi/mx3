@@ -112,15 +112,18 @@ def uniform(origins, length, channels, stream):
     return ((key & 0xFFFFFF).float() / 2**24).view(-1, length, channels)
 
 
+def s1_impulses(origins, length, channels, sigma):
+    draw = uniform(origins, length, channels, 2)
+    return ((draw < .04).float() - (draw >= .96).float()) * (4 * sigma)
+
+
 def corrupt(history, origins, scenario, phase, outage, sigma):
     """Input-only transform with no target argument. History is in train-scale units."""
     mask = torch.isfinite(history)
     observed = torch.where(mask, history, 0.0)
     if scenario == "S1":
         missing = uniform(origins, *history.shape[1:], 1) < .30
-        spike_draw = uniform(origins, *history.shape[1:], 2)
-        impulse = ((spike_draw < .025).float() - (spike_draw >= .975).float()) * (4 * sigma)
-        observed = observed + impulse
+        observed = observed + s1_impulses(origins, *history.shape[1:], sigma)
         mask = mask & ~missing
     elif scenario == "S2":
         random_missing = uniform(origins, *history.shape[1:], 3) < .10

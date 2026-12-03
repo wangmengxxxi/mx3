@@ -11,9 +11,10 @@ from .linear_extractor_cluster import Linear_extractor_cluster, SparseDispatcher
 
 @dataclass
 class History:
-    observed: torch.Tensor
     valid: torch.Tensor
     completeness: torch.Tensor
+    tail_completeness: torch.Tensor
+    level_diff: torch.Tensor
     anomaly: torch.Tensor
     center: torch.Tensor
     scale: torch.Tensor
@@ -21,7 +22,7 @@ class History:
     spectral_input: torch.Tensor
 
 
-def screen_spikes(x, mask, width=16, threshold=5.0):
+def screen_spikes(x, mask, width=16, threshold=3.0):
     """Compare each observed point with the preceding observed points."""
     previous = F.pad(x.masked_fill(~mask, torch.nan), (0, 0, width, 0), value=torch.nan)
     previous = previous.unfold(1, width, 1)[:, :-1].contiguous()
@@ -33,38 +34,42 @@ def screen_spikes(x, mask, width=16, threshold=5.0):
     return mask & ~spikes, spikes
 
 
+def forward_fill(values, valid):
+    """Carry the latest valid value forward, starting at zero."""
+    times = torch.arange(values.shape[1], device=values.device)[None, :, None]
+    last = torch.where(valid, times, 0).cummax(dim=1).values
+    return values.masked_fill(~valid, 0.0).gather(1, last)
+
+
 def prepare_history(x, mask, screen=True):
-    """Gather parameter-free statistics once for each observed history."""
+    """Use one set of valid-point statistics at each forecast origin."""
     if screen:
         valid, spikes = screen_spikes(x, mask)
     else:
         valid, spikes = mask, torch.zeros_like(mask)
 
     raw = x.masked_fill(~valid, 0.0)
-    count = valid.cumsum(dim=1, dtype=x.dtype)
-    center = raw.cumsum(1) / count.clamp_min(1.0)
-    variance = raw.square().cumsum(1) / count.clamp_min(1.0) - center.square()
-    scale = torch.where(count > 0, (variance.clamp_min(0.0) + 1e-5).sqrt(), 1.0)
-    standardized = ((raw - center) / scale).masked_fill(~valid, 0.0)
-    # Forward-fill the screened history for the original FFT mask.
-    times = torch.arange(x.shape[1], device=x.device)[None, :, None]
-    last = torch.where(valid, times, 0).cummax(dim=1).values
-    spectral_input = raw.gather(1, last)
+    count = valid.sum(dim=1, keepdim=True)
+    center = raw.sum(dim=1, keepdim=True) / count.clamp_min(1)
+    squared = (raw - center).square().masked_fill(~valid, 0.0)
+    variance = squared.sum(dim=1, keepdim=True) / count.clamp_min(1)
+    scale = torch.where(count > 0, (variance + 1e-5).sqrt(), 1.0)
+    standardized = forward_fill((raw - center) / scale, valid)
+    spectral_input = forward_fill(raw, valid)
+
+    tail = valid[:, -24:]
+    half = x.shape[1] // 2
+    early_count = valid[:, :half].sum(dim=1)
+    tail_count = tail.sum(dim=1)
+    mean_early = raw[:, :half].sum(dim=1) / early_count.clamp_min(1)
+    mean_tail = raw[:, -24:].sum(dim=1) / tail_count.clamp_min(1)
+    level_diff = (mean_tail - mean_early) / scale.squeeze(1)
+    level_diff = level_diff.masked_fill((tail_count == 0) | (early_count == 0), 0.0)
     completeness = valid.float().mean(dim=1)
+    tail_completeness = tail.float().mean(dim=1)
     anomaly = spikes.sum(dim=1) / mask.sum(dim=1).clamp_min(1)
-    return History(raw, valid, completeness, anomaly, center[:, -1:], scale[:, -1:],
-                   standardized, spectral_input)
-
-
-def causal_decomposition(x, valid, kernel):
-    """Masked trailing mean and residual, both in [batch, time, channel] order."""
-    sums = x.cumsum(1)
-    counts = valid.cumsum(1, dtype=x.dtype)
-    if kernel < x.shape[1]:
-        sums = sums - F.pad(sums[:, :-kernel], (0, 0, kernel, 0))
-        counts = counts - F.pad(counts[:, :-kernel], (0, 0, kernel, 0))
-    trend = sums / counts.clamp_min(1.0)
-    return (x - trend).masked_fill(~valid, 0.0), trend
+    return History(valid, completeness, tail_completeness, level_diff, anomaly, center,
+                   scale, standardized, spectral_input)
 
 
 class MaskRevIN(nn.Module):
@@ -74,14 +79,14 @@ class MaskRevIN(nn.Module):
         self.affine_bias = nn.Parameter(torch.zeros(channels))
 
     def forward(self, history):
-        affine = history.standardized * self.affine_weight + self.affine_bias
-        return affine.masked_fill(~history.valid, 0.0)
+        return history.standardized * self.affine_weight + self.affine_bias
 
-    def denormalize(self, prediction, history):
+    def denormalize(self, prediction, history, delta_center=0.0):
         weight = self.affine_weight
         safe_weight = torch.where(weight.abs() >= 1e-5, weight,
                                   torch.where(weight >= 0, 1e-5, -1e-5))
-        return (prediction - self.affine_bias) / safe_weight * history.scale + history.center
+        center = history.center + delta_center
+        return (prediction - self.affine_bias) / safe_weight * history.scale + center
 
 
 def channel_batch(x):
@@ -94,21 +99,18 @@ class RobustTemporalCluster(Linear_extractor_cluster):
     def __init__(self, config):
         super().__init__(config)
         self.revin = MaskRevIN(config.enc_in)
-        self.kernel = config.moving_avg
 
     def route(self, history):
-        return self.gate(channel_batch(history.observed))
+        return self.gate(channel_batch(self.revin(history)))
 
     def forward(self, history):
-        gates, load = self.noisy_top_k_gating(channel_batch(history.observed), self.training)
+        normalized = channel_batch(self.revin(history))
+        gates, load = self.noisy_top_k_gating(normalized, self.training)
         balance = self.cv_squared(gates.sum(0)) + self.cv_squared(load)
-        seasonal, trend = causal_decomposition(self.revin(history), history.valid, self.kernel)
-        components = torch.cat((channel_batch(seasonal), channel_batch(trend)), dim=2)
         dispatcher = SparseDispatcher(self.num_experts, gates)
-        expert_outputs = []
-        for expert, inputs in zip(self.experts, dispatcher.dispatch(components)):
-            seasonal_values, trend_values = inputs.unbind(dim=-1)
-            feature = expert.Linear_Seasonal(seasonal_values) + expert.Linear_Trend(trend_values)
-            expert_outputs.append(feature.unsqueeze(-1))
+        expert_outputs = [
+            expert(inputs)
+            for expert, inputs in zip(self.experts, dispatcher.dispatch(normalized), strict=True)
+        ]
         mixed = dispatcher.combine(expert_outputs)
         return mixed.view(*history.completeness.shape, -1), balance

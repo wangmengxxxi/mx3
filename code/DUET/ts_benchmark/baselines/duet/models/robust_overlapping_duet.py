@@ -6,7 +6,11 @@ import torch
 from torch.nn import functional as F
 
 from .duet_model import DUETModel
-from ..layers.overlapping_channels import OverlappingChannels
+from ..layers.overlapping_channels import (
+    ChannelAffinityAttention,
+    OverlappingChannels,
+    channel_affinity,
+)
 from ..layers.robust_temporal import RobustTemporalCluster
 
 
@@ -16,6 +20,7 @@ class Forecast:
     penalty: torch.Tensor
     temporal: torch.Tensor
     membership: torch.Tensor | None
+    delta_center: torch.Tensor | None
 
 
 class RobustOverlappingDUET(DUETModel):
@@ -27,29 +32,39 @@ class RobustOverlappingDUET(DUETModel):
         self.recovery = None
         if channel_mode != "original":
             self.recovery = OverlappingChannels(config.enc_in, config.d_model, mode=channel_mode)
-            del self.Channel_transformer
-            del self.mask_generator
+            for layer in self.Channel_transformer.attn_layers:
+                layer.attention.inner_attention = ChannelAffinityAttention(
+                    attention_dropout=config.dropout, output_attention=config.output_attention
+                )
 
     def forward(self, history):
         temporal, penalty = self.cluster(history)
         membership = None
+        delta_center = None
         feature = temporal
         if self.recovery is not None:
-            feature, regularization, membership = self.recovery(temporal, history)
-            penalty = penalty + regularization
+            recovery = self.recovery(temporal, history)
+            membership = recovery.membership
+            delta_center = recovery.delta_center
+            penalty = penalty + recovery.regularization
+            mask = channel_affinity(membership, recovery.write_reliability)
+            feature, _ = self.Channel_transformer(recovery.temporal, attn_mask=mask)
         elif self.n_vars > 1:
             mask = self.mask_generator(history.spectral_input.transpose(1, 2))
             feature, _ = self.Channel_transformer(temporal, attn_mask=mask)
         prediction = self.linear_head(feature).transpose(1, 2)
-        return Forecast(self.cluster.revin.denormalize(prediction, history), penalty,
-                        temporal, membership)
+        offset = delta_center if delta_center is not None else 0.0
+        prediction = self.cluster.revin.denormalize(prediction, history, offset)
+        return Forecast(prediction, penalty, temporal, membership, delta_center)
 
-    def alignment_loss(self, mode, student, corrupt, clean, temperature=1.0):
+    def alignment_loss(self, mode, student, corrupt, clean, temperature=2.0):
         if mode == "route":
             with torch.no_grad():
                 teacher_prob = (self.cluster.route(clean) / temperature).softmax(dim=-1)
             student_log_prob = (self.cluster.route(corrupt) / temperature).log_softmax(dim=-1)
-            return F.kl_div(student_log_prob, teacher_prob, reduction="batchmean") * temperature**2
+            channel_kl = F.kl_div(student_log_prob, teacher_prob, reduction="none").sum(-1)
+            weights = corrupt.completeness.detach().reshape(-1)
+            return (channel_kl * weights).mean() * temperature**2
 
         self.eval()
         try:

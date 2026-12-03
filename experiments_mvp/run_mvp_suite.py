@@ -17,12 +17,12 @@ import pandas as pd
 import torch
 from torch.nn import functional as F
 
-from data_protocol import HORIZON, LENGTH, SEED, TFB, corrupt, forward_fill, load_series
+from data_protocol import HORIZON, LENGTH, SEED, TFB, corrupt, forward_fill, load_series, s1_impulses
 
 sys.path.insert(0, str(TFB))
 from ts_benchmark.baselines.duet.duet import MODEL_HYPER_PARAMS
 from ts_benchmark.baselines.duet.models.duet_model import DUETModel
-from ts_benchmark.baselines.duet.layers.robust_temporal import channel_batch, prepare_history
+from ts_benchmark.baselines.duet.layers.robust_temporal import channel_batch, prepare_history, screen_spikes
 from ts_benchmark.baselines.duet.models.robust_overlapping_duet import RobustOverlappingDUET
 
 
@@ -116,6 +116,7 @@ def evaluate(model, trial, series, origins, phase, batch_size, sigma, config):
     membership_sum = None
     membership_examples = 0
     curve = None
+    spikes = torch.zeros(3, dtype=torch.int64, device=origins.device)
     outage_channels = torch.where(series.outage)[0]
     for batch in origins.split(batch_size):
         clean, obs, mask = make_batch(series, trial, batch, phase, sigma)
@@ -134,6 +135,12 @@ def evaluate(model, trial, series, origins, phase, batch_size, sigma, config):
             matches = route_agreement(model, trial, clean, prepared, config.k)
             agreement += matches.sum()
             route_count += matches.numel()
+            if trial.model == "M1":
+                injected = s1_impulses(batch, *obs.shape[1:], sigma).ne(0) & mask
+                detected = mask & ~prepared.valid
+                _, previous = screen_spikes(obs, mask, threshold=5.0)
+                spikes += torch.stack((injected.sum(), (detected & injected).sum(),
+                                       (previous & injected).sum()))
         if trial.noise and phase == "test":
             membership = output.membership
             portion = membership.sum(dim=0, dtype=torch.float64)
@@ -151,22 +158,28 @@ def evaluate(model, trial, series, origins, phase, batch_size, sigma, config):
                 "target": (target[0, :, channel].cpu().numpy() * scale + mean).tolist(),
                 "forecast": (forecast[0, :, channel].cpu().numpy() * scale + mean).tolist(),
                 "mask": mask[0, :, channel].cpu().tolist(),
+                "delta_center": (float(output.delta_center[0, 0, channel]) * scale
+                                 if output is not None else None),
             }
     mse, mae, outage_mse, outage_mae = error.cpu().tolist()
     if not math.isfinite(mse + mae):
         raise FloatingPointError(f"Nonfinite {phase} errors in {trial.key}")
+    injected_count, detected_count, previous_count = spikes.cpu().tolist()
     return {
         "mse_norm": mse / target_count, "mae_norm": mae / target_count,
         "outage_mse_norm": outage_mse / outage_count if outage_count else None,
         "outage_mae_norm": outage_mae / outage_count if outage_count else None,
         "agreement_pct": 100 * agreement.item() / route_count if route_count else None,
         "target_count": target_count, "route_count": route_count,
+        "visible_injected_spikes": injected_count if injected_count else None,
+        "spike_recall_pct": 100 * detected_count / injected_count if injected_count else None,
+        "spike_threshold5_recall_pct": 100 * previous_count / injected_count if injected_count else None,
     }, (
         (membership_sum / membership_examples).cpu().tolist() if membership_examples else None
     ), curve
 
 
-def run_trial(trial, args, device):
+def run_trial(trial, args, device, validation_only=False):
     seed(SEED)
     series = load_series(trial.dataset, trial.scenario, device, trial.noise)
     config = SimpleNamespace(**model_config(trial, len(series.columns), args))
@@ -237,6 +250,8 @@ def run_trial(trial, args, device):
         for group in optimizer.param_groups:
             group["lr"] = config.lr * .9 ** max(0, epoch - 3)
 
+    if validation_only:
+        return dict(validation_mae_norm=best, best_epoch=best_epoch, epochs=epoch_log)
     model.load_state_dict(best_state)
     torch.manual_seed(SEED + 3)
     torch.cuda.synchronize()
@@ -256,6 +271,7 @@ def run_trial(trial, args, device):
         validation_windows=len(val_origins), test_windows=len(test_origins),
         outage_channels=";".join(c for c, is_out in zip(series.columns, series.outage.tolist()) if is_out),
         epochs=len(epoch_log), best_epoch=best_epoch, validation_mae_norm=best,
+        alignment_weight=args.alignment_weight if ALIGNMENT.get(trial.model) else None,
         train_epoch_seconds=sum(row["epoch_seconds"] for row in epoch_log) / len(epoch_log),
         peak_train_vram_mb=max(row["peak_train_vram_mb"] for row in epoch_log),
         peak_test_vram_mb=torch.cuda.max_memory_allocated() / 1e6, test_seconds=test_seconds,
@@ -275,17 +291,18 @@ def atomic_json(path, data):
 
 def parse_args():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--run-dir", type=Path, default=Path(__file__).parent / "runs" / "mvp")
+    parser.add_argument("--run-dir", type=Path, default=Path(__file__).parent / "runs" / "v2_fixed")
     parser.add_argument("--stages", nargs="+", type=int, choices=range(5), default=list(range(5)))
     parser.add_argument("--trial", choices=[trial.key for trial in trial_matrix()])
     parser.add_argument("--epochs", type=int)
     parser.add_argument("--batch-size", type=int)
     parser.add_argument("--train-stride", type=int)
-    parser.add_argument("--official", action="store_true", help="Use official clean DUET backbone and training budget")
+    parser.add_argument("--official", action="store_true", help="Use the official DUET backbone, batch size and window stride")
     parser.add_argument("--width", type=int, default=64)
-    parser.add_argument("--alignment-weight", type=float, default=.1)
+    parser.add_argument("--alignment-weight", type=float, help="Override validation selection")
+    parser.add_argument("--tuning-epochs", type=int, default=5)
     args = parser.parse_args()
-    for name, mvp, official in (("epochs", 3, 100), ("batch_size", 64, 32),
+    for name, mvp, official in (("epochs", 20, 20), ("batch_size", 64, 32),
                                 ("train_stride", 8, 1)):
         if getattr(args, name) is None:
             setattr(args, name, official if args.official else mvp)
@@ -293,7 +310,40 @@ def parse_args():
             parser.error(f"--{name.replace('_', '-')} must be positive")
     if args.width < 8 or args.width % 8:
         parser.error("--width must be positive and divisible by 8")
+    if args.alignment_weight is not None and not .02 <= args.alignment_weight <= .05:
+        parser.error("--alignment-weight must be in [0.02, 0.05]")
+    if args.tuning_epochs < 1:
+        parser.error("--tuning-epochs must be positive")
     return args
+
+
+def tune_alignment(args, device):
+    """Choose one shared weight using only ETTh1 and Weather S1 validation MAE."""
+    path = args.run_dir / "alignment_selection.json"
+    if path.exists():
+        return json.loads(path.read_text(encoding="utf-8"))["selected_weight"]
+    candidates = []
+    for weight in (.02, .035, .05):
+        options = argparse.Namespace(**vars(args))
+        options.epochs = min(args.tuning_epochs, args.epochs)
+        options.alignment_weight = weight
+        runs = {}
+        for dataset in ("ETTh1", "Weather"):
+            trial = Trial(2, dataset, "S1", "M4")
+            cache = args.run_dir / f"validation_{dataset}_{weight:.3f}.json"
+            print(f"Validation selection | {dataset} | alignment_weight={weight}", flush=True)
+            if cache.exists():
+                runs[dataset] = json.loads(cache.read_text(encoding="utf-8"))
+            else:
+                runs[dataset] = run_trial(trial, options, device, validation_only=True)
+                atomic_json(cache, runs[dataset])
+        average = sum(result["validation_mae_norm"] for result in runs.values()) / len(runs)
+        candidates.append(dict(weight=weight, mean_validation_mae_norm=average, datasets=runs))
+    selected = min(candidates, key=lambda candidate: candidate["mean_validation_mae_norm"])
+    atomic_json(path, dict(selected_weight=selected["weight"], candidates=candidates))
+    print(f"Selected alignment weight | {selected['weight']} | validation MAE "
+          f"{selected['mean_validation_mae_norm']}", flush=True)
+    return selected["weight"]
 
 
 def main():
@@ -312,14 +362,15 @@ def main():
         "python": platform.python_version(), "os": platform.platform(),
         "driver": subprocess.check_output(["nvidia-smi", "--query-gpu=driver_version",
                                             "--format=csv,noheader"], text=True).splitlines()[0],
-        "precision": "FP32 (high matmul precision)", "seed": SEED,
+        "precision": "FP32 (high matmul precision)", "seed": SEED, "protocol_version": 2,
         "options": {name: getattr(args, name) for name in
-                    ("epochs", "batch_size", "train_stride", "width", "alignment_weight", "official")},
+                    ("epochs", "batch_size", "train_stride", "width", "alignment_weight", "official", "tuning_epochs")},
     }
     metadata_path = args.run_dir / "metadata.json"
     if metadata_path.exists() and json.loads(metadata_path.read_text(encoding="utf-8")) != info:
         raise ValueError("Run directory contains a different environment or configuration")
     atomic_json(metadata_path, info)
+    selected_weight = args.alignment_weight
     for trial in trial_matrix():
         if trial.stage not in args.stages or (args.trial and trial.key != args.trial):
             continue
@@ -327,7 +378,11 @@ def main():
         if path.exists():
             print(f"{trial.key} | already complete", flush=True)
             continue
-        atomic_json(path, run_trial(trial, args, device))
+        if ALIGNMENT.get(trial.model) and selected_weight is None:
+            selected_weight = tune_alignment(args, device)
+        options = argparse.Namespace(**vars(args))
+        options.alignment_weight = selected_weight if ALIGNMENT.get(trial.model) else 0.0
+        atomic_json(path, run_trial(trial, options, device))
 
 
 if __name__ == "__main__":
