@@ -1,0 +1,8 @@
+test_future_mutation (__main__.V3Tests.test_future_mutation) ... ok
+test_prefix_feedback_partial_and_batch_equivalence (__main__.V3Tests.test_prefix_feedback_partial_and_batch_equivalence) ... ok
+test_zero_smooth_and_inactive_with_momentum (__main__.V3Tests.test_zero_smooth_and_inactive_with_momentum) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 2.471s
+
+OK

@@ -1,0 +1,49 @@
+{
+  "passed": true,
+  "cells": [
+    {
+      "dataset": "ETTh1",
+      "scenario": "C1",
+      "t": 14236,
+      "max_abs_error": 0.0,
+      "parameters_byte_equal": true
+    },
+    {
+      "dataset": "ETTh1",
+      "scenario": "C2",
+      "t": 14236,
+      "max_abs_error": 0.0,
+      "parameters_byte_equal": true
+    },
+    {
+      "dataset": "Weather",
+      "scenario": "C1",
+      "t": 42456,
+      "max_abs_error": 0.0,
+      "parameters_byte_equal": true
+    },
+    {
+      "dataset": "Weather",
+      "scenario": "C2",
+      "t": 42456,
+      "max_abs_error": 0.0,
+      "parameters_byte_equal": true
+    },
+    {
+      "dataset": "AQShunyi",
+      "scenario": "C1",
+      "t": 28351,
+      "max_abs_error": 0.0,
+      "parameters_byte_equal": true
+    },
+    {
+      "dataset": "AQShunyi",
+      "scenario": "C2",
+      "t": 28351,
+      "max_abs_error": 0.0,
+      "parameters_byte_equal": true
+    }
+  ],
+  "all_18_weights_unchanged": true,
+  "scored_test_repetitions": 0
+}

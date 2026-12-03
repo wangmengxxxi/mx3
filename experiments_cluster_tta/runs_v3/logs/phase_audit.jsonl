@@ -1,0 +1,6 @@
+{"phase": "validation", "dataset": "ETTh1", "scenario": "C1", "allowed_stop": 13936, "max_forecast_target_end": 13936, "max_prediction_origin": 13840, "selected_without_test": true, "seconds": 34.545157700020354}
+{"phase": "validation", "dataset": "ETTh1", "scenario": "C2", "allowed_stop": 13936, "max_forecast_target_end": 13936, "max_prediction_origin": 13840, "selected_without_test": true, "seconds": 31.381529800011776}
+{"phase": "validation", "dataset": "Weather", "scenario": "C1", "allowed_stop": 42156, "max_forecast_target_end": 42156, "max_prediction_origin": 42060, "selected_without_test": true, "seconds": 45.16158970000106}
+{"phase": "validation", "dataset": "Weather", "scenario": "C2", "allowed_stop": 42156, "max_forecast_target_end": 42156, "max_prediction_origin": 42060, "selected_without_test": true, "seconds": 45.25779840000905}
+{"phase": "validation", "dataset": "AQShunyi", "scenario": "C1", "allowed_stop": 28051, "max_forecast_target_end": 28050, "max_prediction_origin": 27954, "selected_without_test": true, "seconds": 59.65731369997957}
+{"phase": "validation", "dataset": "AQShunyi", "scenario": "C2", "allowed_stop": 28051, "max_forecast_target_end": 28050, "max_prediction_origin": 27954, "selected_without_test": true, "seconds": 59.239457899995614}

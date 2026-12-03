@@ -1,0 +1,24 @@
+SELECTED {"dataset": "ETTh1", "scenario": "C1", "model": "TTA_Naive_K1", "lr": 0.00015, "anchor_global": 0.001, "anchor_cluster": 0.003, "mse": 0.38705261650840994, "mae": 0.4122810749713583, "scored_points": 1139040, "scored_origins": 1695, "updates": 142}
+SELECTED {"dataset": "ETTh1", "scenario": "C1", "model": "TTA_Robust_K1", "lr": 0.0004, "anchor_global": 0.01, "anchor_cluster": 0.03, "mse": 0.3864664676166314, "mae": 0.41232866941501056, "scored_points": 1139040, "scored_origins": 1695, "updates": 142}
+SELECTED {"dataset": "ETTh1", "scenario": "C1", "model": "TTA_Cluster_Full", "lr": 0.0004, "anchor_global": 0.01, "anchor_cluster": 0.03, "mse": 0.3861866159810161, "mae": 0.4125158442826666, "scored_points": 1139040, "scored_origins": 1695, "updates": 142}
+SELECTED {"dataset": "ETTh1", "scenario": "C2", "model": "TTA_Naive_K1", "lr": 0.0004, "anchor_global": 0.001, "anchor_cluster": 0.003, "mse": 0.439999975979303, "mae": 0.4359819593347849, "scored_points": 1139040, "scored_origins": 1695, "updates": 142}
+SELECTED {"dataset": "ETTh1", "scenario": "C2", "model": "TTA_Robust_K1", "lr": 0.0004, "anchor_global": 0.001, "anchor_cluster": 0.003, "mse": 0.4399873450057261, "mae": 0.4359933775853434, "scored_points": 1139040, "scored_origins": 1695, "updates": 142}
+SELECTED {"dataset": "ETTh1", "scenario": "C2", "model": "TTA_Cluster_Full", "lr": 0.0004, "anchor_global": 0.001, "anchor_cluster": 0.003, "mse": 0.4390896086914517, "mae": 0.43560286589026503, "scored_points": 1139040, "scored_origins": 1695, "updates": 142}
+SELECTED {"dataset": "Weather", "scenario": "C1", "model": "TTA_Naive_K1", "lr": 0.0004, "anchor_global": 0.001, "anchor_cluster": 0.003, "mse": 0.4050279340276142, "mae": 0.27453416508566786, "scored_points": 5217408, "scored_origins": 2588, "updates": 216}
+SELECTED {"dataset": "Weather", "scenario": "C1", "model": "TTA_Robust_K1", "lr": 0.0004, "anchor_global": 0.001, "anchor_cluster": 0.003, "mse": 0.4054687536955143, "mae": 0.2708564762488797, "scored_points": 5217408, "scored_origins": 2588, "updates": 216}
+SELECTED {"dataset": "Weather", "scenario": "C1", "model": "TTA_Cluster_Full", "lr": 0.0004, "anchor_global": 0.001, "anchor_cluster": 0.003, "mse": 0.40499306540035185, "mae": 0.2706853706291966, "scored_points": 5217408, "scored_origins": 2588, "updates": 216}
+SELECTED {"dataset": "Weather", "scenario": "C2", "model": "TTA_Naive_K1", "lr": 0.0004, "anchor_global": 0.001, "anchor_cluster": 0.003, "mse": 0.4321892829884936, "mae": 0.29227824926007845, "scored_points": 5217408, "scored_origins": 2588, "updates": 216}
+SELECTED {"dataset": "Weather", "scenario": "C2", "model": "TTA_Robust_K1", "lr": 0.0004, "anchor_global": 0.001, "anchor_cluster": 0.003, "mse": 0.43338736810589096, "mae": 0.2899018753932224, "scored_points": 5217408, "scored_origins": 2588, "updates": 216}
+SELECTED {"dataset": "Weather", "scenario": "C2", "model": "TTA_Cluster_Full", "lr": 0.0004, "anchor_global": 0.001, "anchor_cluster": 0.003, "mse": 0.4329852481402334, "mae": 0.2897633431057874, "scored_points": 5217408, "scored_origins": 2588, "updates": 216}
+SELECTED {"dataset": "AQShunyi", "scenario": "C1", "model": "TTA_Naive_K1", "lr": 0.0004, "anchor_global": 0.001, "anchor_cluster": 0.003, "mse": 0.8190767241561001, "mae": 0.5375812069835637, "scored_points": 3579994, "scored_origins": 3459, "updates": 289}
+SELECTED {"dataset": "AQShunyi", "scenario": "C1", "model": "TTA_Robust_K1", "lr": 0.0004, "anchor_global": 0.01, "anchor_cluster": 0.03, "mse": 0.8251582256409495, "mae": 0.5324251237201262, "scored_points": 3579994, "scored_origins": 3459, "updates": 289}
+SELECTED {"dataset": "AQShunyi", "scenario": "C1", "model": "TTA_Cluster_Full", "lr": 0.0004, "anchor_global": 0.01, "anchor_cluster": 0.03, "mse": 0.8240448912716912, "mae": 0.5326165499270532, "scored_points": 3579994, "scored_origins": 3459, "updates": 289}
+SELECTED {"dataset": "AQShunyi", "scenario": "C2", "model": "TTA_Naive_K1", "lr": 0.0004, "anchor_global": 0.001, "anchor_cluster": 0.003, "mse": 0.836516582091366, "mae": 0.5548219239170251, "scored_points": 3579994, "scored_origins": 3459, "updates": 289}
+SELECTED {"dataset": "AQShunyi", "scenario": "C2", "model": "TTA_Robust_K1", "lr": 0.0004, "anchor_global": 0.01, "anchor_cluster": 0.03, "mse": 0.8428144904393144, "mae": 0.5476743120430133, "scored_points": 3579994, "scored_origins": 3459, "updates": 289}
+SELECTED {"dataset": "AQShunyi", "scenario": "C2", "model": "TTA_Cluster_Full", "lr": 0.0004, "anchor_global": 0.001, "anchor_cluster": 0.003, "mse": 0.8404630486249365, "mae": 0.5481587298975391, "scored_points": 3579994, "scored_origins": 3459, "updates": 289}
+TEST COMPLETE ETTh1 C1
+TEST COMPLETE ETTh1 C2
+TEST COMPLETE Weather C1
+TEST COMPLETE Weather C2
+TEST COMPLETE AQShunyi C1
+TEST COMPLETE AQShunyi C2
