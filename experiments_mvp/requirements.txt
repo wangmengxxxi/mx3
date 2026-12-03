@@ -1,0 +1,12 @@
+# Install CUDA 12.8 PyTorch separately, or activate the existing pytorch Conda environment.
+numpy>=1.26,<2
+pandas>=2.2,<3
+scikit-learn
+scipy
+einops
+reformer-pytorch
+matplotlib
+seaborn
+tqdm
+statsmodels
+lightgbm
