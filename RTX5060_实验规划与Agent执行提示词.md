@@ -1,7 +1,7 @@
 # RTX 5060 远程实验规划方案与 Agent 自动化执行提示词
 
-- **目标仓库**：`git@github.com:wangmengxxxi/mx2.git`
-- **协同工作流**：主力规划端（当前机器）制定方案并推送 $\rightarrow$ 算力实验端（**RTX 5060 8G**）拉取仓库、由 Agent 自动完成环境适配、代码实现、MVP 四阶段实验与出图 $\rightarrow$ 结果与代码 commit & push 回传 `mx2.git` $\rightarrow$ 当前机器 `git pull` 审阅定稿开题。
+- **目标仓库**：`git@github.com:wangmengxxxi/mx3.git`
+- **协同工作流**：主力规划端（当前机器）制定方案并推送 $\rightarrow$ 算力实验端（**RTX 5060 8G**）拉取仓库、由 Agent 自动完成环境适配、代码实现、MVP 四阶段实验与出图 $\rightarrow$ 结果与代码 commit & push 回传 `mx3.git` $\rightarrow$ 当前机器 `git pull` 审阅定稿开题。
 - **制定日期**：2026 年 12 月 3 日
 
 ---
@@ -19,10 +19,10 @@ git push origin main
 ### Step 2：在你的 RTX 5060 电脑上拉取仓库
 在 5060 电脑的终端里找一个干净英文或中文目录执行：
 ```powershell
-git clone git@github.com:wangmengxxxi/mx2.git
-cd mx2
+git clone git@github.com:wangmengxxxi/mx3.git
+cd mx3
 ```
-用 Antigravity（或 Cursor / Claude Code / Codex）打开这个 `mx2` 文件夹，直接把本文档 **第三节的【Agent 终极执行提示词】** 整段复制发给它即可全自动开跑！
+用 Antigravity（或 Cursor / Claude Code / Codex）打开这个 `mx3` 文件夹，直接把本文档 **第三节的【Agent 终极执行提示词】** 整段复制发给它即可全自动开跑！
 
 ### Step 3：5060 跑完回传后，在当前电脑拉取成果
 等 5060 端 Agent 完成 `git push` 后，回到当前电脑执行：
@@ -48,10 +48,10 @@ git pull origin main
 
 ## 三、 直接发给 RTX 5060 端 AI 的【终极执行提示词（Prompt）】
 
-> **使用方法**：在 RTX 5060 电脑上打开克隆下来的 `mx2` 仓库后，新建 Agent 对话，将下方代码块内的全部内容**原封不动复制粘贴**发送给它：
+> **使用方法**：在 RTX 5060 电脑上打开克隆下来的 `mx3` 仓库后，新建 Agent 对话，将下方代码块内的全部内容**原封不动复制粘贴**发送给它：
 
 ```markdown
-你现在运行在我的算力实验机（NVIDIA RTX 5060 8GB 显存，Blackwell 架构）上。当前工作区是从 `git@github.com:wangmengxxxi/mx2.git` 拉取的硕士毕设主项目仓库。
+你现在运行在我的算力实验机（NVIDIA RTX 5060 8GB 显存，Blackwell 架构）上。当前工作区是从 `git@github.com:wangmengxxxi/mx3.git` 拉取的硕士毕设主项目仓库。
 
 请先完整阅读根目录下的两份核心设计文档：
 1. `鲁棒重叠双聚类时序预测_新选题方案.md`
