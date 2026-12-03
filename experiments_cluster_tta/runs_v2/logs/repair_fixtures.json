@@ -1,0 +1,70 @@
+[
+  {
+    "device": "cpu",
+    "fixture": "ramp",
+    "missing_every7": false,
+    "false_positives": 0,
+    "indices": []
+  },
+  {
+    "device": "cpu",
+    "fixture": "ramp",
+    "missing_every7": true,
+    "false_positives": 0,
+    "indices": []
+  },
+  {
+    "device": "cpu",
+    "fixture": "sine",
+    "missing_every7": false,
+    "false_positives": 0,
+    "indices": []
+  },
+  {
+    "device": "cpu",
+    "fixture": "sine",
+    "missing_every7": true,
+    "false_positives": 1,
+    "indices": [
+      [
+        0,
+        86,
+        0
+      ]
+    ]
+  },
+  {
+    "device": "cuda",
+    "fixture": "ramp",
+    "missing_every7": false,
+    "false_positives": 0,
+    "indices": []
+  },
+  {
+    "device": "cuda",
+    "fixture": "ramp",
+    "missing_every7": true,
+    "false_positives": 0,
+    "indices": []
+  },
+  {
+    "device": "cuda",
+    "fixture": "sine",
+    "missing_every7": false,
+    "false_positives": 0,
+    "indices": []
+  },
+  {
+    "device": "cuda",
+    "fixture": "sine",
+    "missing_every7": true,
+    "false_positives": 1,
+    "indices": [
+      [
+        0,
+        86,
+        0
+      ]
+    ]
+  }
+]

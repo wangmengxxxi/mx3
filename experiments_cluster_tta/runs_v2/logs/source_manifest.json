@@ -1,0 +1,13 @@
+{
+  "python": "3.12.16",
+  "first_round_commit": "54dc6ca80a62ebbe84bb0d13f5a63d43f4aed18e",
+  "final_source_sha256": {
+    "core.py": "2aee4181bd2f0cde7c096e2f665d75e24cdf839627201580076b252163b57e39",
+    "diagnose_repair.py": "f51ad459e685aa5038716504c3e6a45e5187118aa3c2533722fed90216ab312a",
+    "export_report.py": "b8be47499581d9f80d4d0495623f444a96064b77421663be5e7697a9173865c3",
+    "export_v2.py": "fa260c540c1ca9b300400698db1640cd6ab0a9dea4b04e356f2d1a34804ebe90",
+    "run_probe.py": "e36cc0784d579f1679cfda45a943334867ff7f95e3afea9ccc0b2f50fcf690b1",
+    "test_causality.py": "3f53c2eb292eaff882b94f9b6f8204b21cb711b8cf391576db494d5bf4c9bd8b",
+    "verify_run.py": "f832bb30cb0d6b32b28d64cbd177620b8ffa305975e8e95682ce3a0a92254446"
+  }
+}

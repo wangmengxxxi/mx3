@@ -1,0 +1,11 @@
+{
+  "tests": 6,
+  "failures": 0,
+  "errors": 0,
+  "passed": true,
+  "max_abs_future_mutation_error": 0.0,
+  "devices": [
+    "cpu",
+    "cuda"
+  ]
+}

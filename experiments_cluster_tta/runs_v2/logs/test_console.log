@@ -1,0 +1,11 @@
+test_future_mutation_bitwise (__main__.CausalityTests.test_future_mutation_bitwise) ... ok
+test_missing_feedback_cannot_poison_robust_update (__main__.CausalityTests.test_missing_feedback_cannot_poison_robust_update) ... ok
+test_persistent_blocks_and_feedback_schedule (__main__.CausalityTests.test_persistent_blocks_and_feedback_schedule) ... ok
+test_preprocessing_prefix_and_router (__main__.CausalityTests.test_preprocessing_prefix_and_router) ... ok
+test_smooth_peaks_and_impulses (__main__.CausalityTests.test_smooth_peaks_and_impulses) ... ok
+test_zero_initialization_and_inactive_clusters (__main__.CausalityTests.test_zero_initialization_and_inactive_clusters) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 2.276s
+
+OK

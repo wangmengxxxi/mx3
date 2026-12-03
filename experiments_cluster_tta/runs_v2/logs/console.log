@@ -1,0 +1,362 @@
+{"dataset": "ETTh1", "scenario": "C1", "model": "B0", "epoch": 1, "train_mae": 0.526376587373239, "alignment": 0.0, "validation_mae": 0.48975218697735595, "seconds": 1.745285100012552, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 1}
+{"dataset": "ETTh1", "scenario": "C1", "model": "B0", "epoch": 2, "train_mae": 0.5022270285788878, "alignment": 0.0, "validation_mae": 0.485525496834231, "seconds": 1.2305760000017472, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 2}
+{"dataset": "ETTh1", "scenario": "C1", "model": "B0", "epoch": 3, "train_mae": 0.49524233481030405, "alignment": 0.0, "validation_mae": 0.47927673056916353, "seconds": 1.308677399996668, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 3}
+{"dataset": "ETTh1", "scenario": "C1", "model": "B0", "epoch": 4, "train_mae": 0.4889941484103968, "alignment": 0.0, "validation_mae": 0.4744006431677114, "seconds": 1.2931619000155479, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 4}
+{"dataset": "ETTh1", "scenario": "C1", "model": "B0", "epoch": 5, "train_mae": 0.4822260880911792, "alignment": 0.0, "validation_mae": 0.47401292631843484, "seconds": 1.5320968000160065, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 5}
+{"dataset": "ETTh1", "scenario": "C1", "model": "B0", "epoch": 6, "train_mae": 0.4774179576355734, "alignment": 0.0, "validation_mae": 0.4714237162229268, "seconds": 1.544809399987571, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 6}
+{"dataset": "ETTh1", "scenario": "C1", "model": "B0", "epoch": 7, "train_mae": 0.4723391190723137, "alignment": 0.0, "validation_mae": 0.467290579025155, "seconds": 1.5346254000032786, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 7}
+{"dataset": "ETTh1", "scenario": "C1", "model": "B0", "epoch": 8, "train_mae": 0.46786721731409614, "alignment": 0.0, "validation_mae": 0.4662734884612261, "seconds": 1.5467318999872077, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 8}
+{"dataset": "ETTh1", "scenario": "C1", "model": "B0", "epoch": 9, "train_mae": 0.4645349420147178, "alignment": 0.0, "validation_mae": 0.47036075626871093, "seconds": 1.5241450000030454, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 8}
+{"dataset": "ETTh1", "scenario": "C1", "model": "B0", "epoch": 10, "train_mae": 0.4601239400145448, "alignment": 0.0, "validation_mae": 0.47678946950392437, "seconds": 1.527835100016091, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 8}
+{"dataset": "ETTh1", "scenario": "C1", "model": "B0", "epoch": 11, "train_mae": 0.45569035116537115, "alignment": 0.0, "validation_mae": 0.47059076252672205, "seconds": 1.529737999982899, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 8}
+{"dataset": "ETTh1", "scenario": "C1", "model": "B0", "epoch": 12, "train_mae": 0.451748013128469, "alignment": 0.0, "validation_mae": 0.4746599984279525, "seconds": 1.5374540000048, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 8}
+{"dataset": "ETTh1", "scenario": "C1", "model": "B0", "epoch": 13, "train_mae": 0.4467912838782793, "alignment": 0.0, "validation_mae": 0.47379086946299076, "seconds": 1.5400021999957971, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 8}
+{"dataset": "ETTh1", "scenario": "C1", "model": "B1", "epoch": 1, "train_mae": 0.5308750992939796, "alignment": 0.0, "validation_mae": 0.4817786219816962, "seconds": 1.4995064999966417, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 1}
+{"dataset": "ETTh1", "scenario": "C1", "model": "B1", "epoch": 2, "train_mae": 0.5044233320671835, "alignment": 0.0, "validation_mae": 0.47397853992246214, "seconds": 1.5350075000023935, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 2}
+{"dataset": "ETTh1", "scenario": "C1", "model": "B1", "epoch": 3, "train_mae": 0.49766136282756007, "alignment": 0.0, "validation_mae": 0.47420069237307294, "seconds": 1.5324402000114787, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 2}
+{"dataset": "ETTh1", "scenario": "C1", "model": "B1", "epoch": 4, "train_mae": 0.4922354817390442, "alignment": 0.0, "validation_mae": 0.4682812604597402, "seconds": 1.529714000003878, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 4}
+{"dataset": "ETTh1", "scenario": "C1", "model": "B1", "epoch": 5, "train_mae": 0.4867167700955897, "alignment": 0.0, "validation_mae": 0.4705581375681495, "seconds": 1.5349300999951083, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 4}
+{"dataset": "ETTh1", "scenario": "C1", "model": "B1", "epoch": 6, "train_mae": 0.48174549179312626, "alignment": 0.0, "validation_mae": 0.4597502363215405, "seconds": 1.5369872000010218, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 6}
+{"dataset": "ETTh1", "scenario": "C1", "model": "B1", "epoch": 7, "train_mae": 0.47451554146813757, "alignment": 0.0, "validation_mae": 0.45538488517468656, "seconds": 1.4933190000010654, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 7}
+{"dataset": "ETTh1", "scenario": "C1", "model": "B1", "epoch": 8, "train_mae": 0.4702345820856683, "alignment": 0.0, "validation_mae": 0.45517418013812616, "seconds": 1.5473165000148583, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 8}
+{"dataset": "ETTh1", "scenario": "C1", "model": "B1", "epoch": 9, "train_mae": 0.4669357674357332, "alignment": 0.0, "validation_mae": 0.44961097911261894, "seconds": 1.544937700004084, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 9}
+{"dataset": "ETTh1", "scenario": "C1", "model": "B1", "epoch": 10, "train_mae": 0.4633651504546036, "alignment": 0.0, "validation_mae": 0.460160110672968, "seconds": 1.53985339999781, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 9}
+{"dataset": "ETTh1", "scenario": "C1", "model": "B1", "epoch": 11, "train_mae": 0.46089914146764777, "alignment": 0.0, "validation_mae": 0.4495664377663976, "seconds": 1.5289640999981202, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 11}
+{"dataset": "ETTh1", "scenario": "C1", "model": "B1", "epoch": 12, "train_mae": 0.45805445313453674, "alignment": 0.0, "validation_mae": 0.45423364929979415, "seconds": 1.526341599994339, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 11}
+{"dataset": "ETTh1", "scenario": "C1", "model": "B1", "epoch": 13, "train_mae": 0.45605172198495747, "alignment": 0.0, "validation_mae": 0.45275616812595476, "seconds": 1.5328295000072103, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 11}
+{"dataset": "ETTh1", "scenario": "C1", "model": "B1", "epoch": 14, "train_mae": 0.4523151564745255, "alignment": 0.0, "validation_mae": 0.4486838174512638, "seconds": 1.5092799999983981, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 14}
+{"dataset": "ETTh1", "scenario": "C1", "model": "B1", "epoch": 15, "train_mae": 0.45035285787817875, "alignment": 0.0, "validation_mae": 0.44998398245109367, "seconds": 1.5043924000055995, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 14}
+{"dataset": "ETTh1", "scenario": "C1", "model": "B1", "epoch": 16, "train_mae": 0.4475785317244353, "alignment": 0.0, "validation_mae": 0.4496212862435143, "seconds": 1.5296497000090312, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 14}
+{"dataset": "ETTh1", "scenario": "C1", "model": "B1", "epoch": 17, "train_mae": 0.44440799620416427, "alignment": 0.0, "validation_mae": 0.4549185779527058, "seconds": 1.5390127999999095, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 14}
+{"dataset": "ETTh1", "scenario": "C1", "model": "B1", "epoch": 18, "train_mae": 0.441345876381721, "alignment": 0.0, "validation_mae": 0.45117343710218694, "seconds": 1.5211353999911807, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 14}
+{"dataset": "ETTh1", "scenario": "C1", "model": "B1", "epoch": 19, "train_mae": 0.43782142761312887, "alignment": 0.0, "validation_mae": 0.45192605913614753, "seconds": 1.5202058000140823, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 14}
+{"dataset": "ETTh1", "scenario": "C1", "model": "S3_Base", "epoch": 1, "train_mae": 0.47606551867944225, "alignment": 0.12520175059268504, "validation_mae": 0.4302646504608596, "seconds": 2.048245500016492, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 1}
+{"dataset": "ETTh1", "scenario": "C1", "model": "S3_Base", "epoch": 2, "train_mae": 0.45779010874253734, "alignment": 0.11486832098460492, "validation_mae": 0.4204380833277091, "seconds": 2.0202028999920003, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 2}
+{"dataset": "ETTh1", "scenario": "C1", "model": "S3_Base", "epoch": 3, "train_mae": 0.45356239249676833, "alignment": 0.1145924867855178, "validation_mae": 0.42083419669057937, "seconds": 2.0289208000176586, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 2}
+{"dataset": "ETTh1", "scenario": "C1", "model": "S3_Base", "epoch": 4, "train_mae": 0.44939228929119346, "alignment": 0.12047959008702526, "validation_mae": 0.4159970495301965, "seconds": 2.0247187000059057, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 4}
+{"dataset": "ETTh1", "scenario": "C1", "model": "S3_Base", "epoch": 5, "train_mae": 0.44592691240487276, "alignment": 0.12375635764113178, "validation_mae": 0.4208454597731423, "seconds": 2.0258907999959774, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 4}
+{"dataset": "ETTh1", "scenario": "C1", "model": "S3_Base", "epoch": 6, "train_mae": 0.44252808741581295, "alignment": 0.12353453987542494, "validation_mae": 0.4173323035290409, "seconds": 2.00949570001103, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 4}
+{"dataset": "ETTh1", "scenario": "C1", "model": "S3_Base", "epoch": 7, "train_mae": 0.4404435908352887, "alignment": 0.12266369541118174, "validation_mae": 0.41534004666896024, "seconds": 2.0318494999955874, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 7}
+{"dataset": "ETTh1", "scenario": "C1", "model": "S3_Base", "epoch": 8, "train_mae": 0.43734872709085915, "alignment": 0.12272820281393734, "validation_mae": 0.4118072608361537, "seconds": 2.0223246999958064, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 8}
+{"dataset": "ETTh1", "scenario": "C1", "model": "S3_Base", "epoch": 9, "train_mae": 0.4338546936158781, "alignment": 0.12176765961411559, "validation_mae": 0.4129137341670398, "seconds": 2.0169838999863714, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 8}
+{"dataset": "ETTh1", "scenario": "C1", "model": "S3_Base", "epoch": 10, "train_mae": 0.4317763190210601, "alignment": 0.12199431639394642, "validation_mae": 0.41851437291765436, "seconds": 2.0096173000056297, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 8}
+{"dataset": "ETTh1", "scenario": "C1", "model": "S3_Base", "epoch": 11, "train_mae": 0.42883345006424706, "alignment": 0.11977542614863243, "validation_mae": 0.412693631225363, "seconds": 2.0204489000025205, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 8}
+{"dataset": "ETTh1", "scenario": "C1", "model": "S3_Base", "epoch": 12, "train_mae": 0.4267020876760836, "alignment": 0.11888122816144685, "validation_mae": 0.41543868973543513, "seconds": 2.0079623000056017, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 8}
+{"dataset": "ETTh1", "scenario": "C1", "model": "S3_Base", "epoch": 13, "train_mae": 0.42398243958567394, "alignment": 0.11944933465601486, "validation_mae": 0.413790758521156, "seconds": 2.038451600004919, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 8}
+STREAM ETTh1 C1 0/1695 elapsed=0.1s
+STREAM ETTh1 C1 200/1695 elapsed=3.9s
+STREAM ETTh1 C1 400/1695 elapsed=7.6s
+STREAM ETTh1 C1 600/1695 elapsed=11.3s
+STREAM ETTh1 C1 800/1695 elapsed=14.9s
+STREAM ETTh1 C1 1000/1695 elapsed=18.6s
+STREAM ETTh1 C1 1200/1695 elapsed=22.3s
+STREAM ETTh1 C1 1400/1695 elapsed=25.9s
+STREAM ETTh1 C1 1600/1695 elapsed=29.6s
+CELL COMPLETE ETTh1 C1
+{"dataset": "ETTh1", "scenario": "C2", "model": "B0", "epoch": 1, "train_mae": 0.49946073911808153, "alignment": 0.0, "validation_mae": 0.47057864723253795, "seconds": 1.5222680000006221, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 1}
+{"dataset": "ETTh1", "scenario": "C2", "model": "B0", "epoch": 2, "train_mae": 0.4841714898745219, "alignment": 0.0, "validation_mae": 0.46618999058417615, "seconds": 1.5386727000004612, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 2}
+{"dataset": "ETTh1", "scenario": "C2", "model": "B0", "epoch": 3, "train_mae": 0.48012870108639755, "alignment": 0.0, "validation_mae": 0.46415418219509413, "seconds": 1.5311677000136115, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 3}
+{"dataset": "ETTh1", "scenario": "C2", "model": "B0", "epoch": 4, "train_mae": 0.47681544481972116, "alignment": 0.0, "validation_mae": 0.4594336491351818, "seconds": 1.5322942000057083, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 4}
+{"dataset": "ETTh1", "scenario": "C2", "model": "B0", "epoch": 5, "train_mae": 0.4723910211045065, "alignment": 0.0, "validation_mae": 0.4597110886003784, "seconds": 1.516112700017402, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 4}
+{"dataset": "ETTh1", "scenario": "C2", "model": "B0", "epoch": 6, "train_mae": 0.4687129380526366, "alignment": 0.0, "validation_mae": 0.4574034632851458, "seconds": 1.516553900000872, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 6}
+{"dataset": "ETTh1", "scenario": "C2", "model": "B0", "epoch": 7, "train_mae": 0.4651237372998838, "alignment": 0.0, "validation_mae": 0.46132437063914566, "seconds": 1.5070596000005025, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 6}
+{"dataset": "ETTh1", "scenario": "C2", "model": "B0", "epoch": 8, "train_mae": 0.46181990298224085, "alignment": 0.0, "validation_mae": 0.45390821677410365, "seconds": 1.5176380000193603, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 8}
+{"dataset": "ETTh1", "scenario": "C2", "model": "B0", "epoch": 9, "train_mae": 0.458477646112442, "alignment": 0.0, "validation_mae": 0.45206666805215356, "seconds": 1.5195024000131525, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 9}
+{"dataset": "ETTh1", "scenario": "C2", "model": "B0", "epoch": 10, "train_mae": 0.45412619908650714, "alignment": 0.0, "validation_mae": 0.45796642536560395, "seconds": 1.5998968000058085, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 9}
+{"dataset": "ETTh1", "scenario": "C2", "model": "B0", "epoch": 11, "train_mae": 0.4508958057856854, "alignment": 0.0, "validation_mae": 0.4520001329587306, "seconds": 1.5319235000060871, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 11}
+{"dataset": "ETTh1", "scenario": "C2", "model": "B0", "epoch": 12, "train_mae": 0.44703346454066994, "alignment": 0.0, "validation_mae": 0.45822409849385226, "seconds": 1.5302199000143446, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 11}
+{"dataset": "ETTh1", "scenario": "C2", "model": "B0", "epoch": 13, "train_mae": 0.4427039696846479, "alignment": 0.0, "validation_mae": 0.4564373785298365, "seconds": 1.5151241999992635, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 11}
+{"dataset": "ETTh1", "scenario": "C2", "model": "B0", "epoch": 14, "train_mae": 0.4383260949894234, "alignment": 0.0, "validation_mae": 0.4593709747147269, "seconds": 1.540746200014837, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 11}
+{"dataset": "ETTh1", "scenario": "C2", "model": "B0", "epoch": 15, "train_mae": 0.43376279024430264, "alignment": 0.0, "validation_mae": 0.46307762114916945, "seconds": 1.518892699998105, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 11}
+{"dataset": "ETTh1", "scenario": "C2", "model": "B0", "epoch": 16, "train_mae": 0.4301278171715913, "alignment": 0.0, "validation_mae": 0.4585461916188742, "seconds": 1.5074145999969915, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 11}
+{"dataset": "ETTh1", "scenario": "C2", "model": "B1", "epoch": 1, "train_mae": 0.5089360368840489, "alignment": 0.0, "validation_mae": 0.47737980952573, "seconds": 1.511242599983234, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 1}
+{"dataset": "ETTh1", "scenario": "C2", "model": "B1", "epoch": 2, "train_mae": 0.49172008957391905, "alignment": 0.0, "validation_mae": 0.4714032434248358, "seconds": 1.5269862999848556, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 2}
+{"dataset": "ETTh1", "scenario": "C2", "model": "B1", "epoch": 3, "train_mae": 0.4838653835985396, "alignment": 0.0, "validation_mae": 0.4730186019792435, "seconds": 1.5098815000092145, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 2}
+{"dataset": "ETTh1", "scenario": "C2", "model": "B1", "epoch": 4, "train_mae": 0.4767083963494242, "alignment": 0.0, "validation_mae": 0.4647940079337644, "seconds": 1.5140679999894928, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 4}
+{"dataset": "ETTh1", "scenario": "C2", "model": "B1", "epoch": 5, "train_mae": 0.4715296228726705, "alignment": 0.0, "validation_mae": 0.46377848375880126, "seconds": 1.5187516000005417, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 5}
+{"dataset": "ETTh1", "scenario": "C2", "model": "B1", "epoch": 6, "train_mae": 0.46673944408510937, "alignment": 0.0, "validation_mae": 0.4602785252205256, "seconds": 1.5233101999911014, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 6}
+{"dataset": "ETTh1", "scenario": "C2", "model": "B1", "epoch": 7, "train_mae": 0.4616658352775338, "alignment": 0.0, "validation_mae": 0.45887238118969703, "seconds": 1.5357718000013847, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 7}
+{"dataset": "ETTh1", "scenario": "C2", "model": "B1", "epoch": 8, "train_mae": 0.45743110371224677, "alignment": 0.0, "validation_mae": 0.4585821585501826, "seconds": 1.541757900005905, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 8}
+{"dataset": "ETTh1", "scenario": "C2", "model": "B1", "epoch": 9, "train_mae": 0.4526993109856123, "alignment": 0.0, "validation_mae": 0.4552740745153265, "seconds": 1.5480136999976821, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 9}
+{"dataset": "ETTh1", "scenario": "C2", "model": "B1", "epoch": 10, "train_mae": 0.44843348639982716, "alignment": 0.0, "validation_mae": 0.4658584091030056, "seconds": 1.5197342000028584, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 9}
+{"dataset": "ETTh1", "scenario": "C2", "model": "B1", "epoch": 11, "train_mae": 0.44401107305361903, "alignment": 0.0, "validation_mae": 0.4534646972107542, "seconds": 1.510806100006448, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 11}
+{"dataset": "ETTh1", "scenario": "C2", "model": "B1", "epoch": 12, "train_mae": 0.4408558228133637, "alignment": 0.0, "validation_mae": 0.4529308436442366, "seconds": 1.527801999996882, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 12}
+{"dataset": "ETTh1", "scenario": "C2", "model": "B1", "epoch": 13, "train_mae": 0.43559744622972274, "alignment": 0.0, "validation_mae": 0.4528428240729309, "seconds": 1.479895199998282, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 13}
+{"dataset": "ETTh1", "scenario": "C2", "model": "B1", "epoch": 14, "train_mae": 0.42970672801688864, "alignment": 0.0, "validation_mae": 0.4563596523717341, "seconds": 1.517502600006992, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 13}
+{"dataset": "ETTh1", "scenario": "C2", "model": "B1", "epoch": 15, "train_mae": 0.4256159023002342, "alignment": 0.0, "validation_mae": 0.4587005979610571, "seconds": 1.5124658000131603, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 13}
+{"dataset": "ETTh1", "scenario": "C2", "model": "B1", "epoch": 16, "train_mae": 0.4224343951101656, "alignment": 0.0, "validation_mae": 0.4556381926474268, "seconds": 1.5065196999930777, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 13}
+{"dataset": "ETTh1", "scenario": "C2", "model": "B1", "epoch": 17, "train_mae": 0.4158252970671948, "alignment": 0.0, "validation_mae": 0.4590495991964725, "seconds": 1.5693289999908302, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 13}
+{"dataset": "ETTh1", "scenario": "C2", "model": "B1", "epoch": 18, "train_mae": 0.41154245793083566, "alignment": 0.0, "validation_mae": 0.45841695209754485, "seconds": 1.5277174999937415, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 13}
+{"dataset": "ETTh1", "scenario": "C2", "model": "S3_Base", "epoch": 1, "train_mae": 0.4857228254830396, "alignment": 0.1430975415824372, "validation_mae": 0.452442322334625, "seconds": 2.052520099998219, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 1}
+{"dataset": "ETTh1", "scenario": "C2", "model": "S3_Base", "epoch": 2, "train_mae": 0.47055959002471265, "alignment": 0.12964851869109237, "validation_mae": 0.44690221332904245, "seconds": 1.9931125000002794, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 2}
+{"dataset": "ETTh1", "scenario": "C2", "model": "S3_Base", "epoch": 3, "train_mae": 0.463521593146854, "alignment": 0.13615542355878854, "validation_mae": 0.4447851404746541, "seconds": 2.0425199000164866, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 3}
+{"dataset": "ETTh1", "scenario": "C2", "model": "S3_Base", "epoch": 4, "train_mae": 0.4582547593263932, "alignment": 0.13959804995928282, "validation_mae": 0.4435428302698983, "seconds": 1.9992961000243668, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 4}
+{"dataset": "ETTh1", "scenario": "C2", "model": "S3_Base", "epoch": 5, "train_mae": 0.45348799265461204, "alignment": 0.14464797889008935, "validation_mae": 0.44213665323087314, "seconds": 2.0112627999915276, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 5}
+{"dataset": "ETTh1", "scenario": "C2", "model": "S3_Base", "epoch": 6, "train_mae": 0.4492359223925037, "alignment": 0.1479404087603828, "validation_mae": 0.44014659505962805, "seconds": 2.014000600000145, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 6}
+{"dataset": "ETTh1", "scenario": "C2", "model": "S3_Base", "epoch": 7, "train_mae": 0.44450788181505085, "alignment": 0.15413356305640422, "validation_mae": 0.4422969890454626, "seconds": 2.0213691999961156, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 6}
+{"dataset": "ETTh1", "scenario": "C2", "model": "S3_Base", "epoch": 8, "train_mae": 0.44025099167117365, "alignment": 0.15584272183017966, "validation_mae": 0.44271640533777346, "seconds": 2.0140182000177447, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 6}
+{"dataset": "ETTh1", "scenario": "C2", "model": "S3_Base", "epoch": 9, "train_mae": 0.43599437489921666, "alignment": 0.1588412175575892, "validation_mae": 0.43738147828297297, "seconds": 1.9960539000167046, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 9}
+{"dataset": "ETTh1", "scenario": "C2", "model": "S3_Base", "epoch": 10, "train_mae": 0.43132943135720714, "alignment": 0.1618781010677785, "validation_mae": 0.4432099953346129, "seconds": 2.0232462999993004, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 9}
+{"dataset": "ETTh1", "scenario": "C2", "model": "S3_Base", "epoch": 11, "train_mae": 0.42799670019267516, "alignment": 0.16251325404938358, "validation_mae": 0.437847356398398, "seconds": 2.019432900007814, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 9}
+{"dataset": "ETTh1", "scenario": "C2", "model": "S3_Base", "epoch": 12, "train_mae": 0.4224216522258005, "alignment": 0.16388631805225654, "validation_mae": 0.4392626162642993, "seconds": 1.9918599000084214, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 9}
+{"dataset": "ETTh1", "scenario": "C2", "model": "S3_Base", "epoch": 13, "train_mae": 0.4184900224208832, "alignment": 0.16368702550729117, "validation_mae": 0.43904098551466586, "seconds": 2.00708609999856, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 9}
+{"dataset": "ETTh1", "scenario": "C2", "model": "S3_Base", "epoch": 14, "train_mae": 0.4131575267256042, "alignment": 0.1632603516365275, "validation_mae": 0.4388943896834176, "seconds": 1.9831181000045035, "train_windows": 5131, "validation_windows": 1695, "best_epoch": 9}
+STREAM ETTh1 C2 0/1695 elapsed=0.1s
+STREAM ETTh1 C2 200/1695 elapsed=3.9s
+STREAM ETTh1 C2 400/1695 elapsed=7.6s
+STREAM ETTh1 C2 600/1695 elapsed=11.3s
+STREAM ETTh1 C2 800/1695 elapsed=15.0s
+STREAM ETTh1 C2 1000/1695 elapsed=18.8s
+STREAM ETTh1 C2 1200/1695 elapsed=22.5s
+STREAM ETTh1 C2 1400/1695 elapsed=26.2s
+STREAM ETTh1 C2 1600/1695 elapsed=30.0s
+CELL COMPLETE ETTh1 C2
+{"dataset": "Weather", "scenario": "C1", "model": "B0", "epoch": 1, "train_mae": 0.4309999390346248, "alignment": 0.0, "validation_mae": 0.3678880543988509, "seconds": 6.976361100008944, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 1}
+{"dataset": "Weather", "scenario": "C1", "model": "B0", "epoch": 2, "train_mae": 0.395792298096813, "alignment": 0.0, "validation_mae": 0.3557808897726371, "seconds": 7.025858800014248, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 2}
+{"dataset": "Weather", "scenario": "C1", "model": "B0", "epoch": 3, "train_mae": 0.3831024149153706, "alignment": 0.0, "validation_mae": 0.34548632037150917, "seconds": 7.309834200015757, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 3}
+{"dataset": "Weather", "scenario": "C1", "model": "B0", "epoch": 4, "train_mae": 0.3764940536603695, "alignment": 0.0, "validation_mae": 0.3413917685814968, "seconds": 6.951622499997029, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 4}
+{"dataset": "Weather", "scenario": "C1", "model": "B0", "epoch": 5, "train_mae": 0.3703706051622118, "alignment": 0.0, "validation_mae": 0.3345166533422822, "seconds": 6.705451499990886, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 5}
+{"dataset": "Weather", "scenario": "C1", "model": "B0", "epoch": 6, "train_mae": 0.3651719545030428, "alignment": 0.0, "validation_mae": 0.33945067268525625, "seconds": 7.29101190000074, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 5}
+{"dataset": "Weather", "scenario": "C1", "model": "B0", "epoch": 7, "train_mae": 0.3619868489508014, "alignment": 0.0, "validation_mae": 0.33866025479629924, "seconds": 6.791175699996529, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 5}
+{"dataset": "Weather", "scenario": "C1", "model": "B0", "epoch": 8, "train_mae": 0.35745972363790984, "alignment": 0.0, "validation_mae": 0.33851271142891975, "seconds": 6.987900600011926, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 5}
+{"dataset": "Weather", "scenario": "C1", "model": "B0", "epoch": 9, "train_mae": 0.3553886336731994, "alignment": 0.0, "validation_mae": 0.3404001069517541, "seconds": 6.539859099983005, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 5}
+{"dataset": "Weather", "scenario": "C1", "model": "B0", "epoch": 10, "train_mae": 0.3536097714709903, "alignment": 0.0, "validation_mae": 0.3362911403397051, "seconds": 7.305052599986084, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 5}
+{"dataset": "Weather", "scenario": "C1", "model": "B1", "epoch": 1, "train_mae": 0.4345875288966641, "alignment": 0.0, "validation_mae": 0.33183799820955157, "seconds": 7.0099358999868855, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 1}
+{"dataset": "Weather", "scenario": "C1", "model": "B1", "epoch": 2, "train_mae": 0.36232392796240614, "alignment": 0.0, "validation_mae": 0.31727989718805294, "seconds": 6.772817200020654, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 2}
+{"dataset": "Weather", "scenario": "C1", "model": "B1", "epoch": 3, "train_mae": 0.3492568382402746, "alignment": 0.0, "validation_mae": 0.30429176687507, "seconds": 7.01459249999607, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 3}
+{"dataset": "Weather", "scenario": "C1", "model": "B1", "epoch": 4, "train_mae": 0.34102831090368874, "alignment": 0.0, "validation_mae": 0.2996238621834587, "seconds": 7.138093399989884, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 4}
+{"dataset": "Weather", "scenario": "C1", "model": "B1", "epoch": 5, "train_mae": 0.33487177019750614, "alignment": 0.0, "validation_mae": 0.2960561752927651, "seconds": 6.683870500011835, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 5}
+{"dataset": "Weather", "scenario": "C1", "model": "B1", "epoch": 6, "train_mae": 0.32879854816592946, "alignment": 0.0, "validation_mae": 0.2967121605959559, "seconds": 6.842068400001153, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 5}
+{"dataset": "Weather", "scenario": "C1", "model": "B1", "epoch": 7, "train_mae": 0.3265484740717486, "alignment": 0.0, "validation_mae": 0.2990596386878671, "seconds": 7.042324699985329, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 5}
+{"dataset": "Weather", "scenario": "C1", "model": "B1", "epoch": 8, "train_mae": 0.3220980993962039, "alignment": 0.0, "validation_mae": 0.29494761421613713, "seconds": 6.97926500000176, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 8}
+{"dataset": "Weather", "scenario": "C1", "model": "B1", "epoch": 9, "train_mae": 0.3198256644222379, "alignment": 0.0, "validation_mae": 0.29622276210506493, "seconds": 7.1196008999831975, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 8}
+{"dataset": "Weather", "scenario": "C1", "model": "B1", "epoch": 10, "train_mae": 0.3174599754893406, "alignment": 0.0, "validation_mae": 0.297792538339919, "seconds": 6.977352600020822, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 8}
+{"dataset": "Weather", "scenario": "C1", "model": "B1", "epoch": 11, "train_mae": 0.31465359961529643, "alignment": 0.0, "validation_mae": 0.29522525016852236, "seconds": 6.925138699996751, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 8}
+{"dataset": "Weather", "scenario": "C1", "model": "B1", "epoch": 12, "train_mae": 0.3119957962102591, "alignment": 0.0, "validation_mae": 0.2971702012851736, "seconds": 7.104857500002254, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 8}
+{"dataset": "Weather", "scenario": "C1", "model": "B1", "epoch": 13, "train_mae": 0.31029314612677705, "alignment": 0.0, "validation_mae": 0.2955086239362055, "seconds": 7.121038300014334, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 8}
+{"dataset": "Weather", "scenario": "C1", "model": "S3_Base", "epoch": 1, "train_mae": 0.3632299074520217, "alignment": 0.23286788196721558, "validation_mae": 0.29891637336669374, "seconds": 8.777805700025056, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 1}
+{"dataset": "Weather", "scenario": "C1", "model": "S3_Base", "epoch": 2, "train_mae": 0.3334354831989634, "alignment": 0.20832526927833359, "validation_mae": 0.2893665456253613, "seconds": 9.355372599995462, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 2}
+{"dataset": "Weather", "scenario": "C1", "model": "S3_Base", "epoch": 3, "train_mae": 0.3236277952842181, "alignment": 0.18326071309711045, "validation_mae": 0.28252883259393363, "seconds": 11.161265500006266, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 3}
+{"dataset": "Weather", "scenario": "C1", "model": "S3_Base", "epoch": 4, "train_mae": 0.318531683097733, "alignment": 0.17541063255030104, "validation_mae": 0.2782915929141683, "seconds": 9.634198800020386, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 4}
+{"dataset": "Weather", "scenario": "C1", "model": "S3_Base", "epoch": 5, "train_mae": 0.3118877541728136, "alignment": 0.17266473438889307, "validation_mae": 0.2847930920556601, "seconds": 9.299806700000772, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 4}
+{"dataset": "Weather", "scenario": "C1", "model": "S3_Base", "epoch": 6, "train_mae": 0.31033088334346065, "alignment": 0.165391279897208, "validation_mae": 0.27621236531476695, "seconds": 9.350835400022333, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 6}
+{"dataset": "Weather", "scenario": "C1", "model": "S3_Base", "epoch": 7, "train_mae": 0.30561186606875695, "alignment": 0.16247144567322647, "validation_mae": 0.2841020125857993, "seconds": 8.791904099984095, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 6}
+{"dataset": "Weather", "scenario": "C1", "model": "S3_Base", "epoch": 8, "train_mae": 0.301866497519955, "alignment": 0.16421056297390302, "validation_mae": 0.2747523643145696, "seconds": 8.938082999986364, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 8}
+{"dataset": "Weather", "scenario": "C1", "model": "S3_Base", "epoch": 9, "train_mae": 0.29808199613351855, "alignment": 0.16403817247845986, "validation_mae": 0.2763440595466657, "seconds": 9.345203300006688, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 8}
+{"dataset": "Weather", "scenario": "C1", "model": "S3_Base", "epoch": 10, "train_mae": 0.29639496506298874, "alignment": 0.16464255342603976, "validation_mae": 0.27387093219049097, "seconds": 9.034767099976307, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 10}
+{"dataset": "Weather", "scenario": "C1", "model": "S3_Base", "epoch": 11, "train_mae": 0.29718432733821537, "alignment": 0.16161091005241415, "validation_mae": 0.2791478806607012, "seconds": 8.924737900000764, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 10}
+{"dataset": "Weather", "scenario": "C1", "model": "S3_Base", "epoch": 12, "train_mae": 0.295085798676421, "alignment": 0.1569678696709643, "validation_mae": 0.2732839135367241, "seconds": 9.36818520000088, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 12}
+{"dataset": "Weather", "scenario": "C1", "model": "S3_Base", "epoch": 13, "train_mae": 0.2903338188909072, "alignment": 0.15818553789152084, "validation_mae": 0.2715705296396697, "seconds": 9.386132199986605, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 13}
+{"dataset": "Weather", "scenario": "C1", "model": "S3_Base", "epoch": 14, "train_mae": 0.28825440670555064, "alignment": 0.1563635929536321, "validation_mae": 0.2737127653951924, "seconds": 9.161089899978833, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 13}
+{"dataset": "Weather", "scenario": "C1", "model": "S3_Base", "epoch": 15, "train_mae": 0.2890392523194024, "alignment": 0.1547600900566121, "validation_mae": 0.2748420754451372, "seconds": 9.002914399985457, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 13}
+{"dataset": "Weather", "scenario": "C1", "model": "S3_Base", "epoch": 16, "train_mae": 0.2940209958611465, "alignment": 0.15069630781013377, "validation_mae": 0.2732491596521683, "seconds": 9.144951099995524, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 13}
+{"dataset": "Weather", "scenario": "C1", "model": "S3_Base", "epoch": 17, "train_mae": 0.2885904715036266, "alignment": 0.15384715556683026, "validation_mae": 0.2769060955411193, "seconds": 9.218712400004733, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 13}
+{"dataset": "Weather", "scenario": "C1", "model": "S3_Base", "epoch": 18, "train_mae": 0.295022750773081, "alignment": 0.14982393095821453, "validation_mae": 0.2858433417303429, "seconds": 9.328127499989932, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 13}
+STREAM Weather C1 0/5223 elapsed=0.1s
+STREAM Weather C1 200/5223 elapsed=4.1s
+STREAM Weather C1 400/5223 elapsed=8.1s
+STREAM Weather C1 600/5223 elapsed=12.2s
+STREAM Weather C1 800/5223 elapsed=16.2s
+STREAM Weather C1 1000/5223 elapsed=20.2s
+STREAM Weather C1 1200/5223 elapsed=24.2s
+STREAM Weather C1 1400/5223 elapsed=28.2s
+STREAM Weather C1 1600/5223 elapsed=32.2s
+STREAM Weather C1 1800/5223 elapsed=36.1s
+STREAM Weather C1 2000/5223 elapsed=40.1s
+STREAM Weather C1 2200/5223 elapsed=44.1s
+STREAM Weather C1 2400/5223 elapsed=48.0s
+STREAM Weather C1 2600/5223 elapsed=52.2s
+STREAM Weather C1 2800/5223 elapsed=56.1s
+STREAM Weather C1 3000/5223 elapsed=59.9s
+STREAM Weather C1 3200/5223 elapsed=63.7s
+STREAM Weather C1 3400/5223 elapsed=67.4s
+STREAM Weather C1 3600/5223 elapsed=71.2s
+STREAM Weather C1 3800/5223 elapsed=74.9s
+STREAM Weather C1 4000/5223 elapsed=78.7s
+STREAM Weather C1 4200/5223 elapsed=82.7s
+STREAM Weather C1 4400/5223 elapsed=86.5s
+STREAM Weather C1 4600/5223 elapsed=90.3s
+STREAM Weather C1 4800/5223 elapsed=94.1s
+STREAM Weather C1 5000/5223 elapsed=97.9s
+STREAM Weather C1 5200/5223 elapsed=101.7s
+CELL COMPLETE Weather C1
+{"dataset": "Weather", "scenario": "C2", "model": "B0", "epoch": 1, "train_mae": 0.42188691293321007, "alignment": 0.0, "validation_mae": 0.3597489874507011, "seconds": 6.656608999997843, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 1}
+{"dataset": "Weather", "scenario": "C2", "model": "B0", "epoch": 2, "train_mae": 0.3940381999630546, "alignment": 0.0, "validation_mae": 0.34654615540777145, "seconds": 7.040823799994541, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 2}
+{"dataset": "Weather", "scenario": "C2", "model": "B0", "epoch": 3, "train_mae": 0.3815889325291438, "alignment": 0.0, "validation_mae": 0.33825751781194563, "seconds": 6.680295199999819, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 3}
+{"dataset": "Weather", "scenario": "C2", "model": "B0", "epoch": 4, "train_mae": 0.3721399681078017, "alignment": 0.0, "validation_mae": 0.3301417534503603, "seconds": 6.9242438999935985, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 4}
+{"dataset": "Weather", "scenario": "C2", "model": "B0", "epoch": 5, "train_mae": 0.36339369135866595, "alignment": 0.0, "validation_mae": 0.33376358937025097, "seconds": 6.955901199980872, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 4}
+{"dataset": "Weather", "scenario": "C2", "model": "B0", "epoch": 6, "train_mae": 0.3572613252164595, "alignment": 0.0, "validation_mae": 0.3277923064764031, "seconds": 6.940829399973154, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 6}
+{"dataset": "Weather", "scenario": "C2", "model": "B0", "epoch": 7, "train_mae": 0.3540456885867833, "alignment": 0.0, "validation_mae": 0.32715884848556503, "seconds": 6.790285900002345, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 7}
+{"dataset": "Weather", "scenario": "C2", "model": "B0", "epoch": 8, "train_mae": 0.35124058725526525, "alignment": 0.0, "validation_mae": 0.33122064859001826, "seconds": 6.706583099992713, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 7}
+{"dataset": "Weather", "scenario": "C2", "model": "B0", "epoch": 9, "train_mae": 0.35161507866939185, "alignment": 0.0, "validation_mae": 0.3329341101642329, "seconds": 6.838660100009292, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 7}
+{"dataset": "Weather", "scenario": "C2", "model": "B0", "epoch": 10, "train_mae": 0.35945052064254307, "alignment": 0.0, "validation_mae": 0.3341084001565049, "seconds": 7.193343599996297, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 7}
+{"dataset": "Weather", "scenario": "C2", "model": "B0", "epoch": 11, "train_mae": 0.3568185959335819, "alignment": 0.0, "validation_mae": 0.3313657652480408, "seconds": 7.073865499987733, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 7}
+{"dataset": "Weather", "scenario": "C2", "model": "B0", "epoch": 12, "train_mae": 0.34862843353158507, "alignment": 0.0, "validation_mae": 0.3325707828275314, "seconds": 7.253701200010255, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 7}
+{"dataset": "Weather", "scenario": "C2", "model": "B1", "epoch": 1, "train_mae": 0.4059532732290673, "alignment": 0.0, "validation_mae": 0.34371984890833246, "seconds": 6.9729899999802, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 1}
+{"dataset": "Weather", "scenario": "C2", "model": "B1", "epoch": 2, "train_mae": 0.37176896221546346, "alignment": 0.0, "validation_mae": 0.33155850231031864, "seconds": 7.048848300008103, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 2}
+{"dataset": "Weather", "scenario": "C2", "model": "B1", "epoch": 3, "train_mae": 0.35796038105512745, "alignment": 0.0, "validation_mae": 0.32476448052905293, "seconds": 7.003608400002122, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 3}
+{"dataset": "Weather", "scenario": "C2", "model": "B1", "epoch": 4, "train_mae": 0.34790010558188167, "alignment": 0.0, "validation_mae": 0.3164958033429866, "seconds": 6.604915200005053, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 4}
+{"dataset": "Weather", "scenario": "C2", "model": "B1", "epoch": 5, "train_mae": 0.342866672975261, "alignment": 0.0, "validation_mae": 0.3168444438940035, "seconds": 7.115159399982076, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 4}
+{"dataset": "Weather", "scenario": "C2", "model": "B1", "epoch": 6, "train_mae": 0.3371303458454717, "alignment": 0.0, "validation_mae": 0.3089443000989428, "seconds": 7.031691700016381, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 6}
+{"dataset": "Weather", "scenario": "C2", "model": "B1", "epoch": 7, "train_mae": 0.3319390945733632, "alignment": 0.0, "validation_mae": 0.3120967945194242, "seconds": 6.616572700004326, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 6}
+{"dataset": "Weather", "scenario": "C2", "model": "B1", "epoch": 8, "train_mae": 0.3279170858112362, "alignment": 0.0, "validation_mae": 0.31249490999350155, "seconds": 6.971846500004176, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 6}
+{"dataset": "Weather", "scenario": "C2", "model": "B1", "epoch": 9, "train_mae": 0.3262441726304097, "alignment": 0.0, "validation_mae": 0.31310184525833995, "seconds": 6.799557500024093, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 6}
+{"dataset": "Weather", "scenario": "C2", "model": "B1", "epoch": 10, "train_mae": 0.32230965486802293, "alignment": 0.0, "validation_mae": 0.30497011870825036, "seconds": 7.0860921000130475, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 10}
+{"dataset": "Weather", "scenario": "C2", "model": "B1", "epoch": 11, "train_mae": 0.3207823762910291, "alignment": 0.0, "validation_mae": 0.31279961016592195, "seconds": 7.175833199988119, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 10}
+{"dataset": "Weather", "scenario": "C2", "model": "B1", "epoch": 12, "train_mae": 0.31923837040774916, "alignment": 0.0, "validation_mae": 0.30326437730789885, "seconds": 6.9460717999900226, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 12}
+{"dataset": "Weather", "scenario": "C2", "model": "B1", "epoch": 13, "train_mae": 0.31975603820139525, "alignment": 0.0, "validation_mae": 0.30824369591183975, "seconds": 6.930462100019213, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 12}
+{"dataset": "Weather", "scenario": "C2", "model": "B1", "epoch": 14, "train_mae": 0.31576986501856547, "alignment": 0.0, "validation_mae": 0.30315776156834007, "seconds": 6.769421700009843, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 14}
+{"dataset": "Weather", "scenario": "C2", "model": "B1", "epoch": 15, "train_mae": 0.3126220151730115, "alignment": 0.0, "validation_mae": 0.3080395363763482, "seconds": 6.803425300022354, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 14}
+{"dataset": "Weather", "scenario": "C2", "model": "B1", "epoch": 16, "train_mae": 0.31238580570403707, "alignment": 0.0, "validation_mae": 0.30785354056854, "seconds": 7.08656319999136, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 14}
+{"dataset": "Weather", "scenario": "C2", "model": "B1", "epoch": 17, "train_mae": 0.31312947011575465, "alignment": 0.0, "validation_mae": 0.30686463338961845, "seconds": 6.9127360000275075, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 14}
+{"dataset": "Weather", "scenario": "C2", "model": "B1", "epoch": 18, "train_mae": 0.3138933307410117, "alignment": 0.0, "validation_mae": 0.31121445871985187, "seconds": 5.5538157999981195, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 14}
+{"dataset": "Weather", "scenario": "C2", "model": "B1", "epoch": 19, "train_mae": 0.31208536184623265, "alignment": 0.0, "validation_mae": 0.3115850485902794, "seconds": 6.809388800000306, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 14}
+{"dataset": "Weather", "scenario": "C2", "model": "S3_Base", "epoch": 1, "train_mae": 0.3786563183787808, "alignment": 0.21466123574909848, "validation_mae": 0.3224957773722364, "seconds": 8.58844069999759, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 1}
+{"dataset": "Weather", "scenario": "C2", "model": "S3_Base", "epoch": 2, "train_mae": 0.3548184483724189, "alignment": 0.21105684075206, "validation_mae": 0.3142517008235938, "seconds": 9.329903500009095, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 2}
+{"dataset": "Weather", "scenario": "C2", "model": "S3_Base", "epoch": 3, "train_mae": 0.3447872244522547, "alignment": 0.19038920582171517, "validation_mae": 0.30496473783354205, "seconds": 8.902014999999665, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 3}
+{"dataset": "Weather", "scenario": "C2", "model": "S3_Base", "epoch": 4, "train_mae": 0.3380617370588854, "alignment": 0.17126456754548208, "validation_mae": 0.3050398409786287, "seconds": 9.086621300026309, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 3}
+{"dataset": "Weather", "scenario": "C2", "model": "S3_Base", "epoch": 5, "train_mae": 0.3308638877361909, "alignment": 0.1537231034258517, "validation_mae": 0.2969854531784509, "seconds": 9.256131199974334, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 5}
+{"dataset": "Weather", "scenario": "C2", "model": "S3_Base", "epoch": 6, "train_mae": 0.3264833271295767, "alignment": 0.14154637568607564, "validation_mae": 0.2982366592820132, "seconds": 8.766363800008548, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 5}
+{"dataset": "Weather", "scenario": "C2", "model": "S3_Base", "epoch": 7, "train_mae": 0.325012071415107, "alignment": 0.13193360191708242, "validation_mae": 0.3007397241644582, "seconds": 9.152006400021492, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 5}
+{"dataset": "Weather", "scenario": "C2", "model": "S3_Base", "epoch": 8, "train_mae": 0.32156673956415793, "alignment": 0.12558852868213055, "validation_mae": 0.2949763186408845, "seconds": 8.97952009999426, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 8}
+{"dataset": "Weather", "scenario": "C2", "model": "S3_Base", "epoch": 9, "train_mae": 0.3173115945028511, "alignment": 0.11815068979815739, "validation_mae": 0.2966636687101143, "seconds": 8.829278600023827, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 8}
+{"dataset": "Weather", "scenario": "C2", "model": "S3_Base", "epoch": 10, "train_mae": 0.31522495977139225, "alignment": 0.11271644394052983, "validation_mae": 0.29181140822823326, "seconds": 8.769771000021137, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 10}
+{"dataset": "Weather", "scenario": "C2", "model": "S3_Base", "epoch": 11, "train_mae": 0.3186140087423424, "alignment": 0.10890546080231252, "validation_mae": 0.2939683957187769, "seconds": 9.12716289999662, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 10}
+{"dataset": "Weather", "scenario": "C2", "model": "S3_Base", "epoch": 12, "train_mae": 0.3133062985092921, "alignment": 0.10306695129605536, "validation_mae": 0.2905989965317788, "seconds": 9.21600220000255, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 12}
+{"dataset": "Weather", "scenario": "C2", "model": "S3_Base", "epoch": 13, "train_mae": 0.3195322657503733, "alignment": 0.10145422528118207, "validation_mae": 0.3146992981461652, "seconds": 9.096738899999764, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 12}
+{"dataset": "Weather", "scenario": "C2", "model": "S3_Base", "epoch": 14, "train_mae": 0.342164086651719, "alignment": 0.09163913208640827, "validation_mae": 0.3041788109946668, "seconds": 9.221377399982885, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 12}
+{"dataset": "Weather", "scenario": "C2", "model": "S3_Base", "epoch": 15, "train_mae": 0.32411065708054065, "alignment": 0.09198595360181057, "validation_mae": 0.29727321205579954, "seconds": 9.11338400002569, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 12}
+{"dataset": "Weather", "scenario": "C2", "model": "S3_Base", "epoch": 16, "train_mae": 0.32063692247410686, "alignment": 0.08903450861521299, "validation_mae": 0.29561756400100875, "seconds": 8.994508899981156, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 12}
+{"dataset": "Weather", "scenario": "C2", "model": "S3_Base", "epoch": 17, "train_mae": 0.31564010684913874, "alignment": 0.08850803189888233, "validation_mae": 0.29374919114679404, "seconds": 9.139200000005076, "train_windows": 18348, "validation_windows": 2588, "best_epoch": 12}
+STREAM Weather C2 0/5223 elapsed=0.1s
+STREAM Weather C2 200/5223 elapsed=4.0s
+STREAM Weather C2 400/5223 elapsed=7.8s
+STREAM Weather C2 600/5223 elapsed=11.7s
+STREAM Weather C2 800/5223 elapsed=15.5s
+STREAM Weather C2 1000/5223 elapsed=19.2s
+STREAM Weather C2 1200/5223 elapsed=23.0s
+STREAM Weather C2 1400/5223 elapsed=26.8s
+STREAM Weather C2 1600/5223 elapsed=30.6s
+STREAM Weather C2 1800/5223 elapsed=34.3s
+STREAM Weather C2 2000/5223 elapsed=38.1s
+STREAM Weather C2 2200/5223 elapsed=41.9s
+STREAM Weather C2 2400/5223 elapsed=45.7s
+STREAM Weather C2 2600/5223 elapsed=49.4s
+STREAM Weather C2 2800/5223 elapsed=53.1s
+STREAM Weather C2 3000/5223 elapsed=56.8s
+STREAM Weather C2 3200/5223 elapsed=60.6s
+STREAM Weather C2 3400/5223 elapsed=64.3s
+STREAM Weather C2 3600/5223 elapsed=68.0s
+STREAM Weather C2 3800/5223 elapsed=72.1s
+STREAM Weather C2 4000/5223 elapsed=75.9s
+STREAM Weather C2 4200/5223 elapsed=79.6s
+STREAM Weather C2 4400/5223 elapsed=83.5s
+STREAM Weather C2 4600/5223 elapsed=87.2s
+STREAM Weather C2 4800/5223 elapsed=91.0s
+STREAM Weather C2 5000/5223 elapsed=94.7s
+STREAM Weather C2 5200/5223 elapsed=98.4s
+CELL COMPLETE Weather C2
+{"dataset": "AQShunyi", "scenario": "C1", "model": "B0", "epoch": 1, "train_mae": 0.5911316911867059, "alignment": 0.0, "validation_mae": 0.5761762978739782, "seconds": 3.344561000005342, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 1}
+{"dataset": "AQShunyi", "scenario": "C1", "model": "B0", "epoch": 2, "train_mae": 0.5615370946427796, "alignment": 0.0, "validation_mae": 0.5633858640376082, "seconds": 3.3969689999939874, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 2}
+{"dataset": "AQShunyi", "scenario": "C1", "model": "B0", "epoch": 3, "train_mae": 0.5483453964894535, "alignment": 0.0, "validation_mae": 0.5582234965507057, "seconds": 3.3701858000131324, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 3}
+{"dataset": "AQShunyi", "scenario": "C1", "model": "B0", "epoch": 4, "train_mae": 0.5431956155168498, "alignment": 0.0, "validation_mae": 0.5513443825042244, "seconds": 3.387803999998141, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 4}
+{"dataset": "AQShunyi", "scenario": "C1", "model": "B0", "epoch": 5, "train_mae": 0.5410295264121213, "alignment": 0.0, "validation_mae": 0.5565105776519916, "seconds": 3.377306599984877, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 4}
+{"dataset": "AQShunyi", "scenario": "C1", "model": "B0", "epoch": 6, "train_mae": 0.5393702033107266, "alignment": 0.0, "validation_mae": 0.55076660740279, "seconds": 3.384474299993599, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 6}
+{"dataset": "AQShunyi", "scenario": "C1", "model": "B0", "epoch": 7, "train_mae": 0.5388868136639975, "alignment": 0.0, "validation_mae": 0.5580246134676221, "seconds": 3.381779799994547, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 6}
+{"dataset": "AQShunyi", "scenario": "C1", "model": "B0", "epoch": 8, "train_mae": 0.5374557079713037, "alignment": 0.0, "validation_mae": 0.5599413108522319, "seconds": 3.400854499981506, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 6}
+{"dataset": "AQShunyi", "scenario": "C1", "model": "B0", "epoch": 9, "train_mae": 0.5380738659139059, "alignment": 0.0, "validation_mae": 0.5566346044002622, "seconds": 3.3659027999965474, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 6}
+{"dataset": "AQShunyi", "scenario": "C1", "model": "B0", "epoch": 10, "train_mae": 0.5392037608140817, "alignment": 0.0, "validation_mae": 0.5561663017634749, "seconds": 3.334772600006545, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 6}
+{"dataset": "AQShunyi", "scenario": "C1", "model": "B0", "epoch": 11, "train_mae": 0.5424038553896126, "alignment": 0.0, "validation_mae": 0.5590194182811697, "seconds": 3.3293522000021767, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 6}
+{"dataset": "AQShunyi", "scenario": "C1", "model": "B1", "epoch": 1, "train_mae": 0.6077479434890981, "alignment": 0.0, "validation_mae": 0.5778797817446587, "seconds": 3.394183199998224, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 1}
+{"dataset": "AQShunyi", "scenario": "C1", "model": "B1", "epoch": 2, "train_mae": 0.5622859637430109, "alignment": 0.0, "validation_mae": 0.5617449548438053, "seconds": 3.354795399995055, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 2}
+{"dataset": "AQShunyi", "scenario": "C1", "model": "B1", "epoch": 3, "train_mae": 0.5498923622757379, "alignment": 0.0, "validation_mae": 0.5592183418384723, "seconds": 3.325209899980109, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 3}
+{"dataset": "AQShunyi", "scenario": "C1", "model": "B1", "epoch": 4, "train_mae": 0.5433055191683623, "alignment": 0.0, "validation_mae": 0.5481491631919023, "seconds": 3.348724100011168, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 4}
+{"dataset": "AQShunyi", "scenario": "C1", "model": "B1", "epoch": 5, "train_mae": 0.5392894748529774, "alignment": 0.0, "validation_mae": 0.5483013360939161, "seconds": 3.3468473999819253, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 4}
+{"dataset": "AQShunyi", "scenario": "C1", "model": "B1", "epoch": 6, "train_mae": 0.5363969543228851, "alignment": 0.0, "validation_mae": 0.5555124771731679, "seconds": 3.32990080001764, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 4}
+{"dataset": "AQShunyi", "scenario": "C1", "model": "B1", "epoch": 7, "train_mae": 0.5334266049364593, "alignment": 0.0, "validation_mae": 0.5506401794115153, "seconds": 3.3103932999947574, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 4}
+{"dataset": "AQShunyi", "scenario": "C1", "model": "B1", "epoch": 8, "train_mae": 0.5320991325232148, "alignment": 0.0, "validation_mae": 0.5645766196503882, "seconds": 3.33386579999933, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 4}
+{"dataset": "AQShunyi", "scenario": "C1", "model": "B1", "epoch": 9, "train_mae": 0.5309434211327254, "alignment": 0.0, "validation_mae": 0.5609646630837253, "seconds": 3.3265077999967616, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 4}
+{"dataset": "AQShunyi", "scenario": "C1", "model": "S3_Base", "epoch": 1, "train_mae": 0.556627094745636, "alignment": 0.07941641100893723, "validation_mae": 0.5426470595099003, "seconds": 4.359615800000029, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 1}
+{"dataset": "AQShunyi", "scenario": "C1", "model": "S3_Base", "epoch": 2, "train_mae": 0.5344499344109026, "alignment": 0.07216445516589229, "validation_mae": 0.5428089200713613, "seconds": 4.412215899996227, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 1}
+{"dataset": "AQShunyi", "scenario": "C1", "model": "S3_Base", "epoch": 3, "train_mae": 0.5265974184852437, "alignment": 0.06813104846086239, "validation_mae": 0.5444628859685894, "seconds": 4.387572800013004, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 1}
+{"dataset": "AQShunyi", "scenario": "C1", "model": "S3_Base", "epoch": 4, "train_mae": 0.522138588633274, "alignment": 0.06622101830467125, "validation_mae": 0.5354923846374747, "seconds": 4.40493069999502, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 4}
+{"dataset": "AQShunyi", "scenario": "C1", "model": "S3_Base", "epoch": 5, "train_mae": 0.519453766704337, "alignment": 0.06325725070629383, "validation_mae": 0.5355726581072177, "seconds": 4.408820000011474, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 4}
+{"dataset": "AQShunyi", "scenario": "C1", "model": "S3_Base", "epoch": 6, "train_mae": 0.5163053627028787, "alignment": 0.06072246619254534, "validation_mae": 0.5405751364715101, "seconds": 4.328419900004519, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 4}
+{"dataset": "AQShunyi", "scenario": "C1", "model": "S3_Base", "epoch": 7, "train_mae": 0.5155963912331984, "alignment": 0.05838798082496491, "validation_mae": 0.5384075790255013, "seconds": 4.324105999985477, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 4}
+{"dataset": "AQShunyi", "scenario": "C1", "model": "S3_Base", "epoch": 8, "train_mae": 0.513436354925296, "alignment": 0.05555119859111821, "validation_mae": 0.5332732814153176, "seconds": 4.4689112000050955, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 8}
+{"dataset": "AQShunyi", "scenario": "C1", "model": "S3_Base", "epoch": 9, "train_mae": 0.5105153296622762, "alignment": 0.055261955145129396, "validation_mae": 0.5391973700540769, "seconds": 4.415442700003041, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 8}
+{"dataset": "AQShunyi", "scenario": "C1", "model": "S3_Base", "epoch": 10, "train_mae": 0.508875160860869, "alignment": 0.05227444346057125, "validation_mae": 0.5340788709602455, "seconds": 4.4733694000169635, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 8}
+{"dataset": "AQShunyi", "scenario": "C1", "model": "S3_Base", "epoch": 11, "train_mae": 0.5082287117381769, "alignment": 0.0518334945378128, "validation_mae": 0.5354930376465453, "seconds": 4.477073100017151, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 8}
+{"dataset": "AQShunyi", "scenario": "C1", "model": "S3_Base", "epoch": 12, "train_mae": 0.5075481356652968, "alignment": 0.05168349339278198, "validation_mae": 0.541086325242881, "seconds": 4.516150200011907, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 8}
+{"dataset": "AQShunyi", "scenario": "C1", "model": "S3_Base", "epoch": 13, "train_mae": 0.5100251843958544, "alignment": 0.04916648491302882, "validation_mae": 0.5321652788722813, "seconds": 4.47004939999897, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 13}
+{"dataset": "AQShunyi", "scenario": "C1", "model": "S3_Base", "epoch": 14, "train_mae": 0.5088067303405949, "alignment": 0.04750956432676754, "validation_mae": 0.5413125647380188, "seconds": 4.463674500002526, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 13}
+{"dataset": "AQShunyi", "scenario": "C1", "model": "S3_Base", "epoch": 15, "train_mae": 0.5081417962817326, "alignment": 0.047436260829673955, "validation_mae": 0.5363585499716118, "seconds": 4.461282600008417, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 13}
+{"dataset": "AQShunyi", "scenario": "C1", "model": "S3_Base", "epoch": 16, "train_mae": 0.5067490282599911, "alignment": 0.04754654441508779, "validation_mae": 0.5350650794179491, "seconds": 4.46758939998108, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 13}
+{"dataset": "AQShunyi", "scenario": "C1", "model": "S3_Base", "epoch": 17, "train_mae": 0.5079157999688131, "alignment": 0.046361487313099435, "validation_mae": 0.5344954672197294, "seconds": 4.462694899993949, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 13}
+{"dataset": "AQShunyi", "scenario": "C1", "model": "S3_Base", "epoch": 18, "train_mae": 0.5070584835084669, "alignment": 0.046075061306448804, "validation_mae": 0.5398477356160221, "seconds": 4.4830587999895215, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 13}
+STREAM AQShunyi C1 0/3459 elapsed=0.1s
+STREAM AQShunyi C1 200/3459 elapsed=3.8s
+STREAM AQShunyi C1 400/3459 elapsed=7.5s
+STREAM AQShunyi C1 600/3459 elapsed=11.1s
+STREAM AQShunyi C1 800/3459 elapsed=15.0s
+STREAM AQShunyi C1 1000/3459 elapsed=18.6s
+STREAM AQShunyi C1 1200/3459 elapsed=22.2s
+STREAM AQShunyi C1 1400/3459 elapsed=25.9s
+STREAM AQShunyi C1 1600/3459 elapsed=29.6s
+STREAM AQShunyi C1 1800/3459 elapsed=33.3s
+STREAM AQShunyi C1 2000/3459 elapsed=36.9s
+STREAM AQShunyi C1 2200/3459 elapsed=40.6s
+STREAM AQShunyi C1 2400/3459 elapsed=44.3s
+STREAM AQShunyi C1 2600/3459 elapsed=47.9s
+STREAM AQShunyi C1 2800/3459 elapsed=51.5s
+STREAM AQShunyi C1 3000/3459 elapsed=55.1s
+STREAM AQShunyi C1 3200/3459 elapsed=58.8s
+STREAM AQShunyi C1 3400/3459 elapsed=62.4s
+CELL COMPLETE AQShunyi C1
+{"dataset": "AQShunyi", "scenario": "C2", "model": "B0", "epoch": 1, "train_mae": 0.5764582116911017, "alignment": 0.0, "validation_mae": 0.5746456566831558, "seconds": 3.422504599991953, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 1}
+{"dataset": "AQShunyi", "scenario": "C2", "model": "B0", "epoch": 2, "train_mae": 0.5574221066170675, "alignment": 0.0, "validation_mae": 0.5659404841454081, "seconds": 3.4042139000084717, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 2}
+{"dataset": "AQShunyi", "scenario": "C2", "model": "B0", "epoch": 3, "train_mae": 0.5466088094959961, "alignment": 0.0, "validation_mae": 0.5573387391266621, "seconds": 3.403228399984073, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 3}
+{"dataset": "AQShunyi", "scenario": "C2", "model": "B0", "epoch": 4, "train_mae": 0.5414494524704166, "alignment": 0.0, "validation_mae": 0.5531657293122165, "seconds": 3.4039540000085253, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 4}
+{"dataset": "AQShunyi", "scenario": "C2", "model": "B0", "epoch": 5, "train_mae": 0.5382976060264681, "alignment": 0.0, "validation_mae": 0.5533855492961698, "seconds": 3.407814599981066, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 4}
+{"dataset": "AQShunyi", "scenario": "C2", "model": "B0", "epoch": 6, "train_mae": 0.5354314806636857, "alignment": 0.0, "validation_mae": 0.5560192801008906, "seconds": 3.469146399991587, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 4}
+{"dataset": "AQShunyi", "scenario": "C2", "model": "B0", "epoch": 7, "train_mae": 0.5331833026160492, "alignment": 0.0, "validation_mae": 0.5561701894366609, "seconds": 3.441129299986642, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 4}
+{"dataset": "AQShunyi", "scenario": "C2", "model": "B0", "epoch": 8, "train_mae": 0.5329233157488465, "alignment": 0.0, "validation_mae": 0.554556615548306, "seconds": 3.449537100008456, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 4}
+{"dataset": "AQShunyi", "scenario": "C2", "model": "B0", "epoch": 9, "train_mae": 0.5339126436988268, "alignment": 0.0, "validation_mae": 0.5551372894153462, "seconds": 3.4459943000110798, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 4}
+{"dataset": "AQShunyi", "scenario": "C2", "model": "B1", "epoch": 1, "train_mae": 0.5821487124712189, "alignment": 0.0, "validation_mae": 0.5737243551652622, "seconds": 3.425261900003534, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 1}
+{"dataset": "AQShunyi", "scenario": "C2", "model": "B1", "epoch": 2, "train_mae": 0.5561081884097467, "alignment": 0.0, "validation_mae": 0.5618513547117022, "seconds": 3.422741699992912, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 2}
+{"dataset": "AQShunyi", "scenario": "C2", "model": "B1", "epoch": 3, "train_mae": 0.5475200098350735, "alignment": 0.0, "validation_mae": 0.5635001609814151, "seconds": 3.43805950001115, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 2}
+{"dataset": "AQShunyi", "scenario": "C2", "model": "B1", "epoch": 4, "train_mae": 0.5411390589058764, "alignment": 0.0, "validation_mae": 0.5569463085332248, "seconds": 3.5441642999940086, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 4}
+{"dataset": "AQShunyi", "scenario": "C2", "model": "B1", "epoch": 5, "train_mae": 0.5365316608200775, "alignment": 0.0, "validation_mae": 0.552668832952522, "seconds": 3.452963899995666, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 5}
+{"dataset": "AQShunyi", "scenario": "C2", "model": "B1", "epoch": 6, "train_mae": 0.5329888989588966, "alignment": 0.0, "validation_mae": 0.5570590453612667, "seconds": 3.401741599984234, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 5}
+{"dataset": "AQShunyi", "scenario": "C2", "model": "B1", "epoch": 7, "train_mae": 0.5297047685991767, "alignment": 0.0, "validation_mae": 0.55753215051816, "seconds": 3.3942402999964543, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 5}
+{"dataset": "AQShunyi", "scenario": "C2", "model": "B1", "epoch": 8, "train_mae": 0.527707062798775, "alignment": 0.0, "validation_mae": 0.5619271092195571, "seconds": 3.420896100025857, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 5}
+{"dataset": "AQShunyi", "scenario": "C2", "model": "B1", "epoch": 9, "train_mae": 0.5279617126733979, "alignment": 0.0, "validation_mae": 0.5643701956781605, "seconds": 3.379527099983534, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 5}
+{"dataset": "AQShunyi", "scenario": "C2", "model": "B1", "epoch": 10, "train_mae": 0.531285415763504, "alignment": 0.0, "validation_mae": 0.5565957769739802, "seconds": 3.4429098999826238, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 5}
+{"dataset": "AQShunyi", "scenario": "C2", "model": "S3_Base", "epoch": 1, "train_mae": 0.5584121415951501, "alignment": 0.10488144916259438, "validation_mae": 0.5544275828177017, "seconds": 4.394349399983184, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 1}
+{"dataset": "AQShunyi", "scenario": "C2", "model": "S3_Base", "epoch": 2, "train_mae": 0.5410027759938152, "alignment": 0.10461671047049798, "validation_mae": 0.5500154272787691, "seconds": 4.46521880000364, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 2}
+{"dataset": "AQShunyi", "scenario": "C2", "model": "S3_Base", "epoch": 3, "train_mae": 0.5343681306926751, "alignment": 0.10166887015652804, "validation_mae": 0.5546288183837782, "seconds": 4.507438400003593, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 2}
+{"dataset": "AQShunyi", "scenario": "C2", "model": "S3_Base", "epoch": 4, "train_mae": 0.5290663706744375, "alignment": 0.09868993710703645, "validation_mae": 0.5464822633778222, "seconds": 4.530818399973214, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 4}
+{"dataset": "AQShunyi", "scenario": "C2", "model": "S3_Base", "epoch": 5, "train_mae": 0.5253891738280196, "alignment": 0.09135023552490158, "validation_mae": 0.5484982409526646, "seconds": 4.441841299994849, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 4}
+{"dataset": "AQShunyi", "scenario": "C2", "model": "S3_Base", "epoch": 6, "train_mae": 0.5226128337207747, "alignment": 0.08795740670221715, "validation_mae": 0.5499094405752452, "seconds": 4.389938300009817, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 4}
+{"dataset": "AQShunyi", "scenario": "C2", "model": "S3_Base", "epoch": 7, "train_mae": 0.5202559730026619, "alignment": 0.08338190142088141, "validation_mae": 0.554179903307035, "seconds": 4.425460900005419, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 4}
+{"dataset": "AQShunyi", "scenario": "C2", "model": "S3_Base", "epoch": 8, "train_mae": 0.5178983275510051, "alignment": 0.08139357567290587, "validation_mae": 0.5543066249836068, "seconds": 4.370361299981596, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 4}
+{"dataset": "AQShunyi", "scenario": "C2", "model": "S3_Base", "epoch": 9, "train_mae": 0.5162974533859206, "alignment": 0.079471606418399, "validation_mae": 0.5555289824709946, "seconds": 4.362091100018006, "train_windows": 10424, "validation_windows": 3459, "best_epoch": 4}
+STREAM AQShunyi C2 0/3459 elapsed=0.1s
+STREAM AQShunyi C2 200/3459 elapsed=3.9s
+STREAM AQShunyi C2 400/3459 elapsed=7.8s
+STREAM AQShunyi C2 600/3459 elapsed=11.6s
+STREAM AQShunyi C2 800/3459 elapsed=15.5s
+STREAM AQShunyi C2 1000/3459 elapsed=19.4s
+STREAM AQShunyi C2 1200/3459 elapsed=23.4s
+STREAM AQShunyi C2 1400/3459 elapsed=27.2s
+STREAM AQShunyi C2 1600/3459 elapsed=31.1s
+STREAM AQShunyi C2 1800/3459 elapsed=35.0s
+STREAM AQShunyi C2 2000/3459 elapsed=38.9s
+STREAM AQShunyi C2 2200/3459 elapsed=42.8s
+STREAM AQShunyi C2 2400/3459 elapsed=46.7s
+STREAM AQShunyi C2 2600/3459 elapsed=50.5s
+STREAM AQShunyi C2 2800/3459 elapsed=54.3s
+STREAM AQShunyi C2 3000/3459 elapsed=58.2s
+STREAM AQShunyi C2 3200/3459 elapsed=62.0s
+STREAM AQShunyi C2 3400/3459 elapsed=65.9s
+CELL COMPLETE AQShunyi C2

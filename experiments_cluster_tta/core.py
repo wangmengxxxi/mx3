@@ -28,22 +28,35 @@ def ffill(x, mask):
     return padded.gather(1, idx)
 
 def repair(x, mask, span=48):
-    """Point j uses strictly earlier raw valid observations within this window.
+    """Dual criteria, strictly earlier *valid observations* (not 48 time slots).
 
-    Warmup <8 samples passes observations through; scale floor 0.05 in train units.
-    Clamped observations, rather than spikes, are propagated into missing positions.
+    mad_diff denotes median(abs(diff(consecutive valid observations))). No future
+    information or synthetic corruption labels enter the detector. Warmup is 8.
     """
-    raw = x.masked_fill(~mask, float('nan'))
-    history = F.pad(raw.transpose(1, 2), (span, 0), value=float('nan'))
-    history = history.unfold(-1, span, 1)[..., :x.shape[1], :]
-    med = history.nanmedian(-1).values.transpose(1, 2)
-    mad = (history - med.transpose(1, 2)[..., None]).abs().nanmedian(-1).values.transpose(1, 2)
-    ready = history.isfinite().sum(-1).transpose(1, 2) >= 8
-    radius = 3.2 * (1.4826 * mad).clamp_min(.05)
-    spike = mask & ready & ((x-med).abs() > radius)
-    clipped = torch.maximum(torch.minimum(x, med+radius), med-radius)
-    clipped = torch.where(ready, clipped, x)
-    return ffill(clipped, mask), spike
+    z=x.transpose(1,2); m=mask.transpose(1,2); b,n,t=z.shape
+    rank=m.long().cumsum(-1)
+    prev=rank-m.long()
+    packed=torch.full((b,n,t+1),float('nan'),device=x.device,dtype=x.dtype)
+    packed.scatter_(-1,torch.where(m,rank,0),z.masked_fill(~m,float('nan')))
+    packed[...,0]=float('nan')
+    ids=(prev[...,None]-torch.arange(span,device=x.device)).clamp_min(0)
+    history=packed.unsqueeze(2).expand(-1,-1,t,-1).gather(-1,ids)
+    med=history.nanmedian(-1).values
+    mad=(history-med[...,None]).abs().nanmedian(-1).values
+    recent=history[...,:3].nanmedian(-1).values
+    diff=(history[...,:-1]-history[...,1:]).abs().nanmedian(-1).values
+    times=torch.arange(t,device=x.device)[None,None,:].expand(b,n,-1)
+    last=torch.where(m,times+1,0).cummax(-1).values
+    last_before=F.pad(last[...,:-1],(1,0))
+    gap=(times+1-last_before).clamp_min(1)
+    scale_long=(1.4826*mad).clamp_min(.05)
+    scale_step=(1.4826*diff).clamp_min(.05)*gap.clamp_max(9).sqrt()
+    ready=prev>=8
+    spike=m & ready & ((z-med).abs()>3.5*scale_long) & ((z-recent).abs()>3.8*scale_step)
+    clipped=torch.maximum(torch.minimum(z,recent+3*scale_step),recent-3*scale_step)
+    # A non-triggering valid observation is preserved exactly, including real peaks.
+    repaired=torch.where(spike,clipped,z).transpose(1,2)
+    return ffill(repaired,mask),spike.transpose(1,2)
 
 class Backbone(nn.Module):
     """Hooks expose fused and pre-denormalization features without replacing DUET."""
@@ -96,9 +109,9 @@ class Calibrator(nn.Module):
     def route(self, g):
         if len(self.adapters) == 1:
             return torch.ones(g.shape[0], 1, device=g.device)
-        scores, ids = (g @ self.centers.T).topk(3, dim=-1)
+        scores, ids = (g @ self.centers.T).topk(2, dim=-1)
         return torch.zeros(g.shape[0], len(self.adapters), device=g.device).scatter(
-            1, ids, (scores/.15).softmax(-1))
+            1, ids, (scores/.07).softmax(-1))
 
     def forward(self, feat, u):
         out = torch.zeros(feat.shape[0], H, feat.shape[1], device=feat.device)
@@ -116,6 +129,7 @@ class Online:
         self.optimizer = torch.optim.Adam(self.cal.parameters(), lr=lr)
         self.robust = robust
         self.updates = 0
+        self.events = 0
         self.audit = []
 
     @torch.no_grad()
@@ -129,41 +143,66 @@ class Online:
         g = descriptor(x, feat)
         return y.detach(), feat.detach(), self.cal.route(g).detach()
 
-    def update(self, obs, mask, t):
+    @torch.no_grad()
+    def feedback(self, obs, mask, t):
         assert len(obs) == len(mask) == t
-        starts = [s for s in (t-H-48, t-H-24, t-H, t-24) if s >= L]
+        starts = [s for s in ([t-H-16*i for i in range(8)]+[t-32,t-16]) if s >= L]
         if not starts:
-            return
-        y, feat, u = self.encode(obs, mask, starts, t)
+            return None
+        start_tensor=torch.tensor(starts,device=obs.device)
+        history_ids=start_tensor[:,None]-torch.arange(L,0,-1,device=obs.device)
+        x,_=repair(obs[history_ids],mask[history_ids])
+        y,feat,_,_=self.base(x)
+        g=descriptor(x,feat)
         targets = torch.zeros_like(y)
-        valid = torch.zeros_like(y, dtype=torch.bool)
+        revealed = torch.zeros_like(y, dtype=torch.bool)
+        # Batched contexts contain no index >=t. Padded suffixes are unobserved.
+        contexts=torch.zeros(len(starts),L+H,obs.shape[1],device=obs.device)
+        context_masks=torch.zeros_like(contexts,dtype=torch.bool)
+        audit=[]
         for i, s in enumerate(starts):
             end = min(s+H, t)
             assert s < end <= t
             length = end-s
             targets[i, :length] = obs[s:end]
-            if self.robust:
-                # Detection context includes history, never observations at or beyond t.
-                _, spikes = repair(obs[s-L:end][None], mask[s-L:end][None])
-                valid[i, :length] = mask[s:end] & ~spikes[0, L:]
-            else:
-                valid[i, :length] = True
-            self.audit.append(dict(t=t, origin=s, target_end=end,
-                                   revealed=length, valid=int(valid[i].sum())))
+            revealed[i,:length]=True
+            contexts[i,:L+length]=obs[s-L:end]
+            context_masks[i,:L+length]=mask[s-L:end]
+            audit.append(dict(t=t,origin=s,target_end=end,revealed=length))
+        _,spikes=repair(contexts,context_masks)
+        robust_valid=revealed & context_masks[:,L:] & ~spikes[:,L:]
+        return (y.detach(),feat.detach(),g.detach(),targets,revealed,robust_valid,audit)
+
+    def update(self, obs, mask, t, bundle=None):
+        assert len(obs)==len(mask)==t
+        bundle=self.feedback(obs,mask,t) if bundle is None else bundle
+        if bundle is None: return
+        y,feat,g,targets,revealed,robust_valid,audit=bundle
+        u=self.cal.route(g).detach()
+        valid=robust_valid if self.robust else revealed
+        for i,entry in enumerate(audit):
+            assert entry['t']==t and entry['target_end']<=t
+            self.audit.append(dict(entry,valid=int(valid[i].sum())))
         if not bool(valid.any()):
             return
-        self.optimizer.zero_grad(set_to_none=True)
-        pred = y + self.cal(feat, u)
-        loss = F.smooth_l1_loss(pred[valid], targets[valid])
-        active = (u > 0).any(0)
-        anchor = sum(p.square().sum() for k, a in enumerate(self.cal.adapters)
-                     if bool(active[k]) for p in a.parameters())
-        (loss + 1e-4 * anchor).backward()
-        for k, a in enumerate(self.cal.adapters):
-            if not bool(active[k]):
-                assert all(p.grad is None or torch.count_nonzero(p.grad) == 0 for p in a.parameters())
-        self.optimizer.step()
-        self.updates += 1
+        active=(u>0).any(0)
+        inactive_before={k:[p.detach().clone() for p in a.parameters()]
+                         for k,a in enumerate(self.cal.adapters) if not bool(active[k])}
+        for _ in range(2):
+            self.optimizer.zero_grad(set_to_none=True)
+            pred=y+self.cal(feat,u)
+            loss=F.smooth_l1_loss(pred[valid],targets[valid])
+            anchor=sum(p.square().sum() for k,a in enumerate(self.cal.adapters)
+                       if bool(active[k]) for p in a.parameters())
+            (loss+1e-4*anchor).backward()
+            for k,a in enumerate(self.cal.adapters):
+                if not bool(active[k]):
+                    assert all(p.grad is None for p in a.parameters())
+            self.optimizer.step()
+            self.updates+=1
+        for k,old in inactive_before.items():
+            assert all(torch.equal(p,q) for p,q in zip(old,self.cal.adapters[k].parameters()))
+        self.events+=1
 
     def step(self, obs_prefix, mask_prefix, t, update=False):
         assert len(obs_prefix) == len(mask_prefix) == t

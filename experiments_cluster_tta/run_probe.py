@@ -1,7 +1,6 @@
 """Train three independent offline models per cell; stream three frozen-base TTA arms.
 
-Default fast feasibility configuration: full chronological splits, training stride 8,
-evaluation stride 8 (C1), aligned 96 (C2), 128-wide original two-layer DUET.
+V2: one persistent stream, uniform origins, dual-criterion repair and replay TTA.
 """
 import argparse
 import copy
@@ -17,7 +16,7 @@ from torch.nn import functional as F
 from sklearn.cluster import KMeans
 from core import ROOT, Backbone, Online, descriptor, repair, ffill, SEED, L, H
 
-OUT = Path(__file__).resolve().parent
+OUT = Path(__file__).resolve().parent/'runs_v2'
 MODELS = ['B0', 'B1', 'S3_Base', 'TTA_Naive_K1', 'TTA_Robust_K1', 'TTA_Cluster_Full']
 
 def seed():
@@ -26,6 +25,25 @@ def seed():
 def append(name, row):
     with (OUT/'logs'/name).open('a', encoding='utf-8') as f:
         f.write(json.dumps(row, ensure_ascii=False)+'\n')
+
+def block_outages(length, channels, rng):
+    """Semi-Markov: geometric connected spells (mean 192), uniform offline 24..72.
+
+    Mean offline fraction is 48/(192+48)=20%; no future values are consulted.
+    """
+    blocked=np.zeros((length,channels),dtype=bool); records=[]
+    for channel in range(channels):
+        pos=0
+        if rng.random()<.2:
+            residual=int(rng.integers(1,73)); blocked[:residual,channel]=True; pos=residual
+        while pos<length:
+            pos+=int(rng.geometric(1/192))
+            if pos>=length: break
+            duration=int(rng.integers(24,73))
+            blocked[pos:min(length,pos+duration),channel]=True
+            records.append(dict(channel=channel,start=pos,duration=duration,end=min(length,pos+duration)))
+            pos+=duration
+    return blocked,records
 
 def load(name, scenario, device):
     path = ROOT/'datasets'/'raw_csv'/('AQShunyi_with_real_NaN.csv' if name=='AQShunyi' else name+'.csv')
@@ -45,16 +63,23 @@ def load(name, scenario, device):
         mask &= rng.random(raw.shape) >= .3
         draw = rng.random(raw.shape)
         obs += 4*((draw < .04).astype(np.float32)-(draw >= .96).astype(np.float32))
+        corruption=dict(random_missing_rate=float((~mask & native).sum()/native.sum()),spike_probability=.08)
     else:
-        unaffected = np.ones(raw.shape[1], bool); unaffected[outage] = False
-        mask &= ~((rng.random(raw.shape)<.1) & unaffected)
-        # One persistent stream. At t=ve+96*j, history tail [t-48,t) is offline.
-        off = ((np.arange(n)-ve)%96) >= 48
-        mask[np.ix_(off, outage)] = False
+        blocked,blocks=block_outages(n,raw.shape[1],rng)
+        packet=rng.random(raw.shape)<.05
+        mask &= ~blocked & ~packet
+        draw=rng.random(raw.shape)
+        obs+=4*((draw<.01).astype(np.float32)-(draw>=.99).astype(np.float32))
+        corruption=dict(block_missing_rate=float(blocked.mean()),random_packet_rate=float(packet.mean()),
+                        spike_probability=.02,blocks=len(blocks),min_block=min(r['duration'] for r in blocks),
+                        max_block=max(r['duration'] for r in blocks),
+                        block_rates_by_channel=blocked.mean(0).tolist(),
+                        split_block_rates={key:float(blocked[a:b].mean()) for key,a,b in
+                                           [('train',0,te),('validation',te,ve),('test',ve,n)]})
     obs[~mask] = 0
     return dict(clean=torch.tensor(clean, device=device), obs=torch.tensor(obs, device=device),
                 mask=torch.tensor(mask, device=device), dates=dates, train_end=te, val_end=ve,
-                columns=list(df.columns), outage=outage.tolist(),
+                columns=list(df.columns), corruption=corruption,
                 source_sha256=hashlib.sha256(path.read_bytes()).hexdigest(), native_missing=int((~native).sum()))
 
 def windows(values, origins, history=True):
@@ -157,15 +182,17 @@ def evaluate(models, data, dataset, scenario, centers, args):
     for step, t in enumerate(origins):
         # Materialize prefix views only; online object never receives clean data.
         obs, mask = data['obs'][:t], data['mask'][:t]
-        score = scenario=='C1' or (t-data['val_end'])%96==0
+        score = True
         with torch.no_grad():
             x, m = obs[-L:][None], mask[-L:][None]
             repaired, _ = repair(x, m)
             base, feat, _, _ = models['S3_Base'](repaired)
             g = descriptor(repaired, feat); u6 = cluster.cal.route(g)
         predictions = dict(S3_Base=base)
+        update_now=(t-data['val_end'])%16==0
+        bundle=cluster.feedback(obs,mask,t) if update_now else None
         for name, arm in online.items():
-            if step%8==0: arm.update(obs, mask, t)
+            if update_now: arm.update(obs, mask, t, bundle=bundle)
             u = u6 if name=='TTA_Cluster_Full' else torch.ones(1, 1, device=device)
             with torch.no_grad(): predictions[name] = base + arm.cal(feat.detach(), u)
         date = data['dates'].iloc[t]
@@ -192,6 +219,7 @@ def evaluate(models, data, dataset, scenario, centers, args):
         rows.append(dict(dataset=dataset, scenario=scenario, model=name, mse=se/count,
                          mae=ae/count, scored_points=int(count), scored_origins=sum(r['model']==name for r in curve),
                          stream_origins=len(origins), updates=online[name].updates if name in online else 0,
+                         update_events=online[name].events if name in online else 0,
                          stream_seconds=time.perf_counter()-started))
     for name, arm in online.items():
         assert all(torch.equal(v, frozen[k]) for k,v in arm.base.state_dict().items())
@@ -200,7 +228,7 @@ def evaluate(models, data, dataset, scenario, centers, args):
             assert entry['target_end'] <= entry['t']
         append('audit.jsonl', dict(dataset=dataset, scenario=scenario, model=name, updates=arm.updates,
               feedback_samples=len(arm.audit), max_target_end_minus_t=max(r['target_end']-r['t'] for r in arm.audit),
-              partial_samples=sum(r['revealed']==24 for r in arm.audit),
+              update_events=arm.events,partial_samples=sum(r['revealed'] in (16,32) for r in arm.audit),
               valid_points=sum(r['valid'] for r in arm.audit), backbone_has_grad=any(p.grad is not None for p in arm.base.parameters()),
               backbone_bitwise_unchanged=True))
     return rows, curve, activation
@@ -208,12 +236,13 @@ def evaluate(models, data, dataset, scenario, centers, args):
 def main():
     global OUT
     parser=argparse.ArgumentParser()
-    for flag, value in [('epochs',20), ('patience',5), ('width',128), ('batch-size',64),
-                        ('train-stride',8), ('val-stride',24), ('test-stride',8)]:
+    for flag, value in [('epochs',20), ('patience',5), ('width',512), ('batch-size',64),
+                        ('train-stride',2), ('val-stride',2), ('test-stride',2)]:
         parser.add_argument('--'+flag, type=int, default=value)
     parser.add_argument('--tta-lr',type=float,default=.001)
     parser.add_argument('--output-dir',type=Path,default=OUT)
     args=parser.parse_args()
+    assert args.train_stride==args.val_stride==args.test_stride==2
     OUT=args.output_dir.resolve()
     for directory in ('logs','tables','figures','cache'): (OUT/directory).mkdir(exist_ok=True,parents=True)
     if (OUT/'logs'/'epochs.jsonl').exists():
@@ -224,7 +253,11 @@ def main():
     device=torch.device('cuda' if torch.cuda.is_available() else 'cpu')
     metadata=dict(args={k:str(v) if isinstance(v,Path) else v for k,v in vars(args).items()},seed=SEED,torch=torch.__version__, device=str(device),
                   gpu=torch.cuda.get_device_name(0) if device.type=='cuda' else None,
-                  started_utc=pd.Timestamp.now(tz='UTC').isoformat(), protocol='persistent-stream-v1')
+                  started_utc=pd.Timestamp.now(tz='UTC').isoformat(), protocol='persistent-block-v2',
+                  route_top_k=2,route_temperature=.07,update_every_observations=16,
+                  mature_feedback_windows=8,partial_feedback_lengths=[32,16],adam_steps_per_event=2,
+                  source_sha256={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in
+                                 [Path(__file__),Path(__file__).with_name('core.py')]})
     (OUT/'logs'/'run_config.json').write_text(json.dumps(metadata,indent=2))
     metrics=[]; curves=[]; acts=[]
     for dataset in ('ETTh1','Weather','AQShunyi'):
