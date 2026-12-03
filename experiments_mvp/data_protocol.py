@@ -84,7 +84,10 @@ def load_series(name, scenario, device, noise_channels=False):
     outage = np.zeros(channels, dtype=bool)
     rng = np.random.default_rng(SEED)
     if scenario == "S2":
-        outage[rng.choice(channels, size=max(1, round(channels * .3)), replace=False)] = True
+        # Preserve the same physical outages when adding diagnostic noise channels.
+        physical_channels = channels - 2 if noise_channels else channels
+        count = max(1, round(physical_channels * .3))
+        outage[rng.choice(physical_channels, size=count, replace=False)] = True
     if scenario == "S3":
         if name != "AQShunyi":
             raise ValueError("S3 requires AQShunyi's recorded missing observations")

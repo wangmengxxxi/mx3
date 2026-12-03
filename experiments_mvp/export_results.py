@@ -19,7 +19,7 @@ MODELS = {"zero": "Original DUET", "interp": "Forward fill + DUET", "M1": "M1",
 BLUE, ORANGE, INK, GRID = "#1a6c95", "#ba512a", "#243248", "#dce4eb"
 plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 9, "axes.spines.top": False,
                      "axes.labelcolor": INK, "xtick.color": INK, "ytick.color": INK,
-                     "axes.titleweight": "semibold", "savefig.facecolor": "white"})
+                     "axes.titleweight": "bold", "savefig.facecolor": "white"})
 
 
 def write_csv(path, rows):
@@ -46,11 +46,16 @@ def plot_membership(run):
     fig, ax = plt.subplots(figsize=(6.1, 8.0), layout="constrained")
     heat = ax.imshow(membership, vmin=0, cmap="viridis", aspect="auto")
     ax.set_xticks(range(len(columns)), columns)
-    ax.set_yticks(range(len(names)), names)
+    labels = {
+        "SWDR (W/m�)": "SWDR (W/m²)",
+        "PAR (�mol/m�/s)": "PAR (µmol/m²/s)",
+        "max. PAR (�mol/m�/s)": "max. PAR (µmol/m²/s)",
+    }
+    ax.set_yticks(range(len(names)), [labels.get(name, name) for name in names])
     ax.tick_params(length=0, pad=5)
     for label in ax.get_yticklabels()[-2:]:
         label.set_color(ORANGE)
-        label.set_weight("semibold")
+        label.set_weight("bold")
     ax.axhline(len(names) - 2.5, color="white", linewidth=1.0)
     ax.set_title("Weather channel memberships", loc="left", pad=12)
     fig.colorbar(heat, ax=ax, shrink=.76, label="Mean test membership")
@@ -66,23 +71,25 @@ def plot_routing(results):
         numbers = [row["agreement_pct"] for row in rows]
         mse = [row["mse_norm"] for row in rows]
         x = np.arange(len(ids))
-        bars = ax.bar(x, numbers, width=.50, color=BLUE)
-        ax.bar_label(bars, fmt="%.1f", padding=3, fontsize=8, color=BLUE)
+        bars = ax.bar(x - .12, numbers, width=.44, color=BLUE)
+        ax.bar_label(bars, fmt="%.1f", padding=-20, fontsize=8, color="white")
         ax.set_ylim(0, 110)
+        ax.set_xlim(-.51, 2.55)
         ax.set_xticks(x, labels, fontsize=8)
         ax.set_title(name, pad=8)
         ax.set_axisbelow(True)
         ax.grid(axis="y", color=GRID, linewidth=.7)
         right = ax.twinx()
-        right.plot(x, mse, color=ORANGE, marker="o", markersize=5, linewidth=1.3)
+        right.plot(x + .18, mse, color=ORANGE, marker="o", markersize=5, linewidth=1.3)
         right.set_ylim(0, max(mse) * 1.26)
         right.tick_params(axis="y", colors=ORANGE)
         for index, value in enumerate(mse):
-            right.annotate(f"{value:.3f}", (index, value), xytext=(0, -14),
-                           textcoords="offset points", ha="center", color=ORANGE, fontsize=8)
+            right.annotate(f"{value:.3f}", (index + .18, value), xytext=(5, 6),
+                           textcoords="offset points", ha="left", color=ORANGE, fontsize=8,
+                           bbox={"facecolor": "white", "edgecolor": "none", "pad": .8})
         right.set_ylabel("Normalized MSE", color=ORANGE)
     axes[0].set_ylabel("Exact Top-2 agreement (%)", color=BLUE)
-    fig.suptitle("Temporal routing under short compound damage (S1)", weight="semibold")
+    fig.suptitle("Temporal routing under short compound damage (S1)", weight="bold")
     save(fig, "fig2_routing_consistency_bar")
 
 
@@ -135,7 +142,7 @@ def markdown_table(rows, fields):
     return "\n".join(formatted)
 
 
-def build_report(metadata, rows, trio, complete):
+def build_report(metadata, rows, trio, complete, logs):
     options = metadata["options"]
     text = [
         "# 受损传感数据预测 MVP 实验结果",
@@ -158,13 +165,14 @@ def build_report(metadata, rows, trio, complete):
         "S2 对固定随机抽取的约 30% 通道屏蔽最近 48 步，其余通道独立丢弃 10% 观测。"
         "S3 使用真实 NaN，仅在测试阶段对 PM2.5 和 TEMP 加入末尾 24 步断连。",
         "- AQShunyi 保留输入中的真实缺失。所有 AQShunyi 组使用 96 步、全部通道均有真实标签的窗口，"
-        "表中记录筛选前后数量。前向填充是本实验因果插补基线，首个观测前使用归一化空间的零值。",
+        "表中记录筛选前后数量，因此顺义结果适用于这批有完整标签的窗口。前向填充只使用最近一次有效观测，"
+        "首个观测前使用归一化空间的零值。Weather 保留 TFB 文件的行序，包括一处重复时间戳。",
         "- 预测时间点之前的历史是模型输入的唯一观测来源。MAD 检测用过去 16 步的已观测值，"
         "MaskRevIN 逐点使用截至当前的有效样本，趋势使用 25 步尾部窗口。原版 CCM 在鲁棒 TCM 中"
         "使用屏蔽后因果前向填充的稳定历史计算频域掩码。",
         "- Top-2 一致率按窗口和通道计数，比较无噪声路由 logits 的无序专家集合。干净历史仅用于"
         "训练蒸馏及 S1 路由诊断。测试预测独立使用受损输入。显存为 PyTorch 峰值分配，"
-        "单位为十进制 MB。Epoch 耗时含训练批次，验证单独计时之外。",
+        "单位为十进制 MB。每轮耗时覆盖训练批次和设备同步，验证在该计时结束后进行。",
         "## 数据划分",
     ]
     datasets = [next((r for r in rows if r["dataset"] == name and not r["noise"]), None)
@@ -192,13 +200,29 @@ def build_report(metadata, rows, trio, complete):
     if complete:
         text.append("## 观察")
         for name in ("ETTh1", "Weather"):
+            clean = results[(name, "clean", "zero")]
+            s1 = results[(name, "S1", "zero")]
+            s2 = results[(name, "S2", "zero")]
+            text.append(f"- {name} 补零 DUET 的干净 MSE 为 {clean['mse_norm']:.4f}，"
+                        f"S1 为 {s1['mse_norm']:.4f}，S2 为 {s2['mse_norm']:.4f}。")
             baseline = results[(name, "S1", "zero")]
             aligned = results[(name, "S1", "M4")]
             representation = results[(name, "S1", "M2")]
+            tcm = results[(name, "S1", "M1")]
+            best_alignment = min((results[(name, "S1", m)] for m in ("M1", "M2", "M3", "M4")),
+                                 key=lambda r: r["mse_norm"])
             text.append(f"- {name} S1 中，原版、表征对齐和软路由对齐的一致率分别为 "
                         f"{baseline['agreement_pct']:.2f}%、{representation['agreement_pct']:.2f}%、"
                         f"{aligned['agreement_pct']:.2f}%。对应 MSE 分别为 {baseline['mse_norm']:.4f}、"
-                        f"{representation['mse_norm']:.4f}、{aligned['mse_norm']:.4f}。")
+                        f"{representation['mse_norm']:.4f}、{aligned['mse_norm']:.4f}。M4 相对 M1 的一致率差值为 "
+                        f"{aligned['agreement_pct'] - tcm['agreement_pct']:+.2f} 个百分点，MSE 差值为 "
+                        f"{aligned['mse_norm'] - tcm['mse_norm']:+.4f}。四组中最低 MSE 来自 "
+                        f"{best_alignment['model']}（{best_alignment['mse_norm']:.4f}）。")
+        weather_repr = logs["Weather_S1_M2"]
+        repr_losses = weather_repr["epochs"]
+        text.append(f"- Weather S1 的 M2 表征对齐损失从首轮 {repr_losses[0]['alignment_loss']:.2f} "
+                    f"变为末轮 {repr_losses[-1]['alignment_loss']:.2f}，验证 MAE 选择了第 "
+                    f"{weather_repr['result']['best_epoch']} 轮。报告保留统一的对齐权重。")
         for name, scenario in (("ETTh1", "S2"), ("Weather", "S2"), ("AQShunyi", "S2"), ("AQShunyi", "S3")):
             group = [r for (d, s, _), r in results.items() if d == name and s == scenario]
             strongest = min(group, key=lambda r: r["mse_norm"])
@@ -210,17 +234,19 @@ def build_report(metadata, rows, trio, complete):
         mem = np.array(membership_record["membership"])
         multi = int(((mem[:-2] >= .05).sum(axis=1) >= 2).sum())
         noise_max = mem[-2:].max(1)
+        text.append("- Weather 白噪声诊断沿用未扩展数据的 S2 物理通道断连集合，两条白噪声通道接受 10% 点缺失。")
         text.append(f"- Weather 测试均值中，{multi}/{len(mem)-2} 个真实通道至少对两个簇达到 "
                     f"0.05 隶属度。Noise_1/Noise_2 的最大簇隶属度分别为 "
-                    f"{noise_max[0]:.4f}、{noise_max[1]:.4f}。0.05 用于描述图中激活程度。")
+                    f"{noise_max[0]:.4f}、{noise_max[1]:.4f}。两条噪声通道均有簇超过用于描述激活程度的 0.05，未观察到整行近零归属。")
         text.append(f"- 断连曲线使用 Weather 首个测试起点 {curve['origin']} 的第一个断连通道 "
                     f"`{curve['channel']}`，选取规则在评估前固定。")
     text += ["## 复现范围",
              "原版模型直接调用仓库中的 DUETModel，新增模型和受损流程由独立驱动运行。"
-             "三组对照共用同一优化配置与数据协议。当前结果为短预算、单随机种子的可行性验证，"
+             f"各场景内的对照共用同一优化配置与数据协议。当前结果来自 {options['epochs']} 轮上限、"
+             "单随机种子的可行性验证，"
              "只支持描述本次测量中的差异。Weather/ETTh1 的官方训练宽度和 100 轮上限可通过 "
              "`--official` 复跑。S3 对应具有真实缺失记录的 AQShunyi。",
-             "图表与代码的运行命令见 [README](README.md)。"]
+             "[运行说明](README.md) · [逐轮日志](logs/mvp_trials.jsonl) · [原始指标表](tables/mvp_metrics.csv)"]
     return "\n\n".join(text) + "\n"
 
 
@@ -261,7 +287,7 @@ def main():
         plot_routing(results)
     if curve and "Weather_S2_zero" in logs:
         plot_curve(logs["Weather_S2_zero"], logs["Weather_S2_full"])
-    report = build_report(metadata, rows, (results, membership_record, curve), not missing)
+    report = build_report(metadata, rows, (results, membership_record, curve), not missing, logs)
     if missing:
         report += "\n## 待完成\n\n" + "\n".join(f"- {key}" for key in missing) + "\n"
     (ROOT / "MVP_实验结果汇总报告.md").write_text(report, encoding="utf-8")
