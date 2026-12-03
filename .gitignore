@@ -5,10 +5,13 @@ __pycache__/
 *.pyc
 .claude/
 
-# 数据集、特征与模型权重
-data/
-**/data/
+# 数据集大文件、运行结果与模型权重（注意：不要写 **/data/ 以免误屏蔽 code/DUET/ts_benchmark/data/ 源码包！）
+/data/
 **/amgc_data/
+code/DUET/dataset/forecasting/*.csv
+code/DUET/result/
+datasets/raw_csv/*.csv
+!datasets/raw_csv/*_with_real_NaN.csv
 *.pt
 *.pth
 *.ckpt
@@ -30,10 +33,10 @@ data/
 **/download_parts/
 **/proxy_runtime/
 
-# 第三方代码（部分仓库无明确许可证，不公开再分发）
-**/third_party/
+# 第三方参考对比仓库（保留 code/DUET 内部自身的 third_party 源码包不被屏蔽）
+/third_party/
 **/amgc_work/
-**/references/
+code/references/
 
 # 论文 PDF 与抓取的网页原文（版权归原作者/网站）
 *.pdf
