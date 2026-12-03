@@ -79,6 +79,12 @@ def prepare_standard_datasets():
 
 
 def prepare_beijing_air_quality():
+    stations = {"Shunyi": "AQShunyi", "Wanliu": "AQWan"}
+    if all(os.path.exists(os.path.join(RAW_DIR, f"{name}_with_real_NaN.csv"))
+           for name in stations.values()):
+        for name in stations.values():
+            convert_air_quality(name)
+        return
     zip_path = os.path.join(RAW_DIR, "beijing_air_quality_uci.zip")
     try:
         download_file(UCI_AQ_URL, zip_path)
@@ -90,32 +96,34 @@ def prepare_beijing_air_quality():
             else:
                 inner_zf = zf
 
-            station_map = {
-                "Shunyi": "AQShunyi",
-                "Wanliu": "AQWan",
-            }
             num_cols = ["PM2.5", "PM10", "SO2", "NO2", "CO", "O3", "TEMP", "PRES", "DEWP", "RAIN", "WSPM"]
             for member in inner_zf.namelist():
-                for key, out_prefix in station_map.items():
+                for key, out_prefix in stations.items():
                     if key in member and member.endswith(".csv"):
                         df = pd.read_csv(io.BytesIO(inner_zf.read(member)))
                         dates = pd.to_datetime(df[["year", "month", "day", "hour"]]).dt.strftime("%Y-%m-%d %H:%M:%S")
                         df_raw_missing = pd.concat([pd.Series(dates, name="date"), df[num_cols]], axis=1)
                         # 1) 保存保留真实 NaN 缺失的原始宽表（供真实受损观测实验直接读取掩码！）
                         raw_nan_path = os.path.join(RAW_DIR, f"{out_prefix}_with_real_NaN.csv")
-                        df_raw_missing.to_csv(raw_nan_path, index=False)
+                        if not os.path.exists(raw_nan_path):
+                            df_raw_missing.to_csv(raw_nan_path, index=False)
                         missing_rate = df_raw_missing[num_cols].isna().mean().mean() * 100
                         print(f"[Real-Missing Saved] {out_prefix}_with_real_NaN.csv (真实总体缺失率: {missing_rate:.2f}%)")
 
-                        # 2) 生成线性插值完整版供 TFB 基线直接加载
-                        df_interp = df_raw_missing.copy()
-                        df_interp[num_cols] = df_interp[num_cols].interpolate(method="linear", limit_direction="both")
-                        tfb_path = os.path.join(TFB_DIR, f"{out_prefix}.csv")
-                        if not os.path.exists(tfb_path):
-                            wide_to_tfb_long(df_interp, tfb_path)
-                            print(f"[Convert -> TFB] {out_prefix}.csv")
+                        convert_air_quality(out_prefix)
     except Exception as e:
         print(f"[Warn] UCI Air Quality download skipped or failed: {e}")
+
+
+def convert_air_quality(name):
+    """Build the legacy complete TFB export. Missing-data experiments use the raw CSV."""
+    tfb_path = os.path.join(TFB_DIR, f"{name}.csv")
+    if not os.path.exists(tfb_path):
+        df = pd.read_csv(os.path.join(RAW_DIR, f"{name}_with_real_NaN.csv"))
+        values = df.columns.drop("date")
+        df[values] = df[values].interpolate(method="linear", limit_direction="both")
+        wide_to_tfb_long(df, tfb_path)
+        print(f"[Convert -> TFB] {name}.csv")
 
 
 def build_forecast_meta():
