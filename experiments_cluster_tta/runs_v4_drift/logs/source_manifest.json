@@ -1,0 +1,13 @@
+{
+  "source_sha256": {
+    "core_v4.py": "a4ecb59ff221e3da034b4caacb1bb39294e4db180611301e1f438cf55bdd9859",
+    "run_v4_drift.py": "f7f82ffeacd2349402e1fb59358d0808247ede5f468fd39222e25d738c983bd5",
+    "test_v4_causality.py": "b1e36176c7b7e6382588f9c67cc9fe639e5b7a8c04aeccdb763b5a7a17c7f7dc",
+    "verify_v4.py": "433621bdbece10a7e0ecdf936fe0f75ff90b1bfc84feda5053096760a7c01028",
+    "export_v4.py": "16acb3aefd9171dd96f6ae4eadf89c8d2864e49da263c0849d6efb81d2bf8377",
+    "core.py": "2aee4181bd2f0cde7c096e2f665d75e24cdf839627201580076b252163b57e39",
+    "run_probe.py": "e36cc0784d579f1679cfda45a943334867ff7f95e3afea9ccc0b2f50fcf690b1"
+  },
+  "adjudication_policy_sha256": "da7f9d8fc460b84daa27dae014bfcf4a320bce0ec065ea4109a03fc4f5b4bf4e",
+  "all_18_v2_weight_hashes_still_match_v3_record": true
+}

@@ -1,0 +1,8 @@
+{"dataset": "ETTh1", "scenario": "C1", "selection_lock_sha256": "4816f720bffd87f7f4aa6e922c3274e82112f0d05e0747f2fd90cc7c5c3c6de1", "started_utc": "2026-12-03T13:27:55.037992+00:00", "test_runs": 1}
+{"dataset": "ETTh1", "scenario": "C2", "selection_lock_sha256": "4816f720bffd87f7f4aa6e922c3274e82112f0d05e0747f2fd90cc7c5c3c6de1", "started_utc": "2026-12-03T13:29:02.360362+00:00", "test_runs": 1}
+{"dataset": "ETTh2", "scenario": "C1", "selection_lock_sha256": "4816f720bffd87f7f4aa6e922c3274e82112f0d05e0747f2fd90cc7c5c3c6de1", "started_utc": "2026-12-03T13:30:11.421881+00:00", "test_runs": 1}
+{"dataset": "ETTh2", "scenario": "C2", "selection_lock_sha256": "4816f720bffd87f7f4aa6e922c3274e82112f0d05e0747f2fd90cc7c5c3c6de1", "started_utc": "2026-12-03T13:31:18.469278+00:00", "test_runs": 1}
+{"dataset": "AQShunyi", "scenario": "C1", "selection_lock_sha256": "4816f720bffd87f7f4aa6e922c3274e82112f0d05e0747f2fd90cc7c5c3c6de1", "started_utc": "2026-12-03T13:32:26.129114+00:00", "test_runs": 1}
+{"dataset": "AQShunyi", "scenario": "C2", "selection_lock_sha256": "4816f720bffd87f7f4aa6e922c3274e82112f0d05e0747f2fd90cc7c5c3c6de1", "started_utc": "2026-12-03T13:33:34.020983+00:00", "test_runs": 1}
+{"dataset": "Weather", "scenario": "C1", "selection_lock_sha256": "4816f720bffd87f7f4aa6e922c3274e82112f0d05e0747f2fd90cc7c5c3c6de1", "started_utc": "2026-12-03T13:34:42.091365+00:00", "test_runs": 1}
+{"dataset": "Weather", "scenario": "C2", "selection_lock_sha256": "4816f720bffd87f7f4aa6e922c3274e82112f0d05e0747f2fd90cc7c5c3c6de1", "started_utc": "2026-12-03T13:36:26.215886+00:00", "test_runs": 1}

@@ -1,0 +1,3 @@
+{
+  "console_text": "test_actual_cached_route_pipeline (__main__.V4Tests.test_actual_cached_route_pipeline) ... ok\ntest_eval_batch_semantics (__main__.V4Tests.test_eval_batch_semantics) ... ok\ntest_future_with_dynamic_slots (__main__.V4Tests.test_future_with_dynamic_slots) ... ok\ntest_zero_and_inactive_with_momentum (__main__.V4Tests.test_zero_and_inactive_with_momentum) ... ok\n\n----------------------------------------------------------------------\nRan 4 tests in 4.029s\n\nOK\n"
+}

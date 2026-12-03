@@ -1,0 +1,112 @@
+{
+  "started_utc": "2026-12-03T13:22:35.614201+00:00",
+  "splits": {
+    "ETTh1": [
+      2880,
+      3600,
+      12240,
+      2
+    ],
+    "ETTh2": [
+      2880,
+      3600,
+      12240,
+      2
+    ],
+    "AQShunyi": [
+      4320,
+      5400,
+      14040,
+      2
+    ],
+    "Weather": [
+      17280,
+      21600,
+      47520,
+      4
+    ]
+  },
+  "grid": [
+    [
+      0.0003,
+      0.0001
+    ],
+    [
+      0.0003,
+      0.001
+    ],
+    [
+      0.0003,
+      0.01
+    ],
+    [
+      0.001,
+      0.0001
+    ],
+    [
+      0.001,
+      0.001
+    ],
+    [
+      0.001,
+      0.01
+    ],
+    [
+      0.003,
+      0.0001
+    ],
+    [
+      0.003,
+      0.001
+    ],
+    [
+      0.003,
+      0.01
+    ],
+    [
+      0.0,
+      0.01
+    ]
+  ],
+  "seed": 2021,
+  "gpu": "NVIDIA GeForce RTX 5060",
+  "epochs": 15,
+  "patience": 4,
+  "width": 512,
+  "batch_size": 64,
+  "synthetic_target_drift": false,
+  "backbone_eval_encoding": "single-sample fixed RNG, same cache static/online",
+  "source_sha256": {
+    "run_v4_drift.py": "f7f82ffeacd2349402e1fb59358d0808247ede5f468fd39222e25d738c983bd5",
+    "core_v4.py": "a4ecb59ff221e3da034b4caacb1bb39294e4db180611301e1f438cf55bdd9859",
+    "core.py": "2aee4181bd2f0cde7c096e2f665d75e24cdf839627201580076b252163b57e39",
+    "run_probe.py": "e36cc0784d579f1679cfda45a943334867ff7f95e3afea9ccc0b2f50fcf690b1"
+  },
+  "completed_utc": "2026-12-03T13:38:09.729278+00:00",
+  "weight_sha256": {
+    "AQShunyi_C1_B0.pt": "d9667a902e39bff92234b6c849b2287a8a1307b0cdf3d2d77ba1ce5509f44809",
+    "AQShunyi_C1_B1.pt": "2ec7fe93a6fc9caa7d3fa193e0876300a1a071ead206b0cc16e6e0cf0bee6d93",
+    "AQShunyi_C1_S3_Base.pt": "1187618394202a061d17159d2450320969764ec5263f264697cde5f5779756db",
+    "AQShunyi_C2_B0.pt": "b62f33b42f91d1ae53f12065d20ffb5292bab9a0707bd0d33274b0565ba55e55",
+    "AQShunyi_C2_B1.pt": "9bbfbba017c81b4199483fb70a6e7e55a854ae8f2169ce77e42b29698b28bcf8",
+    "AQShunyi_C2_S3_Base.pt": "8589cb8d55c04b919162792fb5c9c6e14e0e7d54a919f48806f8b861063c23d2",
+    "ETTh1_C1_B0.pt": "0e08c9d1144872b56808268c4cb06397127527ec8b4c94e41f3aa548468519ab",
+    "ETTh1_C1_B1.pt": "6b0acb41db9cce7add9f5f4d0d6a515301b3dd5d25fc9bcc907a39ed6c6d54e8",
+    "ETTh1_C1_S3_Base.pt": "353ed66629dc9256df9c72b482c9de291ffdbe29051275b8f6fc7c5c164d297c",
+    "ETTh1_C2_B0.pt": "7cd36cf190981254aac2147b23fc7247350bd5d05ccad063dffbc1511ebe1261",
+    "ETTh1_C2_B1.pt": "129dbfde20acd889debea6d8268de336af6252dbe390da205f8d1c87ea4c3d5e",
+    "ETTh1_C2_S3_Base.pt": "25dbf520d95738f409103853604e0ae0768abe73c30b57c6e2fedd99ef2ee93e",
+    "ETTh2_C1_B0.pt": "64b430b0731109dbc4a0d1cddc2280a605a5eee4736a0c4236b3db692b5c4de3",
+    "ETTh2_C1_B1.pt": "c24b82eade4f6312bc98ac3f41679a6acc0c194fbfdef1d94411d4f32c33b514",
+    "ETTh2_C1_S3_Base.pt": "3bff6692520b71c353bd4eff55bfc0bbd41b933a0a5f535e37ed474d5c5b0648",
+    "ETTh2_C2_B0.pt": "57e7a93bae76f6fe32e0370d25b343e4efd8e030ea00e24eea8010825ae33a1b",
+    "ETTh2_C2_B1.pt": "aa740af60267e571f473fd758309f879b3985b91054ae11ecc3c7ceb4de89d24",
+    "ETTh2_C2_S3_Base.pt": "48c14704a3e800d46617e59698d93811a8f2f9c01b9f9ad8e9a0b5ccb732b38e",
+    "Weather_C1_B0.pt": "321cbb314537b1e386cafc46be38a6cfc55c91c76c268c148915884ccee3f50d",
+    "Weather_C1_B1.pt": "06499fb8977511433c6c9796b82979e46b46a09c9d61404299c983db0437e0b7",
+    "Weather_C1_S3_Base.pt": "5fa687ec933549144fd16e6bdced67aa237b4d9c8da350b2432c9695eb469085",
+    "Weather_C2_B0.pt": "6292bd8d2773b1b2c0b42df64a57579f242cfee7d64bd734942cd1f09444c614",
+    "Weather_C2_B1.pt": "deefe0e37f0af746d3ed87f83b4a80cfd69293271dc405837259ec5b22cf944b",
+    "Weather_C2_S3_Base.pt": "a7c53bd82fd604b262a39774836449fd89c7bf27e60ec9abcc7222f2b9288379"
+  }
+}

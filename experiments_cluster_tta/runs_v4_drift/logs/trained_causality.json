@@ -1,0 +1,71 @@
+{
+  "passed": true,
+  "cells": [
+    {
+      "dataset": "ETTh1",
+      "scenario": "C1",
+      "t": 3960,
+      "max_abs_error": 0.0,
+      "prediction_routes_centers_parameters_byte_equal": true,
+      "reserved_slots_active": 1
+    },
+    {
+      "dataset": "ETTh1",
+      "scenario": "C2",
+      "t": 3960,
+      "max_abs_error": 0.0,
+      "prediction_routes_centers_parameters_byte_equal": true,
+      "reserved_slots_active": 1
+    },
+    {
+      "dataset": "ETTh2",
+      "scenario": "C1",
+      "t": 3960,
+      "max_abs_error": 0.0,
+      "prediction_routes_centers_parameters_byte_equal": true,
+      "reserved_slots_active": 1
+    },
+    {
+      "dataset": "ETTh2",
+      "scenario": "C2",
+      "t": 3960,
+      "max_abs_error": 0.0,
+      "prediction_routes_centers_parameters_byte_equal": true,
+      "reserved_slots_active": 1
+    },
+    {
+      "dataset": "AQShunyi",
+      "scenario": "C1",
+      "t": 5760,
+      "max_abs_error": 0.0,
+      "prediction_routes_centers_parameters_byte_equal": true,
+      "reserved_slots_active": 0
+    },
+    {
+      "dataset": "AQShunyi",
+      "scenario": "C2",
+      "t": 5760,
+      "max_abs_error": 0.0,
+      "prediction_routes_centers_parameters_byte_equal": true,
+      "reserved_slots_active": 0
+    },
+    {
+      "dataset": "Weather",
+      "scenario": "C1",
+      "t": 21960,
+      "max_abs_error": 0.0,
+      "prediction_routes_centers_parameters_byte_equal": true,
+      "reserved_slots_active": 0
+    },
+    {
+      "dataset": "Weather",
+      "scenario": "C2",
+      "t": 21960,
+      "max_abs_error": 0.0,
+      "prediction_routes_centers_parameters_byte_equal": true,
+      "reserved_slots_active": 0
+    }
+  ],
+  "scored_test_reruns": 0,
+  "all_24_weights_unchanged": true
+}

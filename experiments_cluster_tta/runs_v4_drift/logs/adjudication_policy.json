@@ -1,0 +1,12 @@
+{
+  "fixed_before_test": true,
+  "written_utc": "2026-12-03T13:24:00.116053+00:00",
+  "A_requires": {
+    "median_K6_vs_S3_full_gain_pct_at_least": 1.5,
+    "median_K6_vs_S3_PhaseB_gain_pct_at_least": 1.5,
+    "K6_vs_RobustK1_full_numeric_wins": 8,
+    "K6_vs_RobustK1_full_significant_wins_at_least": 6
+  },
+  "otherwise": "B. 建议更换第4章",
+  "note": "Exploratory, unadjusted paired bootstrap; return-phase and slot traces separately reported"
+}

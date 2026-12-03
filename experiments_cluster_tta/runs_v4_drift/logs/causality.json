@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "tests": 4,
+  "failures": 0,
+  "errors": 0,
+  "max_abs_future_error": 0.0,
+  "eval_batch_vs_single_max_error": 4.76837158203125e-07,
+  "selected_encoding": "single-sample, identical static/online cache",
+  "devices": [
+    "cpu",
+    "cuda"
+  ]
+}
