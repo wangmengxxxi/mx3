@@ -1,0 +1,14 @@
+{
+  "dataset": "Weather",
+  "scenario": "O2",
+  "model": "S3_Base",
+  "best_epoch": 11,
+  "best_validation_mae": 0.3433999958872658,
+  "epochs": 15,
+  "train_windows": 9174,
+  "validation_windows": 1294,
+  "parameters": 4681211,
+  "train_seconds": 52.87972130000708,
+  "warmstart_s3_sha256": null,
+  "selected_sha256": "d21a547c0854ca9e78b5bbf07bff00b353389bd2d27cc9040c8e1290484fced5"
+}

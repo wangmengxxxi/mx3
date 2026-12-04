@@ -1,0 +1,14 @@
+{
+  "dataset": "Weather",
+  "scenario": "O1",
+  "model": "S4_Cluster_Full",
+  "best_epoch": 4,
+  "best_validation_mae": 0.2832704301068893,
+  "epochs": 8,
+  "train_windows": 9174,
+  "validation_windows": 1294,
+  "parameters": 4711708,
+  "train_seconds": 52.61372960000881,
+  "warmstart_s3_sha256": "c789b1f8b10d66b4838f943ff4b3c5ec41a5a19c82dc16d64e7a936b9cd81995",
+  "selected_sha256": "e42d3d0d214233deaa6a0178318b59e91b23748bbce23b7ca01dec81da69eb2b"
+}

@@ -1,0 +1,14 @@
+{
+  "dataset": "ETTh1",
+  "scenario": "O2",
+  "model": "B0",
+  "best_epoch": 2,
+  "best_validation_mae": 0.532064105424956,
+  "epochs": 6,
+  "train_windows": 6002,
+  "validation_windows": 824,
+  "parameters": 4681183,
+  "train_seconds": 7.907711100007873,
+  "warmstart_s3_sha256": null,
+  "selected_sha256": "442af043672a0472dd21133b0917c175e3ca183ccdc6bf26a787658c227f3680"
+}

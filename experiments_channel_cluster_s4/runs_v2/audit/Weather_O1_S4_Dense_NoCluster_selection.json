@@ -1,0 +1,14 @@
+{
+  "dataset": "Weather",
+  "scenario": "O1",
+  "model": "S4_Dense_NoCluster",
+  "best_epoch": 5,
+  "best_validation_mae": 0.2828857233952424,
+  "epochs": 9,
+  "train_windows": 9174,
+  "validation_windows": 1294,
+  "parameters": 4697173,
+  "train_seconds": 33.23093569997582,
+  "warmstart_s3_sha256": "c789b1f8b10d66b4838f943ff4b3c5ec41a5a19c82dc16d64e7a936b9cd81995",
+  "selected_sha256": "98466d3d742d9dc8387c08309357b269d28b08cfdbb29de8cb2c38c80a2df1b8"
+}

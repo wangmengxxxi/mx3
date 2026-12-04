@@ -1,0 +1,23 @@
+{
+  "status": "complete",
+  "valid_test_passes": 1,
+  "invalidated_test_passes": 0,
+  "literal_single_test_pass": true,
+  "models": [
+    "B0",
+    "B1",
+    "S3_Base",
+    "S4_Dense_NoCluster",
+    "S4_Cluster_Full"
+  ],
+  "origins": 2612,
+  "singleton_forward_calls": {
+    "B0": 2612,
+    "B1": 2612,
+    "S3_Base": 2612,
+    "S4_Dense_NoCluster": 2612,
+    "S4_Cluster_Full": 2612
+  },
+  "inference": "predict_causal only",
+  "process_id": 16212
+}

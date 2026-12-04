@@ -1,0 +1,14 @@
+{
+  "dataset": "Weather",
+  "scenario": "O1",
+  "model": "B1",
+  "best_epoch": 14,
+  "best_validation_mae": 0.33684129116711303,
+  "epochs": 15,
+  "train_windows": 9174,
+  "validation_windows": 1294,
+  "parameters": 4681211,
+  "train_seconds": 38.44282349999412,
+  "warmstart_s3_sha256": null,
+  "selected_sha256": "248d76e1c13fe32f6bff086009396380ba953c3bbe9ef40d03624cda2afda676"
+}

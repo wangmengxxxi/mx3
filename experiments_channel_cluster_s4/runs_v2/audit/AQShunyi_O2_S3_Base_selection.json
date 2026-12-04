@@ -1,0 +1,14 @@
+{
+  "dataset": "AQShunyi",
+  "scenario": "O2",
+  "model": "S3_Base",
+  "best_epoch": 10,
+  "best_validation_mae": 0.6371876013334163,
+  "epochs": 14,
+  "train_windows": 12177,
+  "validation_windows": 1706,
+  "parameters": 4681191,
+  "train_seconds": 51.74251270000241,
+  "warmstart_s3_sha256": null,
+  "selected_sha256": "8751f3467844750e69b0777f3832c7b62e4c935211bc8da23cfc8b5bb8e80a60"
+}

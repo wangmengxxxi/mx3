@@ -1,0 +1,14 @@
+{
+  "dataset": "ETTh2",
+  "scenario": "O1",
+  "model": "S4_Cluster_Full",
+  "best_epoch": 0,
+  "best_validation_mae": 0.36273421394676175,
+  "epochs": 8,
+  "train_windows": 6002,
+  "validation_windows": 824,
+  "parameters": 4696118,
+  "train_seconds": 16.274233399977675,
+  "warmstart_s3_sha256": "42d5a2992e1e14cf77aa1c57bdb3c9af9d2d7c9510b5a08b3d278f2f4a951cee",
+  "selected_sha256": "73df3e813da5438c58c27daa87884a8ddd428e5edc886f6acea60ae095f34a49"
+}

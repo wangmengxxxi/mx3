@@ -1,0 +1,6 @@
+# Preserve audited v2 bytes across Windows/Linux checkout (SHA256 manifests).
+/v2/** -text whitespace=cr-at-eol,-blank-at-eof
+/runs_v2/** -text whitespace=cr-at-eol,-blank-at-eof
+/export_report_v2.py -text whitespace=cr-at-eol,-blank-at-eof
+/test_s4_causality_v2.py -text whitespace=cr-at-eol,-blank-at-eof
+/新第四章_v2修正裁定报告.md -text whitespace=cr-at-eol,-blank-at-eof

@@ -1,0 +1,20 @@
+{
+  "complete": true,
+  "scored_models": 60,
+  "valid_scored_cells": 12,
+  "invalidated_prior_cells": 0,
+  "literal_single_test_pass": true,
+  "one_process_uninterrupted": true,
+  "process_id": 16212,
+  "all_trained_future_and_cross_origin_errors_zero": true,
+  "checkpoint_selection_and_warmstarts_verified": 60,
+  "protected_files_unchanged": 1694,
+  "core_source_hashes_match": true,
+  "all_origins_and_point_weighted_metrics_verified": true,
+  "fixed_v1_cases_verified": 4,
+  "epoch0_included": true,
+  "algorithm_specification_compliance": false,
+  "strict_requested_experiment_achieved": false,
+  "specification_deviation_record": "audit/specification_deviation.json",
+  "complete_means": "Execution and mechanical consistency checks completed; not full requested algorithm compliance."
+}

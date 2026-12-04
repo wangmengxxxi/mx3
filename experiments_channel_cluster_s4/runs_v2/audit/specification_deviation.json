@@ -1,0 +1,10 @@
+{
+  "algorithm_specification_compliance": false,
+  "scope": "S4_Dense_NoCluster channel mixing only",
+  "requested_formula": "W_ij = g_i * Softmax(A_dense with diagonal -inf)_ij",
+  "executed_formula": "W_ij = g_i * Softmax(A_dense with diagonal -inf)_ij * g_j",
+  "difference": "An additional learnable sender gate was included before masked aggregation and confidence calculation.",
+  "discovered_after_test_started": true,
+  "response": "Continue the locked run unchanged, disclose the deviation, do not rerun any scored test cell.",
+  "implication": "Dense comparison is an executed variant, not an exact implementation of the requested Dense formula. Literal single-test-pass evidence remains separately auditable."
+}

@@ -1,0 +1,13 @@
+dataset,scenario,status,valid_test_passes,invalidated_test_passes,literal_single_test_pass,origins
+ETTh1,C1,complete,1,0,True,1695
+ETTh1,O1,complete,1,0,True,1695
+ETTh1,O2,complete,1,0,True,1695
+ETTh2,C1,complete,1,0,True,1695
+ETTh2,O1,complete,1,0,True,1695
+ETTh2,O2,complete,1,0,True,1695
+AQShunyi,C1,complete,1,0,True,3459
+AQShunyi,O1,complete,1,0,True,3459
+AQShunyi,O2,complete,1,0,True,3459
+Weather,C1,complete,1,0,True,2612
+Weather,O1,complete,1,0,True,2612
+Weather,O2,complete,1,0,True,2612

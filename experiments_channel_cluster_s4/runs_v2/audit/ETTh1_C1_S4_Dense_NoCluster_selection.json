@@ -1,0 +1,14 @@
+{
+  "dataset": "ETTh1",
+  "scenario": "C1",
+  "model": "S4_Dense_NoCluster",
+  "best_epoch": 6,
+  "best_validation_mae": 0.38635770645176876,
+  "epochs": 10,
+  "train_windows": 6002,
+  "validation_windows": 824,
+  "parameters": 4686407,
+  "train_seconds": 17.740515799989225,
+  "warmstart_s3_sha256": "9cff153277b8639938b9036da48db16c4c2a053ff7da66562cbd435d263c441f",
+  "selected_sha256": "cbae6ff5057a1083eb4aaa799f4e75ba438e56cf6f48f182a93e2d0d81b8735d"
+}

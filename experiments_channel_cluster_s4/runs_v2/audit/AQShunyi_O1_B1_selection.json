@@ -1,0 +1,14 @@
+{
+  "dataset": "AQShunyi",
+  "scenario": "O1",
+  "model": "B1",
+  "best_epoch": 7,
+  "best_validation_mae": 0.6371521324174284,
+  "epochs": 11,
+  "train_windows": 12177,
+  "validation_windows": 1706,
+  "parameters": 4681191,
+  "train_seconds": 30.686686300003203,
+  "warmstart_s3_sha256": null,
+  "selected_sha256": "4c3ee91f2069875826938ee064e1835f2baad297d7633ed12af7f9bb618ff40c"
+}

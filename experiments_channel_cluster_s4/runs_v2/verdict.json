@@ -1,0 +1,36 @@
+{
+  "verdict": "未完全符合指定算法规范；本轮完成且单次测试审计通过，但不能称原定严格裁定已完整完成",
+  "criteria": {
+    "outage_overall_gain_ge_5pct": true,
+    "outage_fault_gain_ge_10pct": true,
+    "outage_s3_ci_lower_gt_zero": true,
+    "cluster_vs_dense_wins_and_net_gain": false,
+    "c1_each_cell_regression_le_1pct": true,
+    "coupling_margin_passes_ge_3_of_4": true,
+    "literal_single_test_pass": true
+  },
+  "long_outage_gain": 0.13083057497623796,
+  "fault_gain": 0.29136861513913315,
+  "cluster_gain": 0.0032349978126854223,
+  "cluster_wins": 7,
+  "coupling_passes": 4,
+  "seven_criteria_verdict": "未通过全部七项门槛，不支持宣称第四章方案已获完整验证",
+  "algorithm_specification_compliance": false,
+  "strict_requested_experiment_achieved": false,
+  "specification_deviation": {
+    "algorithm_specification_compliance": false,
+    "scope": "S4_Dense_NoCluster channel mixing only",
+    "requested_formula": "W_ij = g_i * Softmax(A_dense with diagonal -inf)_ij",
+    "executed_formula": "W_ij = g_i * Softmax(A_dense with diagonal -inf)_ij * g_j",
+    "difference": "An additional learnable sender gate was included before masked aggregation and confidence calculation.",
+    "discovered_after_test_started": true,
+    "response": "Continue the locked run unchanged, disclose the deviation, do not rerun any scored test cell.",
+    "implication": "Dense comparison is an executed variant, not an exact implementation of the requested Dense formula. Literal single-test-pass evidence remains separately auditable."
+  },
+  "dense_point_estimate_conditions_pass": true,
+  "dense_positive_ci_was_additional_prelocked_rule": true,
+  "dense_long_outage_gain_ci": [
+    -6.459725946384212e-06,
+    0.006968716589066696
+  ]
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "dataset": "ETTh1",
+    "scenario": "O2",
+    "strong_pairs": 2,
+    "weak_pairs": 13,
+    "strong_mean": 0.6099880850120295,
+    "weak_mean": 0.0475262415296679,
+    "coupling_margin": 0.5624618434823616,
+    "passes": true
+  },
+  {
+    "dataset": "ETTh2",
+    "scenario": "O2",
+    "strong_pairs": 6,
+    "weak_pairs": 7,
+    "strong_mean": 0.3596222369161737,
+    "weak_mean": 0.02126485013249364,
+    "coupling_margin": 0.33835738678368005,
+    "passes": true
+  },
+  {
+    "dataset": "AQShunyi",
+    "scenario": "O2",
+    "strong_pairs": 12,
+    "weak_pairs": 27,
+    "strong_mean": 0.3779247862641913,
+    "weak_mean": 0.019629258950711388,
+    "coupling_margin": 0.3582955273134799,
+    "passes": true
+  },
+  {
+    "dataset": "Weather",
+    "scenario": "O2",
+    "strong_pairs": 49,
+    "weak_pairs": 120,
+    "strong_mean": 0.5014137134535224,
+    "weak_mean": 0.018182361134378804,
+    "coupling_margin": 0.48323135231914355,
+    "passes": true
+  }
+]
