@@ -1,0 +1,22 @@
+{
+  "status": "locked",
+  "key": "AQShunyi__O2__H96__seed2021__Crossformer",
+  "dataset": "AQShunyi",
+  "scenario": "O2",
+  "H": 96,
+  "seed": 2021,
+  "model": "Crossformer",
+  "sections": [
+    1
+  ],
+  "train_count": 1,
+  "best_epoch": 5,
+  "best_validation_mae": 0.5767778839099515,
+  "epochs": 9,
+  "train_windows": 12177,
+  "val_windows": 1706,
+  "parameters": 7992100,
+  "train_seconds": 79.47010629999568,
+  "checkpoint_sha256": "7536663f02125094cb5dd0815b64fca3f2c52bec2f4d1e355b90bbff43e712e1",
+  "warmstart_s3_sha256": null
+}

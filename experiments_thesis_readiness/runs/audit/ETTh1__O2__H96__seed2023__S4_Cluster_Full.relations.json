@@ -1,0 +1,17 @@
+{
+  "dataset": "ETTh1",
+  "scenario": "O2",
+  "H": 96,
+  "seed": 2023,
+  "model": "S4_Cluster_Full",
+  "sections": [
+    4
+  ],
+  "relation_parameters": {
+    "gamma": 7,
+    "E": 224,
+    "P": 160
+  },
+  "total_relation_parameters": 391,
+  "collaborator_parameters": 17319
+}

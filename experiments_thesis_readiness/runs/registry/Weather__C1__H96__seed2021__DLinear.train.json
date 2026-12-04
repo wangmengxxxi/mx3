@@ -1,0 +1,22 @@
+{
+  "status": "locked",
+  "key": "Weather__C1__H96__seed2021__DLinear",
+  "dataset": "Weather",
+  "scenario": "C1",
+  "H": 96,
+  "seed": 2021,
+  "model": "DLinear",
+  "sections": [
+    1
+  ],
+  "train_count": 1,
+  "best_epoch": 2,
+  "best_validation_mae": 0.4034840596973631,
+  "epochs": 6,
+  "train_windows": 9174,
+  "val_windows": 1294,
+  "parameters": 18624,
+  "train_seconds": 2.9292116000142414,
+  "checkpoint_sha256": "57addac4e15fd56ff05b4d2cab0f523d516f52ba7c033b9642dce45631ffa166",
+  "warmstart_s3_sha256": null
+}

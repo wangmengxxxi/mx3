@@ -1,0 +1,26 @@
+{
+  "status": "complete",
+  "train_count": 1,
+  "test_passes": 1,
+  "origin_predictions": 1706,
+  "score_sha256": "f0ae02acce3ebbd76f7c513c6c1e2f0c48fe7f1094e1e8afefcfd5265fc639aa",
+  "checkpoint_sha256": "36168d639ff501bbc70140bfa81e4f14671be8cd2f0195cb293041942b9412cd",
+  "metrics": {
+    "dataset": "AQShunyi",
+    "scenario": "C1",
+    "H": 192,
+    "seed": 2021,
+    "model": "S3_Base",
+    "sections": [
+      3
+    ],
+    "key": "AQShunyi__C1__H192__seed2021__S3_Base",
+    "mse": 0.7783748049103496,
+    "mae": 0.5125480830462742,
+    "fault_mse": null,
+    "fault_count": 0,
+    "scored_points": 3501210,
+    "origins": 1706,
+    "test_seconds": 6.509591100009857
+  }
+}

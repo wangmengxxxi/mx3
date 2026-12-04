@@ -1,0 +1,22 @@
+{
+  "status": "locked",
+  "key": "Weather__O2__H96__seed2022__DUET_ffill",
+  "dataset": "Weather",
+  "scenario": "O2",
+  "H": 96,
+  "seed": 2022,
+  "model": "DUET_ffill",
+  "sections": [
+    4
+  ],
+  "train_count": 1,
+  "best_epoch": 11,
+  "best_validation_mae": 0.3463425895878279,
+  "epochs": 15,
+  "train_windows": 9174,
+  "val_windows": 1294,
+  "parameters": 4681211,
+  "train_seconds": 35.33725169999525,
+  "checkpoint_sha256": "b44d6cae1fdfbb63dddd68bcef3ba9f8ab9915a18687b825dec350dca036155d",
+  "warmstart_s3_sha256": null
+}

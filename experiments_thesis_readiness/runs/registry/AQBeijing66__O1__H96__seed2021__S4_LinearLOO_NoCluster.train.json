@@ -1,0 +1,22 @@
+{
+  "status": "locked",
+  "key": "AQBeijing66__O1__H96__seed2021__S4_LinearLOO_NoCluster",
+  "dataset": "AQBeijing66",
+  "scenario": "O1",
+  "H": 96,
+  "seed": 2021,
+  "model": "S4_LinearLOO_NoCluster",
+  "sections": [
+    2
+  ],
+  "train_count": 1,
+  "best_epoch": 3,
+  "best_validation_mae": 0.5554677559995721,
+  "epochs": 7,
+  "train_windows": 6089,
+  "val_windows": 853,
+  "parameters": 4734367,
+  "train_seconds": 46.118426400003955,
+  "checkpoint_sha256": "22dc108c656de097a971b6dee1d2426e5ed9a584c435e33f8ee6822fff917595",
+  "warmstart_s3_sha256": "f3222909431fec5db2ff61186cb237ed20df4280369599a713c6a5e741dc5b84"
+}

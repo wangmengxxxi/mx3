@@ -1,0 +1,22 @@
+{
+  "status": "locked",
+  "key": "ETTh1__C1__H192__seed2021__S3_Base",
+  "dataset": "ETTh1",
+  "scenario": "C1",
+  "H": 192,
+  "seed": 2021,
+  "model": "S3_Base",
+  "sections": [
+    3
+  ],
+  "train_count": 1,
+  "best_epoch": 4,
+  "best_validation_mae": 0.4244309918343231,
+  "epochs": 8,
+  "train_windows": 5954,
+  "val_windows": 776,
+  "parameters": 4730431,
+  "train_seconds": 14.193927799991798,
+  "checkpoint_sha256": "e681f6e470bdc89423f0c554f60b73056c3cf058ce7e2b33a3f43b779c0ecf47",
+  "warmstart_s3_sha256": null
+}

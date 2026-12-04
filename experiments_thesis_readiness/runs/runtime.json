@@ -1,0 +1,10 @@
+{
+  "complete": true,
+  "unique_combinations": 136,
+  "elapsed_seconds": 5451.044157981873,
+  "active_process_seconds": 5340.691539100022,
+  "interrupted_once_before_any_weather_training": true,
+  "training_retries": 0,
+  "test_retries": 0,
+  "algorithm_specification_compliance": true
+}

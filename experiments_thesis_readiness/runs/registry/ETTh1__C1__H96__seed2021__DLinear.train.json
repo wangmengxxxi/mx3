@@ -1,0 +1,22 @@
+{
+  "status": "locked",
+  "key": "ETTh1__C1__H96__seed2021__DLinear",
+  "dataset": "ETTh1",
+  "scenario": "C1",
+  "H": 96,
+  "seed": 2021,
+  "model": "DLinear",
+  "sections": [
+    1
+  ],
+  "train_count": 1,
+  "best_epoch": 4,
+  "best_validation_mae": 0.4604204647859599,
+  "epochs": 8,
+  "train_windows": 6002,
+  "val_windows": 824,
+  "parameters": 18624,
+  "train_seconds": 2.5462244999944232,
+  "checkpoint_sha256": "7473d268d15b80f01096f74fcee509d4d623439271364998b1bf8d00a878d845",
+  "warmstart_s3_sha256": null
+}

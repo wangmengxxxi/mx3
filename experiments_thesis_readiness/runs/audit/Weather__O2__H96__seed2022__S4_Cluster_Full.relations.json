@@ -1,0 +1,17 @@
+{
+  "dataset": "Weather",
+  "scenario": "O2",
+  "H": 96,
+  "seed": 2022,
+  "model": "S4_Cluster_Full",
+  "sections": [
+    4
+  ],
+  "relation_parameters": {
+    "gamma": 21,
+    "E": 672,
+    "P": 224
+  },
+  "total_relation_parameters": 917,
+  "collaborator_parameters": 32881
+}

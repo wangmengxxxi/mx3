@@ -1,0 +1,23 @@
+{
+  "status": "locked",
+  "key": "Weather__C1__H96__seed2021__S4_Cluster_Full",
+  "dataset": "Weather",
+  "scenario": "C1",
+  "H": 96,
+  "seed": 2021,
+  "model": "S4_Cluster_Full",
+  "sections": [
+    1,
+    4
+  ],
+  "train_count": 1,
+  "best_epoch": 7,
+  "best_validation_mae": 0.26209163125306906,
+  "epochs": 10,
+  "train_windows": 9174,
+  "val_windows": 1294,
+  "parameters": 4714092,
+  "train_seconds": 74.32311600001412,
+  "checkpoint_sha256": "47570bf9c1649d3e55a3f4961e4ac4941c1d5aa9dfdaefddf60f8c5e4a3e4215",
+  "warmstart_s3_sha256": "46320fb2f8eab9366d1374dbf51e8d5c775f0904b1d57a59134c1d295182e03b"
+}

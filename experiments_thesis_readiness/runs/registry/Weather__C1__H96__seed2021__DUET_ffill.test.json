@@ -1,0 +1,27 @@
+{
+  "status": "complete",
+  "train_count": 1,
+  "test_passes": 1,
+  "origin_predictions": 1306,
+  "score_sha256": "8be1d0397ac9c7dd8c44b67fac2fc5f185f65f0e2a86c5f708191af08fa742d0",
+  "checkpoint_sha256": "998eb7177ac0986d406b070b11982c9c394db24605df55d945d102db520b5773",
+  "metrics": {
+    "dataset": "Weather",
+    "scenario": "C1",
+    "H": 96,
+    "seed": 2021,
+    "model": "DUET_ffill",
+    "sections": [
+      1,
+      4
+    ],
+    "key": "Weather__C1__H96__seed2021__DUET_ffill",
+    "mse": 0.1785190430674733,
+    "mae": 0.23231806564966365,
+    "fault_mse": null,
+    "fault_count": 0,
+    "scored_points": 2632896,
+    "origins": 1306,
+    "test_seconds": 5.135872599988943
+  }
+}

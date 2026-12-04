@@ -1,0 +1,22 @@
+{
+  "status": "locked",
+  "key": "Weather__O2__H96__seed2021__PatchTST",
+  "dataset": "Weather",
+  "scenario": "O2",
+  "H": 96,
+  "seed": 2021,
+  "model": "PatchTST",
+  "sections": [
+    1
+  ],
+  "train_count": 1,
+  "best_epoch": 14,
+  "best_validation_mae": 0.37390277398638366,
+  "epochs": 15,
+  "train_windows": 9174,
+  "val_windows": 1294,
+  "parameters": 1353824,
+  "train_seconds": 68.81106969999382,
+  "checkpoint_sha256": "e592b5fd3fa8ab374e806f4ddfdc38b313169e52d7dc9342af9c158df69166f9",
+  "warmstart_s3_sha256": null
+}

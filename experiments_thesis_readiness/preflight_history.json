@@ -1,0 +1,23 @@
+{
+  "attempts": [
+    {
+      "attempt": 1,
+      "scope": "synthetic preflight only; no real training or test evaluation",
+      "outcome": "Crossformer construction failed",
+      "exception": "AttributeError: 'types.SimpleNamespace' object has no attribute 'output_attention'",
+      "source": "code/DUET/ts_benchmark/baselines/time_series_library/layers/SelfAttention_Family.py:286",
+      "resolution": "User explicitly authorized only Crossformer output_attention=False"
+    },
+    {
+      "attempt": 2,
+      "scope": "synthetic preflight only; no real training or test evaluation",
+      "outcome": "passed",
+      "evidence": "gate_results.json",
+      "future_shape_isolation_model_checks": 80,
+      "maximum_external_batch_singleton_error": 0.000003814697265625,
+      "maximum_loo_error": 0.0
+    }
+  ],
+  "real_training_retries": 0,
+  "real_test_retries": 0
+}

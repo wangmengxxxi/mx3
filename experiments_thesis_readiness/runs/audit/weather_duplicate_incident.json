@@ -1,0 +1,22 @@
+{
+  "status": "resolved_without_retraining_or_reevaluation",
+  "completed_before": 71,
+  "unstarted_after": 65,
+  "dataset": "Weather",
+  "native_rows": 52696,
+  "duplicate_timestamp": "2020-05-12 06:00:00",
+  "zero_based_rows": [
+    19043,
+    19044
+  ],
+  "monotonic_nondecreasing": true,
+  "backward_steps": 0,
+  "duplicate_count": 1,
+  "raw_data_modified": false,
+  "rows_dropped": 0,
+  "rows_sorted": false,
+  "correction": "Remove extra uniqueness assertion only; retain monotonic assertion and original row-index time protocol",
+  "algorithm_hyperparameters_training_or_test_code_changed": false,
+  "original_data_source_sha256": "4b4ca1a5a7ce80f8d294fec28d5fd7af59ef7dc5b872bf74fa4ee6df27b95cd4",
+  "corrected_data_source_sha256": "0fe6aecdbc64045f4aaa90df4749f37c6f82096455b03ded894825f376ddbcca"
+}

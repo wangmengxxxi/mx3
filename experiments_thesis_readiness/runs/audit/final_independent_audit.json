@@ -1,0 +1,52 @@
+{
+  "all_passed": true,
+  "unique_combinations": 136,
+  "training_sessions": 136,
+  "test_passes": 136,
+  "section_references": 180,
+  "no_duplicate_keys": true,
+  "all_selected_epochs_are_first_validation_minimum": true,
+  "all_checkpoint_and_score_hashes_valid": true,
+  "all_warmstarts_match_same_cell_seed_horizon_s3": true,
+  "all_origin_grids_exact": true,
+  "all_metrics_recompute_from_saved_sufficient_statistics": true,
+  "protected_inventory_and_bytes_unchanged": true,
+  "protected_file_count": 1996,
+  "execution_sources_unchanged": false,
+  "only_source_revision_is_documented_extra_uniqueness_assertion_removal": true,
+  "model_training_and_test_formulas_unchanged": true,
+  "distinct_seed_streams": [
+    {
+      "dataset": "ETTh1",
+      "scenario": "C1",
+      "distinct_seed_damage_streams": 3
+    },
+    {
+      "dataset": "ETTh1",
+      "scenario": "O2",
+      "distinct_seed_damage_streams": 3
+    },
+    {
+      "dataset": "AQShunyi",
+      "scenario": "C1",
+      "distinct_seed_damage_streams": 3
+    },
+    {
+      "dataset": "AQShunyi",
+      "scenario": "O2",
+      "distinct_seed_damage_streams": 3
+    },
+    {
+      "dataset": "Weather",
+      "scenario": "C1",
+      "distinct_seed_damage_streams": 3
+    },
+    {
+      "dataset": "Weather",
+      "scenario": "O2",
+      "distinct_seed_damage_streams": 3
+    }
+  ],
+  "algorithm_specification_compliance": true,
+  "audit_source_sha256": "5e014c70531551f893a67016c759da6190fb5fb3fd105e1916ed6f31d0bb4684"
+}

@@ -1,0 +1,22 @@
+{
+  "status": "locked",
+  "key": "ETTh1__C1__H336__seed2021__DUET_ffill",
+  "dataset": "ETTh1",
+  "scenario": "C1",
+  "H": 336,
+  "seed": 2021,
+  "model": "DUET_ffill",
+  "sections": [
+    3
+  ],
+  "train_count": 1,
+  "best_epoch": 9,
+  "best_validation_mae": 0.4695076880516944,
+  "epochs": 13,
+  "train_windows": 5882,
+  "val_windows": 704,
+  "parameters": 4804303,
+  "train_seconds": 16.649550600006478,
+  "checkpoint_sha256": "759d9c52d3d2ff177f9213052bac5e12b7c6d932123c343515f99f42023eb24f",
+  "warmstart_s3_sha256": null
+}

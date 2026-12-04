@@ -1,0 +1,22 @@
+{
+  "status": "locked",
+  "key": "AQShunyi__O2__H192__seed2021__S3_Base",
+  "dataset": "AQShunyi",
+  "scenario": "O2",
+  "H": 192,
+  "seed": 2021,
+  "model": "S3_Base",
+  "sections": [
+    3
+  ],
+  "train_count": 1,
+  "best_epoch": 3,
+  "best_validation_mae": 0.6441347393186797,
+  "epochs": 7,
+  "train_windows": 12129,
+  "val_windows": 1658,
+  "parameters": 4730439,
+  "train_seconds": 23.819648199976655,
+  "checkpoint_sha256": "c77d4a3671b7af6c14eb1c02d1a2df7f161f22f870346af4dad29975cdeede52",
+  "warmstart_s3_sha256": null
+}

@@ -63,3 +63,6 @@ code/references/
 !experiments_mvp/tables/*.csv
 !experiments_mvp/logs/*
 !experiments_mvp/*.md
+
+/experiments_thesis_readiness/data_cache/
+/experiments_thesis_readiness/runs/cache/

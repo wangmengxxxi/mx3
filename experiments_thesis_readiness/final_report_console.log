@@ -1,0 +1,21 @@
+{
+  "unique_combinations": 136,
+  "section_references": 180,
+  "s3_baseline_mse_wins": 13,
+  "s3_baseline_mse_pairs": 15,
+  "s3_significant_mse_wins": 10,
+  "s4_baseline_mse_wins": 28,
+  "s4_baseline_mse_pairs": 30,
+  "s4_significant_mse_wins": 28,
+  "full_vs_dense_mse_wins": 3,
+  "full_vs_dense_fault_wins": 4,
+  "full_vs_s3_horizon_mse_wins": 11,
+  "full_vs_s3_seed_mse_wins": 18,
+  "full_vs_s3_mean_mse_wins": 6,
+  "all_three_seed_win_cells": 6,
+  "rain_gate_mean": 0.6960690083333333,
+  "other_gate_mean": 0.9312995938333333,
+  "runtime_minutes": 90.85073596636454,
+  "report_sha256": "502c197afe03a828fceb6c4d6c0005ae24c5e1030409a2c9842de3d7f495ebd0",
+  "final_analysis_source_sha256": "46e21d1b7d612e75f1184458f766959034dc92cadf1aa875bf49b190a001a85c"
+}

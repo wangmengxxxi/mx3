@@ -1,0 +1,26 @@
+{
+  "status": "complete",
+  "train_count": 1,
+  "test_passes": 1,
+  "origin_predictions": 1306,
+  "score_sha256": "708c9459084c7ffbd6324a9b67e4ee3f51344f488706b652c1982e64899521a1",
+  "checkpoint_sha256": "4f62679c5cf9d080ac45f8cd971ac006643a1b9ebc031876c419e26a7270941b",
+  "metrics": {
+    "dataset": "Weather",
+    "scenario": "C1",
+    "H": 96,
+    "seed": 2023,
+    "model": "S3_Base",
+    "sections": [
+      4
+    ],
+    "key": "Weather__C1__H96__seed2023__S3_Base",
+    "mse": 0.17414689994806606,
+    "mae": 0.21210224267647473,
+    "fault_mse": null,
+    "fault_count": 0,
+    "scored_points": 2632896,
+    "origins": 1306,
+    "test_seconds": 6.597804799996084
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "status": "locked",
+  "key": "AQBeijing66__O2__H96__seed2021__DUET_ffill",
+  "dataset": "AQBeijing66",
+  "scenario": "O2",
+  "H": 96,
+  "seed": 2021,
+  "model": "DUET_ffill",
+  "sections": [
+    2
+  ],
+  "train_count": 1,
+  "best_epoch": 8,
+  "best_validation_mae": 0.6240180187511584,
+  "epochs": 12,
+  "train_windows": 6089,
+  "val_windows": 853,
+  "parameters": 4681301,
+  "train_seconds": 60.66932459999225,
+  "checkpoint_sha256": "5a045cc5dfe7a5e193b0e7d35e4e82974c58e33202a99f3d81811d1dc92b169c",
+  "warmstart_s3_sha256": null
+}

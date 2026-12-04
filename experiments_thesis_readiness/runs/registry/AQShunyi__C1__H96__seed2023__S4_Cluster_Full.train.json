@@ -1,0 +1,22 @@
+{
+  "status": "locked",
+  "key": "AQShunyi__C1__H96__seed2023__S4_Cluster_Full",
+  "dataset": "AQShunyi",
+  "scenario": "C1",
+  "H": 96,
+  "seed": 2023,
+  "model": "S4_Cluster_Full",
+  "sections": [
+    4
+  ],
+  "train_count": 1,
+  "best_epoch": 4,
+  "best_validation_mae": 0.5733416275755917,
+  "epochs": 7,
+  "train_windows": 12177,
+  "val_windows": 1706,
+  "parameters": 4703978,
+  "train_seconds": 39.46546869998565,
+  "checkpoint_sha256": "34e560a56b2a478b33d1703e6e0a8188c923b097c00e6bee52fa15092cf394aa",
+  "warmstart_s3_sha256": "133d2642fbb0ffdcceedb0b8dbd4dc8d1724977f8fe98cfba76a0a94fa39d111"
+}

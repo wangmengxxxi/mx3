@@ -1,0 +1,23 @@
+{
+  "status": "locked",
+  "key": "Weather__C1__H96__seed2021__S3_Base",
+  "dataset": "Weather",
+  "scenario": "C1",
+  "H": 96,
+  "seed": 2021,
+  "model": "S3_Base",
+  "sections": [
+    1,
+    4
+  ],
+  "train_count": 1,
+  "best_epoch": 12,
+  "best_validation_mae": 0.2737230303851309,
+  "epochs": 15,
+  "train_windows": 9174,
+  "val_windows": 1294,
+  "parameters": 4681211,
+  "train_seconds": 45.51051449999795,
+  "checkpoint_sha256": "46320fb2f8eab9366d1374dbf51e8d5c775f0904b1d57a59134c1d295182e03b",
+  "warmstart_s3_sha256": null
+}

@@ -1,0 +1,22 @@
+{
+  "status": "locked",
+  "key": "Weather__O2__H96__seed2023__DUET_ffill",
+  "dataset": "Weather",
+  "scenario": "O2",
+  "H": 96,
+  "seed": 2023,
+  "model": "DUET_ffill",
+  "sections": [
+    4
+  ],
+  "train_count": 1,
+  "best_epoch": 9,
+  "best_validation_mae": 0.3655982960522495,
+  "epochs": 13,
+  "train_windows": 9174,
+  "val_windows": 1294,
+  "parameters": 4681211,
+  "train_seconds": 30.485972199996468,
+  "checkpoint_sha256": "e1f90c5c95d6021fbd9a7de69f86afeeec8dd9ef163fe0761126a2ff3e91a29b",
+  "warmstart_s3_sha256": null
+}

@@ -1,0 +1,22 @@
+{
+  "status": "locked",
+  "key": "AQShunyi__O2__H192__seed2021__PatchTST",
+  "dataset": "AQShunyi",
+  "scenario": "O2",
+  "H": 192,
+  "seed": 2021,
+  "model": "PatchTST",
+  "sections": [
+    3
+  ],
+  "train_count": 1,
+  "best_epoch": 7,
+  "best_validation_mae": 0.6658359684717367,
+  "epochs": 11,
+  "train_windows": 12129,
+  "val_windows": 1658,
+  "parameters": 1648832,
+  "train_seconds": 34.7649650000094,
+  "checkpoint_sha256": "72f468b65773bd6336b747ea1ccbba066f1bc2c2027366826631dbcb068a0b4e",
+  "warmstart_s3_sha256": null
+}

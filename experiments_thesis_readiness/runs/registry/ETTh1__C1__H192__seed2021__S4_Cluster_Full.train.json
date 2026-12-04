@@ -1,0 +1,22 @@
+{
+  "status": "locked",
+  "key": "ETTh1__C1__H192__seed2021__S4_Cluster_Full",
+  "dataset": "ETTh1",
+  "scenario": "C1",
+  "H": 192,
+  "seed": 2021,
+  "model": "S4_Cluster_Full",
+  "sections": [
+    3
+  ],
+  "train_count": 1,
+  "best_epoch": 12,
+  "best_validation_mae": 0.4079097135428652,
+  "epochs": 12,
+  "train_windows": 5954,
+  "val_windows": 776,
+  "parameters": 4747750,
+  "train_seconds": 31.246377300005406,
+  "checkpoint_sha256": "b597d04ee9cf05c3001eb38e82b0aad6a5f9b18c670b9d4c28736a107a7ee2a0",
+  "warmstart_s3_sha256": "e681f6e470bdc89423f0c554f60b73056c3cf058ce7e2b33a3f43b779c0ecf47"
+}

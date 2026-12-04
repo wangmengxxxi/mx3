@@ -1,0 +1,17 @@
+{
+  "dataset": "AQShunyi",
+  "scenario": "O2",
+  "H": 96,
+  "seed": 2022,
+  "model": "S4_Cluster_Full",
+  "sections": [
+    4
+  ],
+  "relation_parameters": {
+    "gamma": 11,
+    "E": 352,
+    "P": 192
+  },
+  "total_relation_parameters": 555,
+  "collaborator_parameters": 22787
+}

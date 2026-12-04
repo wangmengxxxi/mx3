@@ -1,0 +1,22 @@
+{
+  "status": "locked",
+  "key": "AQShunyi__C1__H336__seed2021__iTransformer",
+  "dataset": "AQShunyi",
+  "scenario": "C1",
+  "H": 336,
+  "seed": 2021,
+  "model": "iTransformer",
+  "sections": [
+    3
+  ],
+  "train_count": 1,
+  "best_epoch": 9,
+  "best_validation_mae": 0.644965105685322,
+  "epochs": 13,
+  "train_windows": 12057,
+  "val_windows": 1586,
+  "parameters": 1165904,
+  "train_seconds": 14.170879300014349,
+  "checkpoint_sha256": "e013543ebdbaa216126e9cb6d63a693644b6963a10eb6303f3c88fe47795c624",
+  "warmstart_s3_sha256": null
+}

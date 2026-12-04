@@ -1,0 +1,25 @@
+{
+  "status": "locked",
+  "key": "AQShunyi__O2__H96__seed2021__DUET_ffill",
+  "dataset": "AQShunyi",
+  "scenario": "O2",
+  "H": 96,
+  "seed": 2021,
+  "model": "DUET_ffill",
+  "sections": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "train_count": 1,
+  "best_epoch": 9,
+  "best_validation_mae": 0.6425002887691527,
+  "epochs": 13,
+  "train_windows": 12177,
+  "val_windows": 1706,
+  "parameters": 4681191,
+  "train_seconds": 33.31946640001843,
+  "checkpoint_sha256": "f770af425e6c13a42739578e4161c50f194894ccb7cbb05c3bcd453259f781ef",
+  "warmstart_s3_sha256": null
+}

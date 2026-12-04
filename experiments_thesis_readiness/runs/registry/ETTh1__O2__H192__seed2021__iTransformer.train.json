@@ -1,0 +1,22 @@
+{
+  "status": "locked",
+  "key": "ETTh1__O2__H192__seed2021__iTransformer",
+  "dataset": "ETTh1",
+  "scenario": "O2",
+  "H": 192,
+  "seed": 2021,
+  "model": "iTransformer",
+  "sections": [
+    3
+  ],
+  "train_count": 1,
+  "best_epoch": 8,
+  "best_validation_mae": 0.5830762443673569,
+  "epochs": 12,
+  "train_windows": 5954,
+  "val_windows": 776,
+  "parameters": 1128896,
+  "train_seconds": 6.660860300005879,
+  "checkpoint_sha256": "df7a7db41a216019699dde5f9f322a48badebe683be5ea77c1209fbc4c00b75c",
+  "warmstart_s3_sha256": null
+}

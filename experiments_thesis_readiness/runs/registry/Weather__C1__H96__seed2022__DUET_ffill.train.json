@@ -1,0 +1,22 @@
+{
+  "status": "locked",
+  "key": "Weather__C1__H96__seed2022__DUET_ffill",
+  "dataset": "Weather",
+  "scenario": "C1",
+  "H": 96,
+  "seed": 2022,
+  "model": "DUET_ffill",
+  "sections": [
+    4
+  ],
+  "train_count": 1,
+  "best_epoch": 12,
+  "best_validation_mae": 0.29614229773852746,
+  "epochs": 15,
+  "train_windows": 9174,
+  "val_windows": 1294,
+  "parameters": 4681211,
+  "train_seconds": 35.067617999971844,
+  "checkpoint_sha256": "8439f3f4b9e79297c14a771cf0e65ed725451a34412e5d72423589976497d419",
+  "warmstart_s3_sha256": null
+}

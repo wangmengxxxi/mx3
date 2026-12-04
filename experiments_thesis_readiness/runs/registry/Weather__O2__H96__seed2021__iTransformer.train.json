@@ -1,0 +1,22 @@
+{
+  "status": "locked",
+  "key": "Weather__O2__H96__seed2021__iTransformer",
+  "dataset": "Weather",
+  "scenario": "O2",
+  "H": 96,
+  "seed": 2021,
+  "model": "iTransformer",
+  "sections": [
+    1
+  ],
+  "train_count": 1,
+  "best_epoch": 9,
+  "best_validation_mae": 0.3847821415975375,
+  "epochs": 13,
+  "train_windows": 9174,
+  "val_windows": 1294,
+  "parameters": 1104224,
+  "train_seconds": 10.649597999989055,
+  "checkpoint_sha256": "b5b058eed69b9bb55bafa8655c93eec4de42dd879e908a3d7dca8f6ec3a4190c",
+  "warmstart_s3_sha256": null
+}

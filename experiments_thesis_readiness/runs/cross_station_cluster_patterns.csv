@@ -1,0 +1,12 @@
+element,dominant_cluster,stations_in_modal_cluster,stations,per_station_dominant
+PM2.5,cluster_1,5,6,Aotizhongxin:cluster_1; Changping:cluster_7; Dongsi:cluster_1; Guanyuan:cluster_1; Shunyi:cluster_1; Wanliu:cluster_1
+PM10,cluster_1,6,6,Aotizhongxin:cluster_1; Changping:cluster_1; Dongsi:cluster_1; Guanyuan:cluster_1; Shunyi:cluster_1; Wanliu:cluster_1
+SO2,cluster_7,6,6,Aotizhongxin:cluster_7; Changping:cluster_7; Dongsi:cluster_7; Guanyuan:cluster_7; Shunyi:cluster_7; Wanliu:cluster_7
+NO2,cluster_10,5,6,Aotizhongxin:cluster_10; Changping:cluster_7; Dongsi:cluster_10; Guanyuan:cluster_10; Shunyi:cluster_10; Wanliu:cluster_10
+CO,cluster_10,4,6,Aotizhongxin:cluster_10; Changping:cluster_7; Dongsi:cluster_10; Guanyuan:cluster_10; Shunyi:cluster_1; Wanliu:cluster_10
+O3,cluster_8,6,6,Aotizhongxin:cluster_8; Changping:cluster_8; Dongsi:cluster_8; Guanyuan:cluster_8; Shunyi:cluster_8; Wanliu:cluster_8
+TEMP,cluster_3,6,6,Aotizhongxin:cluster_3; Changping:cluster_3; Dongsi:cluster_3; Guanyuan:cluster_3; Shunyi:cluster_3; Wanliu:cluster_3
+PRES,cluster_3,6,6,Aotizhongxin:cluster_3; Changping:cluster_3; Dongsi:cluster_3; Guanyuan:cluster_3; Shunyi:cluster_3; Wanliu:cluster_3
+DEWP,cluster_11,6,6,Aotizhongxin:cluster_11; Changping:cluster_11; Dongsi:cluster_11; Guanyuan:cluster_11; Shunyi:cluster_11; Wanliu:cluster_11
+RAIN,cluster_9,4,6,Aotizhongxin:cluster_9; Changping:cluster_4; Dongsi:cluster_9; Guanyuan:cluster_9; Shunyi:cluster_4; Wanliu:cluster_9
+WSPM,cluster_5,4,6,Aotizhongxin:cluster_5; Changping:cluster_10; Dongsi:cluster_5; Guanyuan:cluster_5; Shunyi:cluster_11; Wanliu:cluster_5

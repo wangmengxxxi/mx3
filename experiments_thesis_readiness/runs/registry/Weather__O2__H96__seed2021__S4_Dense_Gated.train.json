@@ -1,0 +1,22 @@
+{
+  "status": "locked",
+  "key": "Weather__O2__H96__seed2021__S4_Dense_Gated",
+  "dataset": "Weather",
+  "scenario": "O2",
+  "H": 96,
+  "seed": 2021,
+  "model": "S4_Dense_Gated",
+  "sections": [
+    2
+  ],
+  "train_count": 1,
+  "best_epoch": 5,
+  "best_validation_mae": 0.30777512631751247,
+  "epochs": 8,
+  "train_windows": 9174,
+  "val_windows": 1294,
+  "parameters": 4697173,
+  "train_seconds": 26.5636027000146,
+  "checkpoint_sha256": "97a30231e2376be8d621f50c3d391cf52dbf6e2ba6081e80470c8ee7d42233fd",
+  "warmstart_s3_sha256": "082ee5e94a2bd3d53423fe701237893110aeed69afa5a88b2d1221ea4c8da098"
+}

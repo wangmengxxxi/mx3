@@ -1,0 +1,26 @@
+{
+  "status": "complete",
+  "train_count": 1,
+  "test_passes": 1,
+  "origin_predictions": 865,
+  "score_sha256": "0217e24dec72c323d535d8ae3bc7b59e31c7718882613ddd1a9a4299114f7482",
+  "checkpoint_sha256": "aef3dfca3f6b7ebc282f0a5723c767bcc93a0a1086fb2aef34e6871b2a10e83f",
+  "metrics": {
+    "dataset": "AQBeijing66",
+    "scenario": "O2",
+    "H": 96,
+    "seed": 2021,
+    "model": "S4_LinearLOO_NoCluster",
+    "sections": [
+      2
+    ],
+    "key": "AQBeijing66__O2__H96__seed2021__S4_LinearLOO_NoCluster",
+    "mse": 0.6873543797837129,
+    "mae": 0.4668668486477737,
+    "fault_mse": 0.7276781803105955,
+    "fault_count": 1359705,
+    "scored_points": 5399649,
+    "origins": 865,
+    "test_seconds": 5.080714899988379
+  }
+}

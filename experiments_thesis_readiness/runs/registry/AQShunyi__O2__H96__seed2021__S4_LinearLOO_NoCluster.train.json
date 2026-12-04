@@ -1,0 +1,22 @@
+{
+  "status": "locked",
+  "key": "AQShunyi__O2__H96__seed2021__S4_LinearLOO_NoCluster",
+  "dataset": "AQShunyi",
+  "scenario": "O2",
+  "H": 96,
+  "seed": 2021,
+  "model": "S4_LinearLOO_NoCluster",
+  "sections": [
+    2
+  ],
+  "train_count": 1,
+  "best_epoch": 3,
+  "best_validation_mae": 0.5759802928974458,
+  "epochs": 7,
+  "train_windows": 12177,
+  "val_windows": 1706,
+  "parameters": 4689432,
+  "train_seconds": 21.207699399994453,
+  "checkpoint_sha256": "a7ba1f136f2c9a7337dab57fdd5cdac6d7aa881c1944a6732d3a857c34c3e8e3",
+  "warmstart_s3_sha256": "112296f12259207be45b32a4ce4a617b979ba65b2168145d48a6ebd0d8f00b83"
+}

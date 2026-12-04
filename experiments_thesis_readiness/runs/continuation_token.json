@@ -1,0 +1,6 @@
+{
+  "existing_complete": 71,
+  "unstarted": 65,
+  "reason": "Weather has one native duplicate timestamp; monotone row order is retained",
+  "pid": 33616
+}

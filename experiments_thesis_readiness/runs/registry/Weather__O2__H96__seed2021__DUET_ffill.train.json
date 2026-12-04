@@ -1,0 +1,24 @@
+{
+  "status": "locked",
+  "key": "Weather__O2__H96__seed2021__DUET_ffill",
+  "dataset": "Weather",
+  "scenario": "O2",
+  "H": 96,
+  "seed": 2021,
+  "model": "DUET_ffill",
+  "sections": [
+    1,
+    2,
+    4
+  ],
+  "train_count": 1,
+  "best_epoch": 15,
+  "best_validation_mae": 0.364714794908099,
+  "epochs": 15,
+  "train_windows": 9174,
+  "val_windows": 1294,
+  "parameters": 4681211,
+  "train_seconds": 34.72565570002189,
+  "checkpoint_sha256": "6ddd16f3b5c3b07bcf052a8b38cb93c4e0a17507557262861612f60ee61f4c6e",
+  "warmstart_s3_sha256": null
+}

@@ -1,0 +1,16 @@
+{
+  "dataset": "AQShunyi",
+  "scenario": "O2",
+  "H": 96,
+  "seed": 2021,
+  "model": "S4_Dense_Gated",
+  "sections": [
+    2
+  ],
+  "relation_parameters": {
+    "gamma": 11,
+    "A": 121
+  },
+  "total_relation_parameters": 132,
+  "collaborator_parameters": 8252
+}

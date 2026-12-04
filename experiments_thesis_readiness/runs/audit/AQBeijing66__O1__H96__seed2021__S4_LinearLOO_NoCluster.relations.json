@@ -1,0 +1,15 @@
+{
+  "dataset": "AQBeijing66",
+  "scenario": "O1",
+  "H": 96,
+  "seed": 2021,
+  "model": "S4_LinearLOO_NoCluster",
+  "sections": [
+    2
+  ],
+  "relation_parameters": {
+    "W_lin": 4356
+  },
+  "total_relation_parameters": 4356,
+  "collaborator_parameters": 53066
+}

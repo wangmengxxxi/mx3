@@ -1,0 +1,22 @@
+{
+  "status": "locked",
+  "key": "AQShunyi__O2__H192__seed2021__iTransformer",
+  "dataset": "AQShunyi",
+  "scenario": "O2",
+  "H": 192,
+  "seed": 2021,
+  "model": "iTransformer",
+  "sections": [
+    3
+  ],
+  "train_count": 1,
+  "best_epoch": 7,
+  "best_validation_mae": 0.6808734836991072,
+  "epochs": 11,
+  "train_windows": 12129,
+  "val_windows": 1658,
+  "parameters": 1128896,
+  "train_seconds": 11.675449000002118,
+  "checkpoint_sha256": "863b694ad009ac8891159f66643e549c207316f37ed09e2e3b8002b4541d251d",
+  "warmstart_s3_sha256": null
+}

@@ -1,0 +1,22 @@
+{
+  "status": "locked",
+  "key": "Weather__O2__H96__seed2021__S4_Dense_NoGate",
+  "dataset": "Weather",
+  "scenario": "O2",
+  "H": 96,
+  "seed": 2021,
+  "model": "S4_Dense_NoGate",
+  "sections": [
+    2
+  ],
+  "train_count": 1,
+  "best_epoch": 5,
+  "best_validation_mae": 0.3076114888040431,
+  "epochs": 8,
+  "train_windows": 9174,
+  "val_windows": 1294,
+  "parameters": 4697152,
+  "train_seconds": 26.429593500011833,
+  "checkpoint_sha256": "44c4bcde2fe590b2b414af7afc15837d9f772d1880fdb72cf10fef92d4167736",
+  "warmstart_s3_sha256": "082ee5e94a2bd3d53423fe701237893110aeed69afa5a88b2d1221ea4c8da098"
+}

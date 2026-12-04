@@ -1,0 +1,26 @@
+{
+  "status": "complete",
+  "train_count": 1,
+  "test_passes": 1,
+  "origin_predictions": 824,
+  "score_sha256": "3f7da2496f9eb798d6edae67bdf8aead648c23149e1451878014207ea1ce7847",
+  "checkpoint_sha256": "c2516c2c51db26a425756637c002ac5e6e8eb97f4cac4ed4e163c07ceedcc5a9",
+  "metrics": {
+    "dataset": "ETTh1",
+    "scenario": "O2",
+    "H": 192,
+    "seed": 2021,
+    "model": "DUET_ffill",
+    "sections": [
+      3
+    ],
+    "key": "ETTh1__O2__H192__seed2021__DUET_ffill",
+    "mse": 0.84412439991095,
+    "mae": 0.6138497798380036,
+    "fault_mse": 1.7277783300456138,
+    "fault_count": 241920,
+    "scored_points": 1107456,
+    "origins": 824,
+    "test_seconds": 3.1682362999999896
+  }
+}

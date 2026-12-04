@@ -1,0 +1,15 @@
+{
+  "dataset": "Weather",
+  "scenario": "O2",
+  "H": 96,
+  "seed": 2021,
+  "model": "S4_Dense_NoGate",
+  "sections": [
+    2
+  ],
+  "relation_parameters": {
+    "A": 441
+  },
+  "total_relation_parameters": 441,
+  "collaborator_parameters": 15941
+}

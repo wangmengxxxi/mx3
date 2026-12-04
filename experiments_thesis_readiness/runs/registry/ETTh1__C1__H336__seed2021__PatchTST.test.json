@@ -1,0 +1,26 @@
+{
+  "status": "complete",
+  "train_count": 1,
+  "test_passes": 1,
+  "origin_predictions": 788,
+  "score_sha256": "37af2cde0828a2dde81286ea88cd6b15c98b32129b65248321c909cddcbf80a2",
+  "checkpoint_sha256": "18c933b70bf037924c268f78911787a9b2912d062b2448db64d41187883b2489",
+  "metrics": {
+    "dataset": "ETTh1",
+    "scenario": "C1",
+    "H": 336,
+    "seed": 2021,
+    "model": "PatchTST",
+    "sections": [
+      3
+    ],
+    "key": "ETTh1__C1__H336__seed2021__PatchTST",
+    "mse": 0.6220153813564921,
+    "mae": 0.55816272465808,
+    "fault_mse": null,
+    "fault_count": 0,
+    "scored_points": 1853376,
+    "origins": 788,
+    "test_seconds": 0.09587560000363737
+  }
+}

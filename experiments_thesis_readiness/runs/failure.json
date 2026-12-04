@@ -1,0 +1,5 @@
+{
+  "traceback": "Traceback (most recent call last):\n  File \"D:\\project\\研究生毕业选题\\面向受损传感数据的多源时序重叠双聚类预测研究\\experiments_thesis_readiness\\run_experiment.py\", line 162, in main\n    data=load_dataset(dataset,scenario,seed)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\project\\研究生毕业选题\\面向受损传感数据的多源时序重叠双聚类预测研究\\experiments_thesis_readiness\\data.py\", line 47, in load_dataset\n    assert dates.is_monotonic_increasing and dates.is_unique\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+  "completed": 71,
+  "elapsed_seconds": 1847.3943671000015
+}

@@ -1,0 +1,22 @@
+{
+  "status": "locked",
+  "key": "AQShunyi__C1__H96__seed2023__S3_Base",
+  "dataset": "AQShunyi",
+  "scenario": "C1",
+  "H": 96,
+  "seed": 2023,
+  "model": "S3_Base",
+  "sections": [
+    4
+  ],
+  "train_count": 1,
+  "best_epoch": 2,
+  "best_validation_mae": 0.5776711643960877,
+  "epochs": 6,
+  "train_windows": 12177,
+  "val_windows": 1706,
+  "parameters": 4681191,
+  "train_seconds": 21.119057900010375,
+  "checkpoint_sha256": "133d2642fbb0ffdcceedb0b8dbd4dc8d1724977f8fe98cfba76a0a94fa39d111",
+  "warmstart_s3_sha256": null
+}

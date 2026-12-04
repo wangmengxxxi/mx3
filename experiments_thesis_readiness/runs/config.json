@@ -1,0 +1,66 @@
+{
+  "L": 96,
+  "epochs": 15,
+  "patience": 4,
+  "optimizer": "Adam",
+  "lr": 0.001,
+  "clip": 5.0,
+  "loss": "valid-label L1",
+  "stage1_epochs": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "stage1_lr": 0.002,
+  "stage1_structure": 0.05,
+  "stage2_epochs": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "stage2_collab_lr": 0.0008,
+  "stage2_base_lr": 0.00015,
+  "stage2_structure": 0.005,
+  "stage2_patience": 3,
+  "s4_epoch0": true,
+  "train_val_test_strides": {
+    "ETTh1": [
+      2,
+      2,
+      4,
+      64
+    ],
+    "AQShunyi": [
+      2,
+      2,
+      4,
+      64
+    ],
+    "Weather": [
+      4,
+      4,
+      8,
+      64
+    ],
+    "AQBeijing66": [
+      4,
+      4,
+      8,
+      32
+    ]
+  },
+  "bootstrap_replicates": 2000,
+  "bootstrap_block_steps": 384,
+  "test": "external stateless batch; DUET family singleton predict_causal + fixed fork_rng(seed)",
+  "stage1_loss": "rec + .15*observed_rec + .05*structure",
+  "stage2_loss": "task + DUET_penalty + .15*rec + .05*alignment + .005*structure",
+  "s3_loss": "task + DUET_penalty + .05*alignment",
+  "duet_loss": "task + DUET_penalty",
+  "external_loss": "task"
+}

@@ -1,0 +1,22 @@
+{
+  "status": "locked",
+  "key": "AQBeijing66__O1__H96__seed2021__S4_Dense_Gated",
+  "dataset": "AQBeijing66",
+  "scenario": "O1",
+  "H": 96,
+  "seed": 2021,
+  "model": "S4_Dense_Gated",
+  "sections": [
+    2
+  ],
+  "train_count": 1,
+  "best_epoch": 4,
+  "best_validation_mae": 0.5555263221015152,
+  "epochs": 7,
+  "train_windows": 6089,
+  "val_windows": 853,
+  "parameters": 4734433,
+  "train_seconds": 48.997500700003,
+  "checkpoint_sha256": "bd30305eab334b96d73c6b88e5f6071cc335d2cc6b35cc8f8bd5902acf08f5f1",
+  "warmstart_s3_sha256": "f3222909431fec5db2ff61186cb237ed20df4280369599a713c6a5e741dc5b84"
+}

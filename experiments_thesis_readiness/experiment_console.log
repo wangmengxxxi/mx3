@@ -1,0 +1,815 @@
+TRAIN ETTh1__C1__H96__seed2021__DLinear epoch=1 val=0.461770 best=1 seconds=1.1
+TRAIN ETTh1__C1__H96__seed2021__DLinear epoch=2 val=0.466680 best=1 seconds=1.3
+TRAIN ETTh1__C1__H96__seed2021__DLinear epoch=3 val=0.463317 best=1 seconds=1.5
+TRAIN ETTh1__C1__H96__seed2021__DLinear epoch=4 val=0.460420 best=4 seconds=1.7
+TRAIN ETTh1__C1__H96__seed2021__DLinear epoch=5 val=0.463224 best=4 seconds=1.9
+TRAIN ETTh1__C1__H96__seed2021__DLinear epoch=6 val=0.463089 best=4 seconds=2.1
+TRAIN ETTh1__C1__H96__seed2021__DLinear epoch=7 val=0.461835 best=4 seconds=2.3
+TRAIN ETTh1__C1__H96__seed2021__DLinear epoch=8 val=0.463696 best=4 seconds=2.5
+TEST LOCKED ETTh1__C1__H96__seed2021__DLinear 0.5524234058764715 0.5350994401519048
+TRAIN ETTh1__C1__H96__seed2021__PatchTST epoch=1 val=0.442401 best=1 seconds=1.2
+TRAIN ETTh1__C1__H96__seed2021__PatchTST epoch=2 val=0.429883 best=2 seconds=2.3
+TRAIN ETTh1__C1__H96__seed2021__PatchTST epoch=3 val=0.420816 best=3 seconds=3.4
+TRAIN ETTh1__C1__H96__seed2021__PatchTST epoch=4 val=0.412149 best=4 seconds=4.6
+TRAIN ETTh1__C1__H96__seed2021__PatchTST epoch=5 val=0.411380 best=5 seconds=5.7
+TRAIN ETTh1__C1__H96__seed2021__PatchTST epoch=6 val=0.405059 best=6 seconds=6.8
+TRAIN ETTh1__C1__H96__seed2021__PatchTST epoch=7 val=0.401819 best=7 seconds=7.9
+TRAIN ETTh1__C1__H96__seed2021__PatchTST epoch=8 val=0.399396 best=8 seconds=9.0
+TRAIN ETTh1__C1__H96__seed2021__PatchTST epoch=9 val=0.406585 best=8 seconds=10.1
+TRAIN ETTh1__C1__H96__seed2021__PatchTST epoch=10 val=0.399537 best=8 seconds=11.2
+TRAIN ETTh1__C1__H96__seed2021__PatchTST epoch=11 val=0.399175 best=11 seconds=12.3
+TRAIN ETTh1__C1__H96__seed2021__PatchTST epoch=12 val=0.402830 best=11 seconds=13.4
+TRAIN ETTh1__C1__H96__seed2021__PatchTST epoch=13 val=0.405478 best=11 seconds=14.5
+TRAIN ETTh1__C1__H96__seed2021__PatchTST epoch=14 val=0.408006 best=11 seconds=15.6
+TRAIN ETTh1__C1__H96__seed2021__PatchTST epoch=15 val=0.403615 best=11 seconds=16.7
+TEST LOCKED ETTh1__C1__H96__seed2021__PatchTST 0.5144219950457826 0.48902259574249957
+TRAIN ETTh1__C1__H96__seed2021__iTransformer epoch=1 val=0.457393 best=1 seconds=0.6
+TRAIN ETTh1__C1__H96__seed2021__iTransformer epoch=2 val=0.457726 best=1 seconds=1.1
+TRAIN ETTh1__C1__H96__seed2021__iTransformer epoch=3 val=0.451429 best=3 seconds=1.7
+TRAIN ETTh1__C1__H96__seed2021__iTransformer epoch=4 val=0.450845 best=4 seconds=2.3
+TRAIN ETTh1__C1__H96__seed2021__iTransformer epoch=5 val=0.450072 best=5 seconds=2.9
+TRAIN ETTh1__C1__H96__seed2021__iTransformer epoch=6 val=0.457343 best=5 seconds=3.4
+TRAIN ETTh1__C1__H96__seed2021__iTransformer epoch=7 val=0.447254 best=7 seconds=4.0
+TRAIN ETTh1__C1__H96__seed2021__iTransformer epoch=8 val=0.449163 best=7 seconds=4.6
+TRAIN ETTh1__C1__H96__seed2021__iTransformer epoch=9 val=0.446336 best=9 seconds=5.1
+TRAIN ETTh1__C1__H96__seed2021__iTransformer epoch=10 val=0.455600 best=9 seconds=5.6
+TRAIN ETTh1__C1__H96__seed2021__iTransformer epoch=11 val=0.442980 best=11 seconds=6.2
+TRAIN ETTh1__C1__H96__seed2021__iTransformer epoch=12 val=0.452401 best=11 seconds=6.7
+TRAIN ETTh1__C1__H96__seed2021__iTransformer epoch=13 val=0.450362 best=11 seconds=7.2
+TRAIN ETTh1__C1__H96__seed2021__iTransformer epoch=14 val=0.452902 best=11 seconds=7.8
+TRAIN ETTh1__C1__H96__seed2021__iTransformer epoch=15 val=0.446364 best=11 seconds=8.3
+TEST LOCKED ETTh1__C1__H96__seed2021__iTransformer 0.5441486104970711 0.5235987195273966
+TRAIN ETTh1__C1__H96__seed2021__Crossformer epoch=1 val=0.465834 best=1 seconds=3.5
+TRAIN ETTh1__C1__H96__seed2021__Crossformer epoch=2 val=0.436810 best=2 seconds=6.7
+TRAIN ETTh1__C1__H96__seed2021__Crossformer epoch=3 val=0.425460 best=3 seconds=10.0
+TRAIN ETTh1__C1__H96__seed2021__Crossformer epoch=4 val=0.423770 best=4 seconds=13.3
+TRAIN ETTh1__C1__H96__seed2021__Crossformer epoch=5 val=0.428909 best=4 seconds=16.6
+TRAIN ETTh1__C1__H96__seed2021__Crossformer epoch=6 val=0.459444 best=4 seconds=19.8
+TRAIN ETTh1__C1__H96__seed2021__Crossformer epoch=7 val=0.446435 best=4 seconds=23.1
+TRAIN ETTh1__C1__H96__seed2021__Crossformer epoch=8 val=0.464436 best=4 seconds=26.3
+TEST LOCKED ETTh1__C1__H96__seed2021__Crossformer 0.5090084100985535 0.4935637506815666
+TRAIN ETTh1__C1__H96__seed2021__DUET_ffill epoch=1 val=0.452896 best=1 seconds=1.5
+TRAIN ETTh1__C1__H96__seed2021__DUET_ffill epoch=2 val=0.447931 best=2 seconds=2.8
+TRAIN ETTh1__C1__H96__seed2021__DUET_ffill epoch=3 val=0.442908 best=3 seconds=4.1
+TRAIN ETTh1__C1__H96__seed2021__DUET_ffill epoch=4 val=0.444923 best=3 seconds=5.4
+TRAIN ETTh1__C1__H96__seed2021__DUET_ffill epoch=5 val=0.435691 best=5 seconds=6.7
+TRAIN ETTh1__C1__H96__seed2021__DUET_ffill epoch=6 val=0.439675 best=5 seconds=8.0
+TRAIN ETTh1__C1__H96__seed2021__DUET_ffill epoch=7 val=0.430811 best=7 seconds=9.3
+TRAIN ETTh1__C1__H96__seed2021__DUET_ffill epoch=8 val=0.432032 best=7 seconds=10.6
+TRAIN ETTh1__C1__H96__seed2021__DUET_ffill epoch=9 val=0.436895 best=7 seconds=11.9
+TRAIN ETTh1__C1__H96__seed2021__DUET_ffill epoch=10 val=0.427514 best=10 seconds=13.2
+TRAIN ETTh1__C1__H96__seed2021__DUET_ffill epoch=11 val=0.432699 best=10 seconds=14.6
+TRAIN ETTh1__C1__H96__seed2021__DUET_ffill epoch=12 val=0.434414 best=10 seconds=16.0
+TRAIN ETTh1__C1__H96__seed2021__DUET_ffill epoch=13 val=0.428877 best=10 seconds=17.3
+TRAIN ETTh1__C1__H96__seed2021__DUET_ffill epoch=14 val=0.439268 best=10 seconds=18.5
+TEST LOCKED ETTh1__C1__H96__seed2021__DUET_ffill 0.5445601697772697 0.5305607306090842
+TRAIN ETTh1__C1__H96__seed2021__S3_Base epoch=1 val=0.411509 best=1 seconds=1.9
+TRAIN ETTh1__C1__H96__seed2021__S3_Base epoch=2 val=0.412056 best=1 seconds=3.6
+TRAIN ETTh1__C1__H96__seed2021__S3_Base epoch=3 val=0.406435 best=3 seconds=5.3
+TRAIN ETTh1__C1__H96__seed2021__S3_Base epoch=4 val=0.405202 best=4 seconds=7.0
+TRAIN ETTh1__C1__H96__seed2021__S3_Base epoch=5 val=0.402396 best=5 seconds=8.8
+TRAIN ETTh1__C1__H96__seed2021__S3_Base epoch=6 val=0.406220 best=5 seconds=10.5
+TRAIN ETTh1__C1__H96__seed2021__S3_Base epoch=7 val=0.401113 best=7 seconds=12.2
+TRAIN ETTh1__C1__H96__seed2021__S3_Base epoch=8 val=0.400223 best=8 seconds=13.9
+TRAIN ETTh1__C1__H96__seed2021__S3_Base epoch=9 val=0.398928 best=9 seconds=15.8
+TRAIN ETTh1__C1__H96__seed2021__S3_Base epoch=10 val=0.397474 best=10 seconds=17.6
+TRAIN ETTh1__C1__H96__seed2021__S3_Base epoch=11 val=0.399778 best=10 seconds=19.2
+TRAIN ETTh1__C1__H96__seed2021__S3_Base epoch=12 val=0.400978 best=10 seconds=20.9
+TRAIN ETTh1__C1__H96__seed2021__S3_Base epoch=13 val=0.395979 best=13 seconds=22.6
+TRAIN ETTh1__C1__H96__seed2021__S3_Base epoch=14 val=0.400291 best=13 seconds=24.3
+TRAIN ETTh1__C1__H96__seed2021__S3_Base epoch=15 val=0.401380 best=13 seconds=26.1
+TEST LOCKED ETTh1__C1__H96__seed2021__S3_Base 0.4969287054683295 0.4874343961809746
+TRAIN ETTh1__C1__H96__seed2021__S4_Cluster_Full epoch=0 val=0.391766 best=0 seconds=0.2
+TRAIN ETTh1__C1__H96__seed2021__S4_Cluster_Full epoch=1 val=0.391448 best=1 seconds=1.9
+TRAIN ETTh1__C1__H96__seed2021__S4_Cluster_Full epoch=2 val=0.391292 best=2 seconds=3.5
+TRAIN ETTh1__C1__H96__seed2021__S4_Cluster_Full epoch=3 val=0.391260 best=3 seconds=5.1
+TRAIN ETTh1__C1__H96__seed2021__S4_Cluster_Full epoch=4 val=0.391210 best=4 seconds=6.7
+TRAIN ETTh1__C1__H96__seed2021__S4_Cluster_Full epoch=5 val=0.388753 best=5 seconds=9.9
+TRAIN ETTh1__C1__H96__seed2021__S4_Cluster_Full epoch=6 val=0.387358 best=6 seconds=12.9
+TRAIN ETTh1__C1__H96__seed2021__S4_Cluster_Full epoch=7 val=0.385506 best=7 seconds=16.0
+TRAIN ETTh1__C1__H96__seed2021__S4_Cluster_Full epoch=8 val=0.387025 best=7 seconds=19.1
+TRAIN ETTh1__C1__H96__seed2021__S4_Cluster_Full epoch=9 val=0.386375 best=7 seconds=22.1
+TRAIN ETTh1__C1__H96__seed2021__S4_Cluster_Full epoch=10 val=0.386739 best=7 seconds=25.2
+TEST LOCKED ETTh1__C1__H96__seed2021__S4_Cluster_Full 0.47435031889323476 0.4723690458096286
+TRAIN ETTh1__C1__H192__seed2021__DUET_ffill epoch=1 val=0.496746 best=1 seconds=1.4
+TRAIN ETTh1__C1__H192__seed2021__DUET_ffill epoch=2 val=0.472958 best=2 seconds=2.7
+TRAIN ETTh1__C1__H192__seed2021__DUET_ffill epoch=3 val=0.469181 best=3 seconds=4.0
+TRAIN ETTh1__C1__H192__seed2021__DUET_ffill epoch=4 val=0.466266 best=4 seconds=5.3
+TRAIN ETTh1__C1__H192__seed2021__DUET_ffill epoch=5 val=0.463845 best=5 seconds=6.6
+TRAIN ETTh1__C1__H192__seed2021__DUET_ffill epoch=6 val=0.469518 best=5 seconds=8.0
+TRAIN ETTh1__C1__H192__seed2021__DUET_ffill epoch=7 val=0.461185 best=7 seconds=9.2
+TRAIN ETTh1__C1__H192__seed2021__DUET_ffill epoch=8 val=0.457431 best=8 seconds=10.6
+TRAIN ETTh1__C1__H192__seed2021__DUET_ffill epoch=9 val=0.459511 best=8 seconds=11.9
+TRAIN ETTh1__C1__H192__seed2021__DUET_ffill epoch=10 val=0.456924 best=10 seconds=13.2
+TRAIN ETTh1__C1__H192__seed2021__DUET_ffill epoch=11 val=0.465709 best=10 seconds=14.5
+TRAIN ETTh1__C1__H192__seed2021__DUET_ffill epoch=12 val=0.455400 best=12 seconds=15.8
+TRAIN ETTh1__C1__H192__seed2021__DUET_ffill epoch=13 val=0.457784 best=12 seconds=17.1
+TRAIN ETTh1__C1__H192__seed2021__DUET_ffill epoch=14 val=0.460925 best=12 seconds=18.3
+TRAIN ETTh1__C1__H192__seed2021__DUET_ffill epoch=15 val=0.452945 best=15 seconds=19.6
+TEST LOCKED ETTh1__C1__H192__seed2021__DUET_ffill 0.5926300930981965 0.5590403008170175
+TRAIN ETTh1__C1__H192__seed2021__PatchTST epoch=1 val=0.569708 best=1 seconds=1.1
+TRAIN ETTh1__C1__H192__seed2021__PatchTST epoch=2 val=0.457810 best=2 seconds=2.3
+TRAIN ETTh1__C1__H192__seed2021__PatchTST epoch=3 val=0.451636 best=3 seconds=3.4
+TRAIN ETTh1__C1__H192__seed2021__PatchTST epoch=4 val=0.436568 best=4 seconds=4.5
+TRAIN ETTh1__C1__H192__seed2021__PatchTST epoch=5 val=0.439226 best=4 seconds=5.6
+TRAIN ETTh1__C1__H192__seed2021__PatchTST epoch=6 val=0.422093 best=6 seconds=6.7
+TRAIN ETTh1__C1__H192__seed2021__PatchTST epoch=7 val=0.436524 best=6 seconds=7.8
+TRAIN ETTh1__C1__H192__seed2021__PatchTST epoch=8 val=0.522839 best=6 seconds=8.9
+TRAIN ETTh1__C1__H192__seed2021__PatchTST epoch=9 val=0.419817 best=9 seconds=10.0
+TRAIN ETTh1__C1__H192__seed2021__PatchTST epoch=10 val=0.425779 best=9 seconds=11.1
+TRAIN ETTh1__C1__H192__seed2021__PatchTST epoch=11 val=0.441846 best=9 seconds=12.2
+TRAIN ETTh1__C1__H192__seed2021__PatchTST epoch=12 val=0.460410 best=9 seconds=13.3
+TRAIN ETTh1__C1__H192__seed2021__PatchTST epoch=13 val=0.425836 best=9 seconds=14.4
+TEST LOCKED ETTh1__C1__H192__seed2021__PatchTST 0.576704041246021 0.5248406646840227
+TRAIN ETTh1__C1__H192__seed2021__iTransformer epoch=1 val=0.484749 best=1 seconds=0.5
+TRAIN ETTh1__C1__H192__seed2021__iTransformer epoch=2 val=0.481829 best=2 seconds=1.1
+TRAIN ETTh1__C1__H192__seed2021__iTransformer epoch=3 val=0.471123 best=3 seconds=1.7
+TRAIN ETTh1__C1__H192__seed2021__iTransformer epoch=4 val=0.482027 best=3 seconds=2.3
+TRAIN ETTh1__C1__H192__seed2021__iTransformer epoch=5 val=0.470159 best=5 seconds=2.8
+TRAIN ETTh1__C1__H192__seed2021__iTransformer epoch=6 val=0.466086 best=6 seconds=3.4
+TRAIN ETTh1__C1__H192__seed2021__iTransformer epoch=7 val=0.467665 best=6 seconds=4.0
+TRAIN ETTh1__C1__H192__seed2021__iTransformer epoch=8 val=0.468049 best=6 seconds=4.5
+TRAIN ETTh1__C1__H192__seed2021__iTransformer epoch=9 val=0.473069 best=6 seconds=5.1
+TRAIN ETTh1__C1__H192__seed2021__iTransformer epoch=10 val=0.466366 best=6 seconds=5.7
+TEST LOCKED ETTh1__C1__H192__seed2021__iTransformer 0.5944810669457504 0.5608575240917162
+TRAIN ETTh1__C1__H192__seed2021__S3_Base epoch=1 val=0.440302 best=1 seconds=1.9
+TRAIN ETTh1__C1__H192__seed2021__S3_Base epoch=2 val=0.430169 best=2 seconds=3.6
+TRAIN ETTh1__C1__H192__seed2021__S3_Base epoch=3 val=0.432061 best=2 seconds=5.4
+TRAIN ETTh1__C1__H192__seed2021__S3_Base epoch=4 val=0.424431 best=4 seconds=7.1
+TRAIN ETTh1__C1__H192__seed2021__S3_Base epoch=5 val=0.428691 best=4 seconds=8.9
+TRAIN ETTh1__C1__H192__seed2021__S3_Base epoch=6 val=0.430002 best=4 seconds=10.6
+TRAIN ETTh1__C1__H192__seed2021__S3_Base epoch=7 val=0.436033 best=4 seconds=12.4
+TRAIN ETTh1__C1__H192__seed2021__S3_Base epoch=8 val=0.426512 best=4 seconds=14.2
+TEST LOCKED ETTh1__C1__H192__seed2021__S3_Base 0.5530663517370987 0.5282614544624903
+TRAIN ETTh1__C1__H192__seed2021__S4_Cluster_Full epoch=0 val=0.420077 best=0 seconds=0.2
+TRAIN ETTh1__C1__H192__seed2021__S4_Cluster_Full epoch=1 val=0.419524 best=1 seconds=1.8
+TRAIN ETTh1__C1__H192__seed2021__S4_Cluster_Full epoch=2 val=0.419243 best=2 seconds=3.3
+TRAIN ETTh1__C1__H192__seed2021__S4_Cluster_Full epoch=3 val=0.418989 best=3 seconds=4.9
+TRAIN ETTh1__C1__H192__seed2021__S4_Cluster_Full epoch=4 val=0.419003 best=3 seconds=6.5
+TRAIN ETTh1__C1__H192__seed2021__S4_Cluster_Full epoch=5 val=0.412823 best=5 seconds=9.6
+TRAIN ETTh1__C1__H192__seed2021__S4_Cluster_Full epoch=6 val=0.413881 best=5 seconds=12.7
+TRAIN ETTh1__C1__H192__seed2021__S4_Cluster_Full epoch=7 val=0.412023 best=7 seconds=15.8
+TRAIN ETTh1__C1__H192__seed2021__S4_Cluster_Full epoch=8 val=0.411989 best=8 seconds=18.9
+TRAIN ETTh1__C1__H192__seed2021__S4_Cluster_Full epoch=9 val=0.413435 best=8 seconds=22.0
+TRAIN ETTh1__C1__H192__seed2021__S4_Cluster_Full epoch=10 val=0.411605 best=10 seconds=25.1
+TRAIN ETTh1__C1__H192__seed2021__S4_Cluster_Full epoch=11 val=0.412457 best=10 seconds=28.1
+TRAIN ETTh1__C1__H192__seed2021__S4_Cluster_Full epoch=12 val=0.407910 best=12 seconds=31.2
+TEST LOCKED ETTh1__C1__H192__seed2021__S4_Cluster_Full 0.5167752480879487 0.502658310633342
+TRAIN ETTh1__C1__H336__seed2021__DUET_ffill epoch=1 val=0.498510 best=1 seconds=1.4
+TRAIN ETTh1__C1__H336__seed2021__DUET_ffill epoch=2 val=0.480901 best=2 seconds=2.6
+TRAIN ETTh1__C1__H336__seed2021__DUET_ffill epoch=3 val=0.496343 best=2 seconds=3.9
+TRAIN ETTh1__C1__H336__seed2021__DUET_ffill epoch=4 val=0.496306 best=2 seconds=5.1
+TRAIN ETTh1__C1__H336__seed2021__DUET_ffill epoch=5 val=0.479891 best=5 seconds=6.4
+TRAIN ETTh1__C1__H336__seed2021__DUET_ffill epoch=6 val=0.471154 best=6 seconds=7.7
+TRAIN ETTh1__C1__H336__seed2021__DUET_ffill epoch=7 val=0.478615 best=6 seconds=9.0
+TRAIN ETTh1__C1__H336__seed2021__DUET_ffill epoch=8 val=0.473188 best=6 seconds=10.2
+TRAIN ETTh1__C1__H336__seed2021__DUET_ffill epoch=9 val=0.469508 best=9 seconds=11.5
+TRAIN ETTh1__C1__H336__seed2021__DUET_ffill epoch=10 val=0.488011 best=9 seconds=12.8
+TRAIN ETTh1__C1__H336__seed2021__DUET_ffill epoch=11 val=0.490323 best=9 seconds=14.0
+TRAIN ETTh1__C1__H336__seed2021__DUET_ffill epoch=12 val=0.472137 best=9 seconds=15.4
+TRAIN ETTh1__C1__H336__seed2021__DUET_ffill epoch=13 val=0.473558 best=9 seconds=16.6
+TEST LOCKED ETTh1__C1__H336__seed2021__DUET_ffill 0.6408819146738202 0.5874574231458854
+TRAIN ETTh1__C1__H336__seed2021__PatchTST epoch=1 val=0.474767 best=1 seconds=1.1
+TRAIN ETTh1__C1__H336__seed2021__PatchTST epoch=2 val=0.463290 best=2 seconds=2.3
+TRAIN ETTh1__C1__H336__seed2021__PatchTST epoch=3 val=0.453067 best=3 seconds=3.4
+TRAIN ETTh1__C1__H336__seed2021__PatchTST epoch=4 val=0.443788 best=4 seconds=4.5
+TRAIN ETTh1__C1__H336__seed2021__PatchTST epoch=5 val=0.439451 best=5 seconds=5.6
+TRAIN ETTh1__C1__H336__seed2021__PatchTST epoch=6 val=0.438706 best=6 seconds=6.8
+TRAIN ETTh1__C1__H336__seed2021__PatchTST epoch=7 val=0.438041 best=7 seconds=7.9
+TRAIN ETTh1__C1__H336__seed2021__PatchTST epoch=8 val=0.438127 best=7 seconds=9.0
+TRAIN ETTh1__C1__H336__seed2021__PatchTST epoch=9 val=0.445921 best=7 seconds=10.1
+TRAIN ETTh1__C1__H336__seed2021__PatchTST epoch=10 val=0.446211 best=7 seconds=11.2
+TRAIN ETTh1__C1__H336__seed2021__PatchTST epoch=11 val=0.450124 best=7 seconds=12.3
+TEST LOCKED ETTh1__C1__H336__seed2021__PatchTST 0.6220153813564921 0.55816272465808
+TRAIN ETTh1__C1__H336__seed2021__iTransformer epoch=1 val=0.494543 best=1 seconds=0.5
+TRAIN ETTh1__C1__H336__seed2021__iTransformer epoch=2 val=0.487996 best=2 seconds=1.1
+TRAIN ETTh1__C1__H336__seed2021__iTransformer epoch=3 val=0.485753 best=3 seconds=1.6
+TRAIN ETTh1__C1__H336__seed2021__iTransformer epoch=4 val=0.483730 best=4 seconds=2.2
+TRAIN ETTh1__C1__H336__seed2021__iTransformer epoch=5 val=0.483794 best=4 seconds=2.8
+TRAIN ETTh1__C1__H336__seed2021__iTransformer epoch=6 val=0.484209 best=4 seconds=3.3
+TRAIN ETTh1__C1__H336__seed2021__iTransformer epoch=7 val=0.483888 best=4 seconds=3.9
+TRAIN ETTh1__C1__H336__seed2021__iTransformer epoch=8 val=0.492207 best=4 seconds=4.5
+TEST LOCKED ETTh1__C1__H336__seed2021__iTransformer 0.632228041975785 0.5828321337601688
+TRAIN ETTh1__C1__H336__seed2021__S3_Base epoch=1 val=0.448214 best=1 seconds=2.0
+TRAIN ETTh1__C1__H336__seed2021__S3_Base epoch=2 val=0.439572 best=2 seconds=3.9
+TRAIN ETTh1__C1__H336__seed2021__S3_Base epoch=3 val=0.446327 best=2 seconds=5.6
+TRAIN ETTh1__C1__H336__seed2021__S3_Base epoch=4 val=0.458360 best=2 seconds=7.4
+TRAIN ETTh1__C1__H336__seed2021__S3_Base epoch=5 val=0.447879 best=2 seconds=9.2
+TRAIN ETTh1__C1__H336__seed2021__S3_Base epoch=6 val=0.443130 best=2 seconds=11.0
+TEST LOCKED ETTh1__C1__H336__seed2021__S3_Base 0.586408942505956 0.5495591976690725
+TRAIN ETTh1__C1__H336__seed2021__S4_Cluster_Full epoch=0 val=0.435531 best=0 seconds=0.2
+TRAIN ETTh1__C1__H336__seed2021__S4_Cluster_Full epoch=1 val=0.435113 best=1 seconds=1.8
+TRAIN ETTh1__C1__H336__seed2021__S4_Cluster_Full epoch=2 val=0.435042 best=2 seconds=3.3
+TRAIN ETTh1__C1__H336__seed2021__S4_Cluster_Full epoch=3 val=0.435016 best=3 seconds=4.9
+TRAIN ETTh1__C1__H336__seed2021__S4_Cluster_Full epoch=4 val=0.435017 best=3 seconds=6.4
+TRAIN ETTh1__C1__H336__seed2021__S4_Cluster_Full epoch=5 val=0.439003 best=3 seconds=9.5
+TRAIN ETTh1__C1__H336__seed2021__S4_Cluster_Full epoch=6 val=0.440252 best=3 seconds=12.5
+TRAIN ETTh1__C1__H336__seed2021__S4_Cluster_Full epoch=7 val=0.446520 best=3 seconds=15.6
+TEST LOCKED ETTh1__C1__H336__seed2021__S4_Cluster_Full 0.5871760712215621 0.5491295966786929
+TRAIN ETTh1__O2__H96__seed2021__DLinear epoch=1 val=0.559785 best=1 seconds=0.2
+TRAIN ETTh1__O2__H96__seed2021__DLinear epoch=2 val=0.557955 best=2 seconds=0.4
+TRAIN ETTh1__O2__H96__seed2021__DLinear epoch=3 val=0.556175 best=3 seconds=0.6
+TRAIN ETTh1__O2__H96__seed2021__DLinear epoch=4 val=0.555138 best=4 seconds=0.8
+TRAIN ETTh1__O2__H96__seed2021__DLinear epoch=5 val=0.556928 best=4 seconds=1.0
+TRAIN ETTh1__O2__H96__seed2021__DLinear epoch=6 val=0.557543 best=4 seconds=1.2
+TRAIN ETTh1__O2__H96__seed2021__DLinear epoch=7 val=0.554843 best=7 seconds=1.4
+TRAIN ETTh1__O2__H96__seed2021__DLinear epoch=8 val=0.555494 best=7 seconds=1.6
+TRAIN ETTh1__O2__H96__seed2021__DLinear epoch=9 val=0.555024 best=7 seconds=1.8
+TRAIN ETTh1__O2__H96__seed2021__DLinear epoch=10 val=0.555344 best=7 seconds=2.0
+TRAIN ETTh1__O2__H96__seed2021__DLinear epoch=11 val=0.555726 best=7 seconds=2.2
+TEST LOCKED ETTh1__O2__H96__seed2021__DLinear 0.7576686042322601 0.565868629410405
+TRAIN ETTh1__O2__H96__seed2021__PatchTST epoch=1 val=0.561276 best=1 seconds=1.1
+TRAIN ETTh1__O2__H96__seed2021__PatchTST epoch=2 val=0.552099 best=2 seconds=2.2
+TRAIN ETTh1__O2__H96__seed2021__PatchTST epoch=3 val=0.546967 best=3 seconds=3.3
+TRAIN ETTh1__O2__H96__seed2021__PatchTST epoch=4 val=0.541755 best=4 seconds=4.4
+TRAIN ETTh1__O2__H96__seed2021__PatchTST epoch=5 val=0.539060 best=5 seconds=5.5
+TRAIN ETTh1__O2__H96__seed2021__PatchTST epoch=6 val=0.535793 best=6 seconds=6.6
+TRAIN ETTh1__O2__H96__seed2021__PatchTST epoch=7 val=0.530025 best=7 seconds=7.8
+TRAIN ETTh1__O2__H96__seed2021__PatchTST epoch=8 val=0.532327 best=7 seconds=8.8
+TRAIN ETTh1__O2__H96__seed2021__PatchTST epoch=9 val=0.532252 best=7 seconds=9.9
+TRAIN ETTh1__O2__H96__seed2021__PatchTST epoch=10 val=0.530474 best=7 seconds=11.0
+TRAIN ETTh1__O2__H96__seed2021__PatchTST epoch=11 val=0.531918 best=7 seconds=12.1
+TEST LOCKED ETTh1__O2__H96__seed2021__PatchTST 0.7767779418478157 0.5657741654412864
+TRAIN ETTh1__O2__H96__seed2021__iTransformer epoch=1 val=0.565629 best=1 seconds=0.6
+TRAIN ETTh1__O2__H96__seed2021__iTransformer epoch=2 val=0.570284 best=1 seconds=1.1
+TRAIN ETTh1__O2__H96__seed2021__iTransformer epoch=3 val=0.565756 best=1 seconds=1.7
+TRAIN ETTh1__O2__H96__seed2021__iTransformer epoch=4 val=0.564157 best=4 seconds=2.2
+TRAIN ETTh1__O2__H96__seed2021__iTransformer epoch=5 val=0.571385 best=4 seconds=2.8
+TRAIN ETTh1__O2__H96__seed2021__iTransformer epoch=6 val=0.564314 best=4 seconds=3.4
+TRAIN ETTh1__O2__H96__seed2021__iTransformer epoch=7 val=0.561482 best=7 seconds=4.0
+TRAIN ETTh1__O2__H96__seed2021__iTransformer epoch=8 val=0.563140 best=7 seconds=4.5
+TRAIN ETTh1__O2__H96__seed2021__iTransformer epoch=9 val=0.564185 best=7 seconds=5.1
+TRAIN ETTh1__O2__H96__seed2021__iTransformer epoch=10 val=0.568001 best=7 seconds=5.7
+TRAIN ETTh1__O2__H96__seed2021__iTransformer epoch=11 val=0.560795 best=11 seconds=6.2
+TRAIN ETTh1__O2__H96__seed2021__iTransformer epoch=12 val=0.566570 best=11 seconds=6.8
+TRAIN ETTh1__O2__H96__seed2021__iTransformer epoch=13 val=0.556312 best=13 seconds=7.3
+TRAIN ETTh1__O2__H96__seed2021__iTransformer epoch=14 val=0.565457 best=13 seconds=7.9
+TRAIN ETTh1__O2__H96__seed2021__iTransformer epoch=15 val=0.563086 best=13 seconds=8.5
+TEST LOCKED ETTh1__O2__H96__seed2021__iTransformer 0.8285573878839128 0.5884250194223895
+TRAIN ETTh1__O2__H96__seed2021__Crossformer epoch=1 val=0.592523 best=1 seconds=3.4
+TRAIN ETTh1__O2__H96__seed2021__Crossformer epoch=2 val=0.592434 best=2 seconds=6.6
+TRAIN ETTh1__O2__H96__seed2021__Crossformer epoch=3 val=0.581183 best=3 seconds=9.9
+TRAIN ETTh1__O2__H96__seed2021__Crossformer epoch=4 val=0.555469 best=4 seconds=13.2
+TRAIN ETTh1__O2__H96__seed2021__Crossformer epoch=5 val=0.575847 best=4 seconds=16.4
+TRAIN ETTh1__O2__H96__seed2021__Crossformer epoch=6 val=0.548727 best=6 seconds=19.7
+TRAIN ETTh1__O2__H96__seed2021__Crossformer epoch=7 val=0.535618 best=7 seconds=22.9
+TRAIN ETTh1__O2__H96__seed2021__Crossformer epoch=8 val=0.551775 best=7 seconds=26.2
+TRAIN ETTh1__O2__H96__seed2021__Crossformer epoch=9 val=0.535425 best=9 seconds=29.4
+TRAIN ETTh1__O2__H96__seed2021__Crossformer epoch=10 val=0.609994 best=9 seconds=32.7
+TRAIN ETTh1__O2__H96__seed2021__Crossformer epoch=11 val=0.597901 best=9 seconds=35.9
+TRAIN ETTh1__O2__H96__seed2021__Crossformer epoch=12 val=0.595282 best=9 seconds=39.1
+TRAIN ETTh1__O2__H96__seed2021__Crossformer epoch=13 val=0.577140 best=9 seconds=42.4
+TEST LOCKED ETTh1__O2__H96__seed2021__Crossformer 0.5703732310523343 0.5412428610119829
+TRAIN ETTh1__O2__H96__seed2021__DUET_ffill epoch=1 val=0.560947 best=1 seconds=1.4
+TRAIN ETTh1__O2__H96__seed2021__DUET_ffill epoch=2 val=0.559938 best=2 seconds=2.7
+TRAIN ETTh1__O2__H96__seed2021__DUET_ffill epoch=3 val=0.547290 best=3 seconds=4.0
+TRAIN ETTh1__O2__H96__seed2021__DUET_ffill epoch=4 val=0.545268 best=4 seconds=5.2
+TRAIN ETTh1__O2__H96__seed2021__DUET_ffill epoch=5 val=0.547329 best=4 seconds=6.6
+TRAIN ETTh1__O2__H96__seed2021__DUET_ffill epoch=6 val=0.551265 best=4 seconds=7.8
+TRAIN ETTh1__O2__H96__seed2021__DUET_ffill epoch=7 val=0.542130 best=7 seconds=9.1
+TRAIN ETTh1__O2__H96__seed2021__DUET_ffill epoch=8 val=0.540072 best=8 seconds=10.5
+TRAIN ETTh1__O2__H96__seed2021__DUET_ffill epoch=9 val=0.541114 best=8 seconds=11.8
+TRAIN ETTh1__O2__H96__seed2021__DUET_ffill epoch=10 val=0.539722 best=10 seconds=13.1
+TRAIN ETTh1__O2__H96__seed2021__DUET_ffill epoch=11 val=0.538534 best=11 seconds=14.4
+TRAIN ETTh1__O2__H96__seed2021__DUET_ffill epoch=12 val=0.546966 best=11 seconds=15.7
+TRAIN ETTh1__O2__H96__seed2021__DUET_ffill epoch=13 val=0.539023 best=11 seconds=16.9
+TRAIN ETTh1__O2__H96__seed2021__DUET_ffill epoch=14 val=0.541527 best=11 seconds=18.2
+TRAIN ETTh1__O2__H96__seed2021__DUET_ffill epoch=15 val=0.548654 best=11 seconds=19.4
+TEST LOCKED ETTh1__O2__H96__seed2021__DUET_ffill 0.7780720961085085 0.5783818198565578
+TRAIN ETTh1__O2__H96__seed2021__S3_Base epoch=1 val=0.484618 best=1 seconds=1.8
+TRAIN ETTh1__O2__H96__seed2021__S3_Base epoch=2 val=0.480700 best=2 seconds=3.6
+TRAIN ETTh1__O2__H96__seed2021__S3_Base epoch=3 val=0.471764 best=3 seconds=5.5
+TRAIN ETTh1__O2__H96__seed2021__S3_Base epoch=4 val=0.471708 best=4 seconds=7.1
+TRAIN ETTh1__O2__H96__seed2021__S3_Base epoch=5 val=0.482681 best=4 seconds=8.8
+TRAIN ETTh1__O2__H96__seed2021__S3_Base epoch=6 val=0.473699 best=4 seconds=10.5
+TRAIN ETTh1__O2__H96__seed2021__S3_Base epoch=7 val=0.466328 best=7 seconds=12.1
+TRAIN ETTh1__O2__H96__seed2021__S3_Base epoch=8 val=0.466157 best=8 seconds=13.8
+TRAIN ETTh1__O2__H96__seed2021__S3_Base epoch=9 val=0.463540 best=9 seconds=15.5
+TRAIN ETTh1__O2__H96__seed2021__S3_Base epoch=10 val=0.464232 best=9 seconds=17.2
+TRAIN ETTh1__O2__H96__seed2021__S3_Base epoch=11 val=0.465234 best=9 seconds=18.8
+TRAIN ETTh1__O2__H96__seed2021__S3_Base epoch=12 val=0.471587 best=9 seconds=20.5
+TRAIN ETTh1__O2__H96__seed2021__S3_Base epoch=13 val=0.467072 best=9 seconds=22.1
+TEST LOCKED ETTh1__O2__H96__seed2021__S3_Base 0.7572773660682374 0.5624379408274295
+TRAIN ETTh1__O2__H96__seed2021__S4_Cluster_Full epoch=0 val=0.413280 best=0 seconds=0.2
+TRAIN ETTh1__O2__H96__seed2021__S4_Cluster_Full epoch=1 val=0.401573 best=1 seconds=1.8
+TRAIN ETTh1__O2__H96__seed2021__S4_Cluster_Full epoch=2 val=0.399965 best=2 seconds=3.4
+TRAIN ETTh1__O2__H96__seed2021__S4_Cluster_Full epoch=3 val=0.398276 best=3 seconds=5.1
+TRAIN ETTh1__O2__H96__seed2021__S4_Cluster_Full epoch=4 val=0.397167 best=4 seconds=6.6
+TRAIN ETTh1__O2__H96__seed2021__S4_Cluster_Full epoch=5 val=0.394827 best=5 seconds=9.8
+TRAIN ETTh1__O2__H96__seed2021__S4_Cluster_Full epoch=6 val=0.392221 best=6 seconds=12.9
+TRAIN ETTh1__O2__H96__seed2021__S4_Cluster_Full epoch=7 val=0.392558 best=6 seconds=16.0
+TRAIN ETTh1__O2__H96__seed2021__S4_Cluster_Full epoch=8 val=0.395164 best=6 seconds=19.1
+TRAIN ETTh1__O2__H96__seed2021__S4_Cluster_Full epoch=9 val=0.400215 best=6 seconds=22.1
+TEST LOCKED ETTh1__O2__H96__seed2021__S4_Cluster_Full 0.5097508780195135 0.4882873369239034
+TRAIN ETTh1__O2__H192__seed2021__DUET_ffill epoch=1 val=0.594090 best=1 seconds=1.4
+TRAIN ETTh1__O2__H192__seed2021__DUET_ffill epoch=2 val=0.585052 best=2 seconds=2.7
+TRAIN ETTh1__O2__H192__seed2021__DUET_ffill epoch=3 val=0.580229 best=3 seconds=3.9
+TRAIN ETTh1__O2__H192__seed2021__DUET_ffill epoch=4 val=0.577980 best=4 seconds=5.3
+TRAIN ETTh1__O2__H192__seed2021__DUET_ffill epoch=5 val=0.577499 best=5 seconds=6.7
+TRAIN ETTh1__O2__H192__seed2021__DUET_ffill epoch=6 val=0.564554 best=6 seconds=8.0
+TRAIN ETTh1__O2__H192__seed2021__DUET_ffill epoch=7 val=0.588959 best=6 seconds=9.3
+TRAIN ETTh1__O2__H192__seed2021__DUET_ffill epoch=8 val=0.567539 best=6 seconds=10.5
+TRAIN ETTh1__O2__H192__seed2021__DUET_ffill epoch=9 val=0.568847 best=6 seconds=11.8
+TRAIN ETTh1__O2__H192__seed2021__DUET_ffill epoch=10 val=0.566356 best=6 seconds=13.0
+TEST LOCKED ETTh1__O2__H192__seed2021__DUET_ffill 0.84412439991095 0.6138497798380036
+TRAIN ETTh1__O2__H192__seed2021__PatchTST epoch=1 val=0.634610 best=1 seconds=1.2
+TRAIN ETTh1__O2__H192__seed2021__PatchTST epoch=2 val=0.586492 best=2 seconds=2.3
+TRAIN ETTh1__O2__H192__seed2021__PatchTST epoch=3 val=0.574888 best=3 seconds=3.4
+TRAIN ETTh1__O2__H192__seed2021__PatchTST epoch=4 val=0.577732 best=3 seconds=4.5
+TRAIN ETTh1__O2__H192__seed2021__PatchTST epoch=5 val=0.574630 best=5 seconds=5.6
+TRAIN ETTh1__O2__H192__seed2021__PatchTST epoch=6 val=0.547594 best=6 seconds=6.7
+TRAIN ETTh1__O2__H192__seed2021__PatchTST epoch=7 val=0.570466 best=6 seconds=7.8
+TRAIN ETTh1__O2__H192__seed2021__PatchTST epoch=8 val=0.567856 best=6 seconds=8.8
+TRAIN ETTh1__O2__H192__seed2021__PatchTST epoch=9 val=0.560089 best=6 seconds=9.9
+TRAIN ETTh1__O2__H192__seed2021__PatchTST epoch=10 val=0.555090 best=6 seconds=11.0
+TEST LOCKED ETTh1__O2__H192__seed2021__PatchTST 0.8141161979370514 0.5932121000905978
+TRAIN ETTh1__O2__H192__seed2021__iTransformer epoch=1 val=0.595374 best=1 seconds=0.5
+TRAIN ETTh1__O2__H192__seed2021__iTransformer epoch=2 val=0.594056 best=2 seconds=1.1
+TRAIN ETTh1__O2__H192__seed2021__iTransformer epoch=3 val=0.593105 best=3 seconds=1.7
+TRAIN ETTh1__O2__H192__seed2021__iTransformer epoch=4 val=0.588434 best=4 seconds=2.3
+TRAIN ETTh1__O2__H192__seed2021__iTransformer epoch=5 val=0.597371 best=4 seconds=2.8
+TRAIN ETTh1__O2__H192__seed2021__iTransformer epoch=6 val=0.594155 best=4 seconds=3.4
+TRAIN ETTh1__O2__H192__seed2021__iTransformer epoch=7 val=0.598599 best=4 seconds=4.0
+TRAIN ETTh1__O2__H192__seed2021__iTransformer epoch=8 val=0.583076 best=8 seconds=4.5
+TRAIN ETTh1__O2__H192__seed2021__iTransformer epoch=9 val=0.589472 best=8 seconds=5.0
+TRAIN ETTh1__O2__H192__seed2021__iTransformer epoch=10 val=0.585445 best=8 seconds=5.6
+TRAIN ETTh1__O2__H192__seed2021__iTransformer epoch=11 val=0.585030 best=8 seconds=6.1
+TRAIN ETTh1__O2__H192__seed2021__iTransformer epoch=12 val=0.587910 best=8 seconds=6.7
+TEST LOCKED ETTh1__O2__H192__seed2021__iTransformer 0.8467572116662486 0.6098721606389507
+TRAIN ETTh1__O2__H192__seed2021__S3_Base epoch=1 val=0.509773 best=1 seconds=1.9
+TRAIN ETTh1__O2__H192__seed2021__S3_Base epoch=2 val=0.501643 best=2 seconds=3.6
+TRAIN ETTh1__O2__H192__seed2021__S3_Base epoch=3 val=0.495109 best=3 seconds=5.3
+TRAIN ETTh1__O2__H192__seed2021__S3_Base epoch=4 val=0.489492 best=4 seconds=7.0
+TRAIN ETTh1__O2__H192__seed2021__S3_Base epoch=5 val=0.490117 best=4 seconds=8.7
+TRAIN ETTh1__O2__H192__seed2021__S3_Base epoch=6 val=0.485672 best=6 seconds=10.3
+TRAIN ETTh1__O2__H192__seed2021__S3_Base epoch=7 val=0.492398 best=6 seconds=12.1
+TRAIN ETTh1__O2__H192__seed2021__S3_Base epoch=8 val=0.486363 best=6 seconds=13.7
+TRAIN ETTh1__O2__H192__seed2021__S3_Base epoch=9 val=0.487887 best=6 seconds=15.4
+TRAIN ETTh1__O2__H192__seed2021__S3_Base epoch=10 val=0.499126 best=6 seconds=17.0
+TEST LOCKED ETTh1__O2__H192__seed2021__S3_Base 0.8254080643050966 0.5996432964635945
+TRAIN ETTh1__O2__H192__seed2021__S4_Cluster_Full epoch=0 val=0.427728 best=0 seconds=0.2
+TRAIN ETTh1__O2__H192__seed2021__S4_Cluster_Full epoch=1 val=0.418083 best=1 seconds=1.8
+TRAIN ETTh1__O2__H192__seed2021__S4_Cluster_Full epoch=2 val=0.417226 best=2 seconds=3.4
+TRAIN ETTh1__O2__H192__seed2021__S4_Cluster_Full epoch=3 val=0.416075 best=3 seconds=5.0
+TRAIN ETTh1__O2__H192__seed2021__S4_Cluster_Full epoch=4 val=0.416468 best=3 seconds=6.6
+TRAIN ETTh1__O2__H192__seed2021__S4_Cluster_Full epoch=5 val=0.411281 best=5 seconds=9.7
+TRAIN ETTh1__O2__H192__seed2021__S4_Cluster_Full epoch=6 val=0.413791 best=5 seconds=12.8
+TRAIN ETTh1__O2__H192__seed2021__S4_Cluster_Full epoch=7 val=0.412686 best=5 seconds=15.9
+TRAIN ETTh1__O2__H192__seed2021__S4_Cluster_Full epoch=8 val=0.413702 best=5 seconds=18.9
+TEST LOCKED ETTh1__O2__H192__seed2021__S4_Cluster_Full 0.5494238547829134 0.5160370531515268
+TRAIN ETTh1__O2__H336__seed2021__DUET_ffill epoch=1 val=0.601751 best=1 seconds=1.3
+TRAIN ETTh1__O2__H336__seed2021__DUET_ffill epoch=2 val=0.589359 best=2 seconds=2.6
+TRAIN ETTh1__O2__H336__seed2021__DUET_ffill epoch=3 val=0.590712 best=2 seconds=3.9
+TRAIN ETTh1__O2__H336__seed2021__DUET_ffill epoch=4 val=0.599743 best=2 seconds=5.1
+TRAIN ETTh1__O2__H336__seed2021__DUET_ffill epoch=5 val=0.583605 best=5 seconds=6.3
+TRAIN ETTh1__O2__H336__seed2021__DUET_ffill epoch=6 val=0.588720 best=5 seconds=7.6
+TRAIN ETTh1__O2__H336__seed2021__DUET_ffill epoch=7 val=0.576147 best=7 seconds=8.9
+TRAIN ETTh1__O2__H336__seed2021__DUET_ffill epoch=8 val=0.589859 best=7 seconds=10.1
+TRAIN ETTh1__O2__H336__seed2021__DUET_ffill epoch=9 val=0.575786 best=9 seconds=11.4
+TRAIN ETTh1__O2__H336__seed2021__DUET_ffill epoch=10 val=0.585777 best=9 seconds=12.7
+TRAIN ETTh1__O2__H336__seed2021__DUET_ffill epoch=11 val=0.582564 best=9 seconds=13.9
+TRAIN ETTh1__O2__H336__seed2021__DUET_ffill epoch=12 val=0.583534 best=9 seconds=15.1
+TRAIN ETTh1__O2__H336__seed2021__DUET_ffill epoch=13 val=0.596923 best=9 seconds=16.3
+TEST LOCKED ETTh1__O2__H336__seed2021__DUET_ffill 0.9038107159411416 0.6395151012299116
+TRAIN ETTh1__O2__H336__seed2021__PatchTST epoch=1 val=0.610183 best=1 seconds=1.1
+TRAIN ETTh1__O2__H336__seed2021__PatchTST epoch=2 val=0.589854 best=2 seconds=2.2
+TRAIN ETTh1__O2__H336__seed2021__PatchTST epoch=3 val=0.575077 best=3 seconds=3.3
+TRAIN ETTh1__O2__H336__seed2021__PatchTST epoch=4 val=0.575796 best=3 seconds=4.4
+TRAIN ETTh1__O2__H336__seed2021__PatchTST epoch=5 val=0.573629 best=5 seconds=5.5
+TRAIN ETTh1__O2__H336__seed2021__PatchTST epoch=6 val=0.570061 best=6 seconds=6.6
+TRAIN ETTh1__O2__H336__seed2021__PatchTST epoch=7 val=0.577552 best=6 seconds=7.7
+TRAIN ETTh1__O2__H336__seed2021__PatchTST epoch=8 val=0.579887 best=6 seconds=8.9
+TRAIN ETTh1__O2__H336__seed2021__PatchTST epoch=9 val=0.572956 best=6 seconds=9.9
+TRAIN ETTh1__O2__H336__seed2021__PatchTST epoch=10 val=0.574712 best=6 seconds=11.0
+TEST LOCKED ETTh1__O2__H336__seed2021__PatchTST 0.9056254660928101 0.6346818255326873
+TRAIN ETTh1__O2__H336__seed2021__iTransformer epoch=1 val=0.609149 best=1 seconds=0.6
+TRAIN ETTh1__O2__H336__seed2021__iTransformer epoch=2 val=0.604567 best=2 seconds=1.1
+TRAIN ETTh1__O2__H336__seed2021__iTransformer epoch=3 val=0.606503 best=2 seconds=1.6
+TRAIN ETTh1__O2__H336__seed2021__iTransformer epoch=4 val=0.604713 best=2 seconds=2.2
+TRAIN ETTh1__O2__H336__seed2021__iTransformer epoch=5 val=0.601627 best=5 seconds=2.7
+TRAIN ETTh1__O2__H336__seed2021__iTransformer epoch=6 val=0.601329 best=6 seconds=3.2
+TRAIN ETTh1__O2__H336__seed2021__iTransformer epoch=7 val=0.602946 best=6 seconds=3.8
+TRAIN ETTh1__O2__H336__seed2021__iTransformer epoch=8 val=0.605337 best=6 seconds=4.3
+TRAIN ETTh1__O2__H336__seed2021__iTransformer epoch=9 val=0.599456 best=9 seconds=4.9
+TRAIN ETTh1__O2__H336__seed2021__iTransformer epoch=10 val=0.607288 best=9 seconds=5.5
+TRAIN ETTh1__O2__H336__seed2021__iTransformer epoch=11 val=0.609037 best=9 seconds=6.0
+TRAIN ETTh1__O2__H336__seed2021__iTransformer epoch=12 val=0.602925 best=9 seconds=6.5
+TRAIN ETTh1__O2__H336__seed2021__iTransformer epoch=13 val=0.606972 best=9 seconds=7.0
+TEST LOCKED ETTh1__O2__H336__seed2021__iTransformer 0.9211668775205704 0.6426003281830454
+TRAIN ETTh1__O2__H336__seed2021__S3_Base epoch=1 val=0.506691 best=1 seconds=1.8
+TRAIN ETTh1__O2__H336__seed2021__S3_Base epoch=2 val=0.504117 best=2 seconds=3.6
+TRAIN ETTh1__O2__H336__seed2021__S3_Base epoch=3 val=0.507825 best=2 seconds=5.3
+TRAIN ETTh1__O2__H336__seed2021__S3_Base epoch=4 val=0.504341 best=2 seconds=6.9
+TRAIN ETTh1__O2__H336__seed2021__S3_Base epoch=5 val=0.499408 best=5 seconds=8.5
+TRAIN ETTh1__O2__H336__seed2021__S3_Base epoch=6 val=0.502933 best=5 seconds=10.3
+TRAIN ETTh1__O2__H336__seed2021__S3_Base epoch=7 val=0.512405 best=5 seconds=11.9
+TRAIN ETTh1__O2__H336__seed2021__S3_Base epoch=8 val=0.515345 best=5 seconds=13.6
+TRAIN ETTh1__O2__H336__seed2021__S3_Base epoch=9 val=0.515677 best=5 seconds=15.2
+TEST LOCKED ETTh1__O2__H336__seed2021__S3_Base 0.8456033729551886 0.6135688110635821
+TRAIN ETTh1__O2__H336__seed2021__S4_Cluster_Full epoch=0 val=0.442899 best=0 seconds=0.2
+TRAIN ETTh1__O2__H336__seed2021__S4_Cluster_Full epoch=1 val=0.432241 best=1 seconds=1.8
+TRAIN ETTh1__O2__H336__seed2021__S4_Cluster_Full epoch=2 val=0.431033 best=2 seconds=3.4
+TRAIN ETTh1__O2__H336__seed2021__S4_Cluster_Full epoch=3 val=0.430831 best=3 seconds=5.0
+TRAIN ETTh1__O2__H336__seed2021__S4_Cluster_Full epoch=4 val=0.430275 best=4 seconds=6.5
+TRAIN ETTh1__O2__H336__seed2021__S4_Cluster_Full epoch=5 val=0.439571 best=4 seconds=9.7
+TRAIN ETTh1__O2__H336__seed2021__S4_Cluster_Full epoch=6 val=0.439119 best=4 seconds=12.8
+TRAIN ETTh1__O2__H336__seed2021__S4_Cluster_Full epoch=7 val=0.443349 best=4 seconds=15.8
+TEST LOCKED ETTh1__O2__H336__seed2021__S4_Cluster_Full 0.6060127180059437 0.5544188197308874
+TRAIN AQShunyi__C1__H96__seed2021__DLinear epoch=1 val=0.653713 best=1 seconds=0.4
+TRAIN AQShunyi__C1__H96__seed2021__DLinear epoch=2 val=0.652210 best=2 seconds=0.8
+TRAIN AQShunyi__C1__H96__seed2021__DLinear epoch=3 val=0.652451 best=2 seconds=1.2
+TRAIN AQShunyi__C1__H96__seed2021__DLinear epoch=4 val=0.651159 best=4 seconds=1.6
+TRAIN AQShunyi__C1__H96__seed2021__DLinear epoch=5 val=0.654476 best=4 seconds=2.0
+TRAIN AQShunyi__C1__H96__seed2021__DLinear epoch=6 val=0.653041 best=4 seconds=2.4
+TRAIN AQShunyi__C1__H96__seed2021__DLinear epoch=7 val=0.651825 best=4 seconds=2.9
+TRAIN AQShunyi__C1__H96__seed2021__DLinear epoch=8 val=0.651787 best=4 seconds=3.3
+TEST LOCKED AQShunyi__C1__H96__seed2021__DLinear 0.7731798983918726 0.5639683529181378
+TRAIN AQShunyi__C1__H96__seed2021__PatchTST epoch=1 val=0.639506 best=1 seconds=3.2
+TRAIN AQShunyi__C1__H96__seed2021__PatchTST epoch=2 val=0.619806 best=2 seconds=6.3
+TRAIN AQShunyi__C1__H96__seed2021__PatchTST epoch=3 val=0.612284 best=3 seconds=9.5
+TRAIN AQShunyi__C1__H96__seed2021__PatchTST epoch=4 val=0.605203 best=4 seconds=12.6
+TRAIN AQShunyi__C1__H96__seed2021__PatchTST epoch=5 val=0.604276 best=5 seconds=15.8
+TRAIN AQShunyi__C1__H96__seed2021__PatchTST epoch=6 val=0.596884 best=6 seconds=18.9
+TRAIN AQShunyi__C1__H96__seed2021__PatchTST epoch=7 val=0.600462 best=6 seconds=22.1
+TRAIN AQShunyi__C1__H96__seed2021__PatchTST epoch=8 val=0.600703 best=6 seconds=25.2
+TRAIN AQShunyi__C1__H96__seed2021__PatchTST epoch=9 val=0.608030 best=6 seconds=28.4
+TRAIN AQShunyi__C1__H96__seed2021__PatchTST epoch=10 val=0.601097 best=6 seconds=31.5
+TEST LOCKED AQShunyi__C1__H96__seed2021__PatchTST 0.7596615333782918 0.5129526136348166
+TRAIN AQShunyi__C1__H96__seed2021__iTransformer epoch=1 val=0.666686 best=1 seconds=1.0
+TRAIN AQShunyi__C1__H96__seed2021__iTransformer epoch=2 val=0.639353 best=2 seconds=2.2
+TRAIN AQShunyi__C1__H96__seed2021__iTransformer epoch=3 val=0.634434 best=3 seconds=3.3
+TRAIN AQShunyi__C1__H96__seed2021__iTransformer epoch=4 val=0.629646 best=4 seconds=4.3
+TRAIN AQShunyi__C1__H96__seed2021__iTransformer epoch=5 val=0.625480 best=5 seconds=5.4
+TRAIN AQShunyi__C1__H96__seed2021__iTransformer epoch=6 val=0.625425 best=6 seconds=6.5
+TRAIN AQShunyi__C1__H96__seed2021__iTransformer epoch=7 val=0.624867 best=7 seconds=7.6
+TRAIN AQShunyi__C1__H96__seed2021__iTransformer epoch=8 val=0.629546 best=7 seconds=8.7
+TRAIN AQShunyi__C1__H96__seed2021__iTransformer epoch=9 val=0.621657 best=9 seconds=9.8
+TRAIN AQShunyi__C1__H96__seed2021__iTransformer epoch=10 val=0.623102 best=9 seconds=10.9
+TRAIN AQShunyi__C1__H96__seed2021__iTransformer epoch=11 val=0.623247 best=9 seconds=12.0
+TRAIN AQShunyi__C1__H96__seed2021__iTransformer epoch=12 val=0.625018 best=9 seconds=13.1
+TRAIN AQShunyi__C1__H96__seed2021__iTransformer epoch=13 val=0.628975 best=9 seconds=14.2
+TEST LOCKED AQShunyi__C1__H96__seed2021__iTransformer 0.7922979225826322 0.5324785532678908
+TRAIN AQShunyi__C1__H96__seed2021__Crossformer epoch=1 val=0.609307 best=1 seconds=9.0
+TRAIN AQShunyi__C1__H96__seed2021__Crossformer epoch=2 val=0.587748 best=2 seconds=17.8
+TRAIN AQShunyi__C1__H96__seed2021__Crossformer epoch=3 val=0.571693 best=3 seconds=26.6
+TRAIN AQShunyi__C1__H96__seed2021__Crossformer epoch=4 val=0.607700 best=3 seconds=35.5
+TRAIN AQShunyi__C1__H96__seed2021__Crossformer epoch=5 val=0.576519 best=3 seconds=44.3
+TRAIN AQShunyi__C1__H96__seed2021__Crossformer epoch=6 val=0.595815 best=3 seconds=53.1
+TRAIN AQShunyi__C1__H96__seed2021__Crossformer epoch=7 val=0.596151 best=3 seconds=61.9
+TEST LOCKED AQShunyi__C1__H96__seed2021__Crossformer 0.6744993188204016 0.4774665507629472
+TRAIN AQShunyi__C1__H96__seed2021__DUET_ffill epoch=1 val=0.626165 best=1 seconds=2.8
+TRAIN AQShunyi__C1__H96__seed2021__DUET_ffill epoch=2 val=0.613670 best=2 seconds=5.5
+TRAIN AQShunyi__C1__H96__seed2021__DUET_ffill epoch=3 val=0.604513 best=3 seconds=8.0
+TRAIN AQShunyi__C1__H96__seed2021__DUET_ffill epoch=4 val=0.606023 best=3 seconds=10.6
+TRAIN AQShunyi__C1__H96__seed2021__DUET_ffill epoch=5 val=0.605854 best=3 seconds=13.1
+TRAIN AQShunyi__C1__H96__seed2021__DUET_ffill epoch=6 val=0.602426 best=6 seconds=15.6
+TRAIN AQShunyi__C1__H96__seed2021__DUET_ffill epoch=7 val=0.602266 best=7 seconds=18.2
+TRAIN AQShunyi__C1__H96__seed2021__DUET_ffill epoch=8 val=0.607963 best=7 seconds=20.8
+TRAIN AQShunyi__C1__H96__seed2021__DUET_ffill epoch=9 val=0.608829 best=7 seconds=23.3
+TRAIN AQShunyi__C1__H96__seed2021__DUET_ffill epoch=10 val=0.614731 best=7 seconds=25.9
+TRAIN AQShunyi__C1__H96__seed2021__DUET_ffill epoch=11 val=0.609906 best=7 seconds=28.4
+TEST LOCKED AQShunyi__C1__H96__seed2021__DUET_ffill 0.7410461017168912 0.513339427725024
+TRAIN AQShunyi__C1__H96__seed2021__S3_Base epoch=1 val=0.599584 best=1 seconds=3.6
+TRAIN AQShunyi__C1__H96__seed2021__S3_Base epoch=2 val=0.590167 best=2 seconds=7.1
+TRAIN AQShunyi__C1__H96__seed2021__S3_Base epoch=3 val=0.586863 best=3 seconds=10.5
+TRAIN AQShunyi__C1__H96__seed2021__S3_Base epoch=4 val=0.590838 best=3 seconds=14.0
+TRAIN AQShunyi__C1__H96__seed2021__S3_Base epoch=5 val=0.604681 best=3 seconds=17.4
+TRAIN AQShunyi__C1__H96__seed2021__S3_Base epoch=6 val=0.588854 best=3 seconds=20.8
+TRAIN AQShunyi__C1__H96__seed2021__S3_Base epoch=7 val=0.582717 best=7 seconds=24.1
+TRAIN AQShunyi__C1__H96__seed2021__S3_Base epoch=8 val=0.591037 best=7 seconds=27.6
+TRAIN AQShunyi__C1__H96__seed2021__S3_Base epoch=9 val=0.587270 best=7 seconds=31.0
+TRAIN AQShunyi__C1__H96__seed2021__S3_Base epoch=10 val=0.594152 best=7 seconds=34.4
+TRAIN AQShunyi__C1__H96__seed2021__S3_Base epoch=11 val=0.603317 best=7 seconds=37.9
+TEST LOCKED AQShunyi__C1__H96__seed2021__S3_Base 0.7169152893578898 0.4897235178448084
+TRAIN AQShunyi__C1__H96__seed2021__S4_Cluster_Full epoch=0 val=0.576057 best=0 seconds=0.3
+TRAIN AQShunyi__C1__H96__seed2021__S4_Cluster_Full epoch=1 val=0.576262 best=0 seconds=4.5
+TRAIN AQShunyi__C1__H96__seed2021__S4_Cluster_Full epoch=2 val=0.575751 best=2 seconds=8.7
+TRAIN AQShunyi__C1__H96__seed2021__S4_Cluster_Full epoch=3 val=0.575826 best=2 seconds=12.8
+TRAIN AQShunyi__C1__H96__seed2021__S4_Cluster_Full epoch=4 val=0.575871 best=2 seconds=16.9
+TRAIN AQShunyi__C1__H96__seed2021__S4_Cluster_Full epoch=5 val=0.582012 best=2 seconds=24.2
+TRAIN AQShunyi__C1__H96__seed2021__S4_Cluster_Full epoch=6 val=0.587637 best=2 seconds=31.5
+TRAIN AQShunyi__C1__H96__seed2021__S4_Cluster_Full epoch=7 val=0.580391 best=2 seconds=38.7
+TEST LOCKED AQShunyi__C1__H96__seed2021__S4_Cluster_Full 0.7071420949959359 0.48599722754091335
+TRAIN AQShunyi__C1__H192__seed2021__DUET_ffill epoch=1 val=0.650535 best=1 seconds=2.6
+TRAIN AQShunyi__C1__H192__seed2021__DUET_ffill epoch=2 val=0.619650 best=2 seconds=5.3
+TRAIN AQShunyi__C1__H192__seed2021__DUET_ffill epoch=3 val=0.622012 best=2 seconds=7.9
+TRAIN AQShunyi__C1__H192__seed2021__DUET_ffill epoch=4 val=0.622590 best=2 seconds=10.4
+TRAIN AQShunyi__C1__H192__seed2021__DUET_ffill epoch=5 val=0.620027 best=2 seconds=12.9
+TRAIN AQShunyi__C1__H192__seed2021__DUET_ffill epoch=6 val=0.624821 best=2 seconds=15.6
+TEST LOCKED AQShunyi__C1__H192__seed2021__DUET_ffill 0.8013886397973405 0.5394028929527545
+TRAIN AQShunyi__C1__H192__seed2021__PatchTST epoch=1 val=0.655755 best=1 seconds=3.2
+TRAIN AQShunyi__C1__H192__seed2021__PatchTST epoch=2 val=0.647930 best=2 seconds=6.4
+TRAIN AQShunyi__C1__H192__seed2021__PatchTST epoch=3 val=0.648384 best=2 seconds=9.6
+TRAIN AQShunyi__C1__H192__seed2021__PatchTST epoch=4 val=0.640703 best=4 seconds=12.7
+TRAIN AQShunyi__C1__H192__seed2021__PatchTST epoch=5 val=0.627989 best=5 seconds=15.9
+TRAIN AQShunyi__C1__H192__seed2021__PatchTST epoch=6 val=0.625157 best=6 seconds=19.1
+TRAIN AQShunyi__C1__H192__seed2021__PatchTST epoch=7 val=0.623634 best=7 seconds=22.2
+TRAIN AQShunyi__C1__H192__seed2021__PatchTST epoch=8 val=0.633034 best=7 seconds=25.4
+TRAIN AQShunyi__C1__H192__seed2021__PatchTST epoch=9 val=0.630406 best=7 seconds=28.5
+TRAIN AQShunyi__C1__H192__seed2021__PatchTST epoch=10 val=0.627260 best=7 seconds=31.7
+TRAIN AQShunyi__C1__H192__seed2021__PatchTST epoch=11 val=0.628060 best=7 seconds=34.8
+TEST LOCKED AQShunyi__C1__H192__seed2021__PatchTST 0.8258114237384545 0.534079752286011
+TRAIN AQShunyi__C1__H192__seed2021__iTransformer epoch=1 val=0.683496 best=1 seconds=1.1
+TRAIN AQShunyi__C1__H192__seed2021__iTransformer epoch=2 val=0.670109 best=2 seconds=2.2
+TRAIN AQShunyi__C1__H192__seed2021__iTransformer epoch=3 val=0.662081 best=3 seconds=3.3
+TRAIN AQShunyi__C1__H192__seed2021__iTransformer epoch=4 val=0.662493 best=3 seconds=4.4
+TRAIN AQShunyi__C1__H192__seed2021__iTransformer epoch=5 val=0.658267 best=5 seconds=5.5
+TRAIN AQShunyi__C1__H192__seed2021__iTransformer epoch=6 val=0.651418 best=6 seconds=6.6
+TRAIN AQShunyi__C1__H192__seed2021__iTransformer epoch=7 val=0.651351 best=7 seconds=7.7
+TRAIN AQShunyi__C1__H192__seed2021__iTransformer epoch=8 val=0.652247 best=7 seconds=8.7
+TRAIN AQShunyi__C1__H192__seed2021__iTransformer epoch=9 val=0.654588 best=7 seconds=9.8
+TRAIN AQShunyi__C1__H192__seed2021__iTransformer epoch=10 val=0.656593 best=7 seconds=10.9
+TRAIN AQShunyi__C1__H192__seed2021__iTransformer epoch=11 val=0.649517 best=11 seconds=11.9
+TRAIN AQShunyi__C1__H192__seed2021__iTransformer epoch=12 val=0.654317 best=11 seconds=13.0
+TRAIN AQShunyi__C1__H192__seed2021__iTransformer epoch=13 val=0.649663 best=11 seconds=14.1
+TRAIN AQShunyi__C1__H192__seed2021__iTransformer epoch=14 val=0.654615 best=11 seconds=15.1
+TRAIN AQShunyi__C1__H192__seed2021__iTransformer epoch=15 val=0.655414 best=11 seconds=16.2
+TEST LOCKED AQShunyi__C1__H192__seed2021__iTransformer 0.8329003474766207 0.5468491113381593
+TRAIN AQShunyi__C1__H192__seed2021__S3_Base epoch=1 val=0.611815 best=1 seconds=3.6
+TRAIN AQShunyi__C1__H192__seed2021__S3_Base epoch=2 val=0.605696 best=2 seconds=7.1
+TRAIN AQShunyi__C1__H192__seed2021__S3_Base epoch=3 val=0.600091 best=3 seconds=10.5
+TRAIN AQShunyi__C1__H192__seed2021__S3_Base epoch=4 val=0.613316 best=3 seconds=13.8
+TRAIN AQShunyi__C1__H192__seed2021__S3_Base epoch=5 val=0.608812 best=3 seconds=17.3
+TRAIN AQShunyi__C1__H192__seed2021__S3_Base epoch=6 val=0.604829 best=3 seconds=20.7
+TRAIN AQShunyi__C1__H192__seed2021__S3_Base epoch=7 val=0.607064 best=3 seconds=24.1
+TEST LOCKED AQShunyi__C1__H192__seed2021__S3_Base 0.7783748049103496 0.5125480830462742
+TRAIN AQShunyi__C1__H192__seed2021__S4_Cluster_Full epoch=0 val=0.597332 best=0 seconds=0.3
+TRAIN AQShunyi__C1__H192__seed2021__S4_Cluster_Full epoch=1 val=0.596690 best=1 seconds=4.6
+TRAIN AQShunyi__C1__H192__seed2021__S4_Cluster_Full epoch=2 val=0.596539 best=2 seconds=8.8
+TRAIN AQShunyi__C1__H192__seed2021__S4_Cluster_Full epoch=3 val=0.596533 best=3 seconds=12.9
+TRAIN AQShunyi__C1__H192__seed2021__S4_Cluster_Full epoch=4 val=0.596533 best=4 seconds=17.0
+TRAIN AQShunyi__C1__H192__seed2021__S4_Cluster_Full epoch=5 val=0.600988 best=4 seconds=24.2
+TRAIN AQShunyi__C1__H192__seed2021__S4_Cluster_Full epoch=6 val=0.597300 best=4 seconds=31.4
+TRAIN AQShunyi__C1__H192__seed2021__S4_Cluster_Full epoch=7 val=0.603420 best=4 seconds=38.6
+TEST LOCKED AQShunyi__C1__H192__seed2021__S4_Cluster_Full 0.7696114364674379 0.5092618924018159
+TRAIN AQShunyi__C1__H336__seed2021__DUET_ffill epoch=1 val=0.641588 best=1 seconds=2.7
+TRAIN AQShunyi__C1__H336__seed2021__DUET_ffill epoch=2 val=0.616870 best=2 seconds=5.4
+TRAIN AQShunyi__C1__H336__seed2021__DUET_ffill epoch=3 val=0.613599 best=3 seconds=8.1
+TRAIN AQShunyi__C1__H336__seed2021__DUET_ffill epoch=4 val=0.616449 best=3 seconds=10.6
+TRAIN AQShunyi__C1__H336__seed2021__DUET_ffill epoch=5 val=0.613028 best=5 seconds=13.2
+TRAIN AQShunyi__C1__H336__seed2021__DUET_ffill epoch=6 val=0.625192 best=5 seconds=15.7
+TRAIN AQShunyi__C1__H336__seed2021__DUET_ffill epoch=7 val=0.625358 best=5 seconds=18.3
+TRAIN AQShunyi__C1__H336__seed2021__DUET_ffill epoch=8 val=0.618514 best=5 seconds=20.8
+TRAIN AQShunyi__C1__H336__seed2021__DUET_ffill epoch=9 val=0.626472 best=5 seconds=23.3
+TEST LOCKED AQShunyi__C1__H336__seed2021__DUET_ffill 0.7938561354930306 0.5366567202048955
+TRAIN AQShunyi__C1__H336__seed2021__PatchTST epoch=1 val=0.650974 best=1 seconds=3.2
+TRAIN AQShunyi__C1__H336__seed2021__PatchTST epoch=2 val=0.638877 best=2 seconds=6.5
+TRAIN AQShunyi__C1__H336__seed2021__PatchTST epoch=3 val=0.633003 best=3 seconds=9.7
+TRAIN AQShunyi__C1__H336__seed2021__PatchTST epoch=4 val=0.631769 best=4 seconds=12.9
+TRAIN AQShunyi__C1__H336__seed2021__PatchTST epoch=5 val=0.628367 best=5 seconds=16.1
+TRAIN AQShunyi__C1__H336__seed2021__PatchTST epoch=6 val=0.621837 best=6 seconds=19.3
+TRAIN AQShunyi__C1__H336__seed2021__PatchTST epoch=7 val=0.622924 best=6 seconds=22.5
+TRAIN AQShunyi__C1__H336__seed2021__PatchTST epoch=8 val=0.621051 best=8 seconds=25.7
+TRAIN AQShunyi__C1__H336__seed2021__PatchTST epoch=9 val=0.621239 best=8 seconds=28.9
+TRAIN AQShunyi__C1__H336__seed2021__PatchTST epoch=10 val=0.624264 best=8 seconds=32.1
+TRAIN AQShunyi__C1__H336__seed2021__PatchTST epoch=11 val=0.631296 best=8 seconds=35.3
+TRAIN AQShunyi__C1__H336__seed2021__PatchTST epoch=12 val=0.626326 best=8 seconds=38.5
+TEST LOCKED AQShunyi__C1__H336__seed2021__PatchTST 0.8463774370670798 0.5438746505271246
+TRAIN AQShunyi__C1__H336__seed2021__iTransformer epoch=1 val=0.673930 best=1 seconds=1.0
+TRAIN AQShunyi__C1__H336__seed2021__iTransformer epoch=2 val=0.667924 best=2 seconds=2.2
+TRAIN AQShunyi__C1__H336__seed2021__iTransformer epoch=3 val=0.660637 best=3 seconds=3.3
+TRAIN AQShunyi__C1__H336__seed2021__iTransformer epoch=4 val=0.652991 best=4 seconds=4.4
+TRAIN AQShunyi__C1__H336__seed2021__iTransformer epoch=5 val=0.650273 best=5 seconds=5.5
+TRAIN AQShunyi__C1__H336__seed2021__iTransformer epoch=6 val=0.650261 best=6 seconds=6.6
+TRAIN AQShunyi__C1__H336__seed2021__iTransformer epoch=7 val=0.650606 best=6 seconds=7.8
+TRAIN AQShunyi__C1__H336__seed2021__iTransformer epoch=8 val=0.651386 best=6 seconds=8.8
+TRAIN AQShunyi__C1__H336__seed2021__iTransformer epoch=9 val=0.644965 best=9 seconds=9.9
+TRAIN AQShunyi__C1__H336__seed2021__iTransformer epoch=10 val=0.645399 best=9 seconds=11.0
+TRAIN AQShunyi__C1__H336__seed2021__iTransformer epoch=11 val=0.648491 best=9 seconds=12.1
+TRAIN AQShunyi__C1__H336__seed2021__iTransformer epoch=12 val=0.649214 best=9 seconds=13.1
+TRAIN AQShunyi__C1__H336__seed2021__iTransformer epoch=13 val=0.647403 best=9 seconds=14.2
+TEST LOCKED AQShunyi__C1__H336__seed2021__iTransformer 0.8613790812691993 0.5576541944578348
+TRAIN AQShunyi__C1__H336__seed2021__S3_Base epoch=1 val=0.607924 best=1 seconds=3.7
+TRAIN AQShunyi__C1__H336__seed2021__S3_Base epoch=2 val=0.602310 best=2 seconds=7.1
+TRAIN AQShunyi__C1__H336__seed2021__S3_Base epoch=3 val=0.608185 best=2 seconds=10.5
+TRAIN AQShunyi__C1__H336__seed2021__S3_Base epoch=4 val=0.612267 best=2 seconds=13.9
+TRAIN AQShunyi__C1__H336__seed2021__S3_Base epoch=5 val=0.606409 best=2 seconds=17.2
+TRAIN AQShunyi__C1__H336__seed2021__S3_Base epoch=6 val=0.608185 best=2 seconds=20.6
+TEST LOCKED AQShunyi__C1__H336__seed2021__S3_Base 0.7872773613053816 0.5247207157869794
+TRAIN AQShunyi__C1__H336__seed2021__S4_Cluster_Full epoch=0 val=0.601023 best=0 seconds=0.3
+TRAIN AQShunyi__C1__H336__seed2021__S4_Cluster_Full epoch=1 val=0.600499 best=1 seconds=4.5
+TRAIN AQShunyi__C1__H336__seed2021__S4_Cluster_Full epoch=2 val=0.600561 best=1 seconds=8.6
+TRAIN AQShunyi__C1__H336__seed2021__S4_Cluster_Full epoch=3 val=0.600556 best=1 seconds=12.6
+TRAIN AQShunyi__C1__H336__seed2021__S4_Cluster_Full epoch=4 val=0.600479 best=4 seconds=16.7
+TRAIN AQShunyi__C1__H336__seed2021__S4_Cluster_Full epoch=5 val=0.601832 best=4 seconds=23.9
+TRAIN AQShunyi__C1__H336__seed2021__S4_Cluster_Full epoch=6 val=0.605147 best=4 seconds=31.1
+TRAIN AQShunyi__C1__H336__seed2021__S4_Cluster_Full epoch=7 val=0.601512 best=4 seconds=38.4
+TEST LOCKED AQShunyi__C1__H336__seed2021__S4_Cluster_Full 0.7794350208936656 0.5217325544010293
+TRAIN AQShunyi__O2__H96__seed2021__DLinear epoch=1 val=0.657465 best=1 seconds=0.4
+TRAIN AQShunyi__O2__H96__seed2021__DLinear epoch=2 val=0.656910 best=2 seconds=0.8
+TRAIN AQShunyi__O2__H96__seed2021__DLinear epoch=3 val=0.656895 best=3 seconds=1.2
+TRAIN AQShunyi__O2__H96__seed2021__DLinear epoch=4 val=0.659118 best=3 seconds=1.6
+TRAIN AQShunyi__O2__H96__seed2021__DLinear epoch=5 val=0.660209 best=3 seconds=2.0
+TRAIN AQShunyi__O2__H96__seed2021__DLinear epoch=6 val=0.658213 best=3 seconds=2.5
+TRAIN AQShunyi__O2__H96__seed2021__DLinear epoch=7 val=0.657215 best=3 seconds=2.9
+TEST LOCKED AQShunyi__O2__H96__seed2021__DLinear 0.8145041222665976 0.5767575280343573
+TRAIN AQShunyi__O2__H96__seed2021__PatchTST epoch=1 val=0.671845 best=1 seconds=3.1
+TRAIN AQShunyi__O2__H96__seed2021__PatchTST epoch=2 val=0.661329 best=2 seconds=6.3
+TRAIN AQShunyi__O2__H96__seed2021__PatchTST epoch=3 val=0.670829 best=2 seconds=9.4
+TRAIN AQShunyi__O2__H96__seed2021__PatchTST epoch=4 val=0.665464 best=2 seconds=12.5
+TRAIN AQShunyi__O2__H96__seed2021__PatchTST epoch=5 val=0.662845 best=2 seconds=15.7
+TRAIN AQShunyi__O2__H96__seed2021__PatchTST epoch=6 val=0.658343 best=6 seconds=18.8
+TRAIN AQShunyi__O2__H96__seed2021__PatchTST epoch=7 val=0.658079 best=7 seconds=21.9
+TRAIN AQShunyi__O2__H96__seed2021__PatchTST epoch=8 val=0.657859 best=8 seconds=25.1
+TRAIN AQShunyi__O2__H96__seed2021__PatchTST epoch=9 val=0.659132 best=8 seconds=28.2
+TRAIN AQShunyi__O2__H96__seed2021__PatchTST epoch=10 val=0.656431 best=10 seconds=31.3
+TRAIN AQShunyi__O2__H96__seed2021__PatchTST epoch=11 val=0.662942 best=10 seconds=34.5
+TRAIN AQShunyi__O2__H96__seed2021__PatchTST epoch=12 val=0.657165 best=10 seconds=37.6
+TRAIN AQShunyi__O2__H96__seed2021__PatchTST epoch=13 val=0.658283 best=10 seconds=40.7
+TRAIN AQShunyi__O2__H96__seed2021__PatchTST epoch=14 val=0.655762 best=14 seconds=43.9
+TRAIN AQShunyi__O2__H96__seed2021__PatchTST epoch=15 val=0.662103 best=14 seconds=47.0
+TEST LOCKED AQShunyi__O2__H96__seed2021__PatchTST 0.9181667542725497 0.5707510139914398
+TRAIN AQShunyi__O2__H96__seed2021__iTransformer epoch=1 val=0.680716 best=1 seconds=1.0
+TRAIN AQShunyi__O2__H96__seed2021__iTransformer epoch=2 val=0.668793 best=2 seconds=2.3
+TRAIN AQShunyi__O2__H96__seed2021__iTransformer epoch=3 val=0.670311 best=2 seconds=3.4
+TRAIN AQShunyi__O2__H96__seed2021__iTransformer epoch=4 val=0.673456 best=2 seconds=4.4
+TRAIN AQShunyi__O2__H96__seed2021__iTransformer epoch=5 val=0.666791 best=5 seconds=5.5
+TRAIN AQShunyi__O2__H96__seed2021__iTransformer epoch=6 val=0.671966 best=5 seconds=6.5
+TRAIN AQShunyi__O2__H96__seed2021__iTransformer epoch=7 val=0.678900 best=5 seconds=7.5
+TRAIN AQShunyi__O2__H96__seed2021__iTransformer epoch=8 val=0.674095 best=5 seconds=8.6
+TRAIN AQShunyi__O2__H96__seed2021__iTransformer epoch=9 val=0.683558 best=5 seconds=9.6
+TEST LOCKED AQShunyi__O2__H96__seed2021__iTransformer 0.942951818902028 0.5797760442691992
+TRAIN AQShunyi__O2__H96__seed2021__Crossformer epoch=1 val=0.617092 best=1 seconds=8.9
+TRAIN AQShunyi__O2__H96__seed2021__Crossformer epoch=2 val=0.608542 best=2 seconds=17.7
+TRAIN AQShunyi__O2__H96__seed2021__Crossformer epoch=3 val=0.585927 best=3 seconds=26.5
+TRAIN AQShunyi__O2__H96__seed2021__Crossformer epoch=4 val=0.590727 best=3 seconds=35.3
+TRAIN AQShunyi__O2__H96__seed2021__Crossformer epoch=5 val=0.576778 best=5 seconds=44.1
+TRAIN AQShunyi__O2__H96__seed2021__Crossformer epoch=6 val=0.593752 best=5 seconds=52.9
+TRAIN AQShunyi__O2__H96__seed2021__Crossformer epoch=7 val=0.583231 best=5 seconds=61.7
+TRAIN AQShunyi__O2__H96__seed2021__Crossformer epoch=8 val=0.648535 best=5 seconds=70.6
+TRAIN AQShunyi__O2__H96__seed2021__Crossformer epoch=9 val=0.599565 best=5 seconds=79.4
+TEST LOCKED AQShunyi__O2__H96__seed2021__Crossformer 0.6959769276484029 0.49212331985571034
+TRAIN AQShunyi__O2__H96__seed2021__DUET_ffill epoch=1 val=0.664773 best=1 seconds=2.7
+TRAIN AQShunyi__O2__H96__seed2021__DUET_ffill epoch=2 val=0.659085 best=2 seconds=5.3
+TRAIN AQShunyi__O2__H96__seed2021__DUET_ffill epoch=3 val=0.645812 best=3 seconds=7.8
+TRAIN AQShunyi__O2__H96__seed2021__DUET_ffill epoch=4 val=0.646608 best=3 seconds=10.4
+TRAIN AQShunyi__O2__H96__seed2021__DUET_ffill epoch=5 val=0.647245 best=3 seconds=12.9
+TRAIN AQShunyi__O2__H96__seed2021__DUET_ffill epoch=6 val=0.647598 best=3 seconds=15.4
+TRAIN AQShunyi__O2__H96__seed2021__DUET_ffill epoch=7 val=0.643379 best=7 seconds=18.0
+TRAIN AQShunyi__O2__H96__seed2021__DUET_ffill epoch=8 val=0.655790 best=7 seconds=20.5
+TRAIN AQShunyi__O2__H96__seed2021__DUET_ffill epoch=9 val=0.642500 best=9 seconds=23.1
+TRAIN AQShunyi__O2__H96__seed2021__DUET_ffill epoch=10 val=0.650069 best=9 seconds=25.6
+TRAIN AQShunyi__O2__H96__seed2021__DUET_ffill epoch=11 val=0.648290 best=9 seconds=28.2
+TRAIN AQShunyi__O2__H96__seed2021__DUET_ffill epoch=12 val=0.649115 best=9 seconds=30.7
+TRAIN AQShunyi__O2__H96__seed2021__DUET_ffill epoch=13 val=0.648191 best=9 seconds=33.3
+TEST LOCKED AQShunyi__O2__H96__seed2021__DUET_ffill 0.8825531502955615 0.5558998817492742
+TRAIN AQShunyi__O2__H96__seed2021__S3_Base epoch=1 val=0.647181 best=1 seconds=3.5
+TRAIN AQShunyi__O2__H96__seed2021__S3_Base epoch=2 val=0.650357 best=1 seconds=6.9
+TRAIN AQShunyi__O2__H96__seed2021__S3_Base epoch=3 val=0.639864 best=3 seconds=10.3
+TRAIN AQShunyi__O2__H96__seed2021__S3_Base epoch=4 val=0.644141 best=3 seconds=13.6
+TRAIN AQShunyi__O2__H96__seed2021__S3_Base epoch=5 val=0.641531 best=3 seconds=17.0
+TRAIN AQShunyi__O2__H96__seed2021__S3_Base epoch=6 val=0.638300 best=6 seconds=20.6
+TRAIN AQShunyi__O2__H96__seed2021__S3_Base epoch=7 val=0.635582 best=7 seconds=23.9
+TRAIN AQShunyi__O2__H96__seed2021__S3_Base epoch=8 val=0.643519 best=7 seconds=27.4
+TRAIN AQShunyi__O2__H96__seed2021__S3_Base epoch=9 val=0.640597 best=7 seconds=30.8
+TRAIN AQShunyi__O2__H96__seed2021__S3_Base epoch=10 val=0.639200 best=7 seconds=34.1
+TRAIN AQShunyi__O2__H96__seed2021__S3_Base epoch=11 val=0.641655 best=7 seconds=37.5
+TEST LOCKED AQShunyi__O2__H96__seed2021__S3_Base 0.8185995960394107 0.5357332551331873
+TRAIN AQShunyi__O2__H96__seed2021__S4_Cluster_Full epoch=0 val=0.586480 best=0 seconds=0.3
+TRAIN AQShunyi__O2__H96__seed2021__S4_Cluster_Full epoch=1 val=0.577199 best=1 seconds=4.6
+TRAIN AQShunyi__O2__H96__seed2021__S4_Cluster_Full epoch=2 val=0.576757 best=2 seconds=8.8
+TRAIN AQShunyi__O2__H96__seed2021__S4_Cluster_Full epoch=3 val=0.575894 best=3 seconds=13.1
+TRAIN AQShunyi__O2__H96__seed2021__S4_Cluster_Full epoch=4 val=0.575326 best=4 seconds=17.3
+TRAIN AQShunyi__O2__H96__seed2021__S4_Cluster_Full epoch=5 val=0.578792 best=4 seconds=24.6
+TRAIN AQShunyi__O2__H96__seed2021__S4_Cluster_Full epoch=6 val=0.586023 best=4 seconds=31.9
+TRAIN AQShunyi__O2__H96__seed2021__S4_Cluster_Full epoch=7 val=0.589797 best=4 seconds=39.2
+TEST LOCKED AQShunyi__O2__H96__seed2021__S4_Cluster_Full 0.7182072353245558 0.49349917618345723
+TRAIN AQShunyi__O2__H96__seed2021__S4_LinearLOO_NoCluster epoch=0 val=0.586084 best=0 seconds=0.2
+TRAIN AQShunyi__O2__H96__seed2021__S4_LinearLOO_NoCluster epoch=1 val=0.577060 best=1 seconds=1.9
+TRAIN AQShunyi__O2__H96__seed2021__S4_LinearLOO_NoCluster epoch=2 val=0.576881 best=2 seconds=3.5
+TRAIN AQShunyi__O2__H96__seed2021__S4_LinearLOO_NoCluster epoch=3 val=0.575980 best=3 seconds=5.1
+TRAIN AQShunyi__O2__H96__seed2021__S4_LinearLOO_NoCluster epoch=4 val=0.576142 best=3 seconds=6.7
+TRAIN AQShunyi__O2__H96__seed2021__S4_LinearLOO_NoCluster epoch=5 val=0.578250 best=3 seconds=11.5
+TRAIN AQShunyi__O2__H96__seed2021__S4_LinearLOO_NoCluster epoch=6 val=0.587574 best=3 seconds=16.4
+TRAIN AQShunyi__O2__H96__seed2021__S4_LinearLOO_NoCluster epoch=7 val=0.588376 best=3 seconds=21.2
+TEST LOCKED AQShunyi__O2__H96__seed2021__S4_LinearLOO_NoCluster 0.721943374952742 0.4951546523896369
+TRAIN AQShunyi__O2__H96__seed2021__S4_Dense_NoGate epoch=0 val=0.586084 best=0 seconds=0.2
+TRAIN AQShunyi__O2__H96__seed2021__S4_Dense_NoGate epoch=1 val=0.576610 best=1 seconds=1.9
+TRAIN AQShunyi__O2__H96__seed2021__S4_Dense_NoGate epoch=2 val=0.576385 best=2 seconds=3.6
+TRAIN AQShunyi__O2__H96__seed2021__S4_Dense_NoGate epoch=3 val=0.575657 best=3 seconds=5.2
+TRAIN AQShunyi__O2__H96__seed2021__S4_Dense_NoGate epoch=4 val=0.575778 best=3 seconds=6.9
+TRAIN AQShunyi__O2__H96__seed2021__S4_Dense_NoGate epoch=5 val=0.576783 best=3 seconds=11.6
+TRAIN AQShunyi__O2__H96__seed2021__S4_Dense_NoGate epoch=6 val=0.588012 best=3 seconds=16.4
+TRAIN AQShunyi__O2__H96__seed2021__S4_Dense_NoGate epoch=7 val=0.587947 best=3 seconds=21.2
+TEST LOCKED AQShunyi__O2__H96__seed2021__S4_Dense_NoGate 0.7210137908151302 0.4947281218345155
+TRAIN AQShunyi__O2__H96__seed2021__S4_Dense_Gated epoch=0 val=0.587002 best=0 seconds=0.2
+TRAIN AQShunyi__O2__H96__seed2021__S4_Dense_Gated epoch=1 val=0.578236 best=1 seconds=1.9
+TRAIN AQShunyi__O2__H96__seed2021__S4_Dense_Gated epoch=2 val=0.578070 best=2 seconds=3.6
+TRAIN AQShunyi__O2__H96__seed2021__S4_Dense_Gated epoch=3 val=0.577607 best=3 seconds=5.3
+TRAIN AQShunyi__O2__H96__seed2021__S4_Dense_Gated epoch=4 val=0.577392 best=4 seconds=7.0
+TRAIN AQShunyi__O2__H96__seed2021__S4_Dense_Gated epoch=5 val=0.577899 best=4 seconds=11.8
+TRAIN AQShunyi__O2__H96__seed2021__S4_Dense_Gated epoch=6 val=0.585988 best=4 seconds=16.6
+TRAIN AQShunyi__O2__H96__seed2021__S4_Dense_Gated epoch=7 val=0.583774 best=4 seconds=21.4
+TEST LOCKED AQShunyi__O2__H96__seed2021__S4_Dense_Gated 0.7213440433779932 0.49564491816915174
+TRAIN AQShunyi__O2__H192__seed2021__DUET_ffill epoch=1 val=0.668411 best=1 seconds=2.6
+TRAIN AQShunyi__O2__H192__seed2021__DUET_ffill epoch=2 val=0.660112 best=2 seconds=5.2
+TRAIN AQShunyi__O2__H192__seed2021__DUET_ffill epoch=3 val=0.650574 best=3 seconds=7.8
+TRAIN AQShunyi__O2__H192__seed2021__DUET_ffill epoch=4 val=0.650215 best=4 seconds=10.4
+TRAIN AQShunyi__O2__H192__seed2021__DUET_ffill epoch=5 val=0.645285 best=5 seconds=12.9
+TRAIN AQShunyi__O2__H192__seed2021__DUET_ffill epoch=6 val=0.651594 best=5 seconds=15.5
+TRAIN AQShunyi__O2__H192__seed2021__DUET_ffill epoch=7 val=0.651295 best=5 seconds=18.1
+TRAIN AQShunyi__O2__H192__seed2021__DUET_ffill epoch=8 val=0.662971 best=5 seconds=20.6
+TRAIN AQShunyi__O2__H192__seed2021__DUET_ffill epoch=9 val=0.650758 best=5 seconds=23.1
+TEST LOCKED AQShunyi__O2__H192__seed2021__DUET_ffill 0.8765676055608002 0.5646058628358241
+TRAIN AQShunyi__O2__H192__seed2021__PatchTST epoch=1 val=0.681597 best=1 seconds=3.2
+TRAIN AQShunyi__O2__H192__seed2021__PatchTST epoch=2 val=0.681349 best=2 seconds=6.3
+TRAIN AQShunyi__O2__H192__seed2021__PatchTST epoch=3 val=0.673884 best=3 seconds=9.5
+TRAIN AQShunyi__O2__H192__seed2021__PatchTST epoch=4 val=0.672844 best=4 seconds=12.6
+TRAIN AQShunyi__O2__H192__seed2021__PatchTST epoch=5 val=0.673674 best=4 seconds=15.8
+TRAIN AQShunyi__O2__H192__seed2021__PatchTST epoch=6 val=0.672876 best=4 seconds=19.0
+TRAIN AQShunyi__O2__H192__seed2021__PatchTST epoch=7 val=0.665836 best=7 seconds=22.1
+TRAIN AQShunyi__O2__H192__seed2021__PatchTST epoch=8 val=0.670053 best=7 seconds=25.3
+TRAIN AQShunyi__O2__H192__seed2021__PatchTST epoch=9 val=0.670831 best=7 seconds=28.4
+TRAIN AQShunyi__O2__H192__seed2021__PatchTST epoch=10 val=0.671539 best=7 seconds=31.6
+TRAIN AQShunyi__O2__H192__seed2021__PatchTST epoch=11 val=0.670689 best=7 seconds=34.8
+TEST LOCKED AQShunyi__O2__H192__seed2021__PatchTST 0.9408485483754194 0.5827079168617211
+TRAIN AQShunyi__O2__H192__seed2021__iTransformer epoch=1 val=0.693000 best=1 seconds=1.1
+TRAIN AQShunyi__O2__H192__seed2021__iTransformer epoch=2 val=0.685686 best=2 seconds=2.2
+TRAIN AQShunyi__O2__H192__seed2021__iTransformer epoch=3 val=0.687565 best=2 seconds=3.3
+TRAIN AQShunyi__O2__H192__seed2021__iTransformer epoch=4 val=0.692306 best=2 seconds=4.3
+TRAIN AQShunyi__O2__H192__seed2021__iTransformer epoch=5 val=0.689622 best=2 seconds=5.4
+TRAIN AQShunyi__O2__H192__seed2021__iTransformer epoch=6 val=0.683109 best=6 seconds=6.4
+TRAIN AQShunyi__O2__H192__seed2021__iTransformer epoch=7 val=0.680873 best=7 seconds=7.4
+TRAIN AQShunyi__O2__H192__seed2021__iTransformer epoch=8 val=0.687211 best=7 seconds=8.5
+TRAIN AQShunyi__O2__H192__seed2021__iTransformer epoch=9 val=0.688576 best=7 seconds=9.5
+TRAIN AQShunyi__O2__H192__seed2021__iTransformer epoch=10 val=0.691126 best=7 seconds=10.6
+TRAIN AQShunyi__O2__H192__seed2021__iTransformer epoch=11 val=0.687925 best=7 seconds=11.7
+TEST LOCKED AQShunyi__O2__H192__seed2021__iTransformer 0.9740446627786102 0.5959164785092671
+TRAIN AQShunyi__O2__H192__seed2021__S3_Base epoch=1 val=0.655759 best=1 seconds=3.5
+TRAIN AQShunyi__O2__H192__seed2021__S3_Base epoch=2 val=0.651981 best=2 seconds=6.9
+TRAIN AQShunyi__O2__H192__seed2021__S3_Base epoch=3 val=0.644135 best=3 seconds=10.3
+TRAIN AQShunyi__O2__H192__seed2021__S3_Base epoch=4 val=0.645596 best=3 seconds=13.7
+TRAIN AQShunyi__O2__H192__seed2021__S3_Base epoch=5 val=0.645410 best=3 seconds=17.1
+TRAIN AQShunyi__O2__H192__seed2021__S3_Base epoch=6 val=0.645429 best=3 seconds=20.5
+TRAIN AQShunyi__O2__H192__seed2021__S3_Base epoch=7 val=0.645992 best=3 seconds=23.8
+TEST LOCKED AQShunyi__O2__H192__seed2021__S3_Base 0.850241932059543 0.5522955046776767
+TRAIN AQShunyi__O2__H192__seed2021__S4_Cluster_Full epoch=0 val=0.603743 best=0 seconds=0.3
+TRAIN AQShunyi__O2__H192__seed2021__S4_Cluster_Full epoch=1 val=0.600007 best=1 seconds=4.6
+TRAIN AQShunyi__O2__H192__seed2021__S4_Cluster_Full epoch=2 val=0.599808 best=2 seconds=8.7
+TRAIN AQShunyi__O2__H192__seed2021__S4_Cluster_Full epoch=3 val=0.599765 best=3 seconds=12.9
+TRAIN AQShunyi__O2__H192__seed2021__S4_Cluster_Full epoch=4 val=0.599530 best=4 seconds=17.1
+TRAIN AQShunyi__O2__H192__seed2021__S4_Cluster_Full epoch=5 val=0.594408 best=5 seconds=24.4
+TRAIN AQShunyi__O2__H192__seed2021__S4_Cluster_Full epoch=6 val=0.596969 best=5 seconds=31.9
+TRAIN AQShunyi__O2__H192__seed2021__S4_Cluster_Full epoch=7 val=0.600272 best=5 seconds=39.2
+TRAIN AQShunyi__O2__H192__seed2021__S4_Cluster_Full epoch=8 val=0.605126 best=5 seconds=46.6
+TEST LOCKED AQShunyi__O2__H192__seed2021__S4_Cluster_Full 0.7407448285315165 0.5068985423594633
+TRAIN AQShunyi__O2__H336__seed2021__DUET_ffill epoch=1 val=0.668055 best=1 seconds=2.7
+TRAIN AQShunyi__O2__H336__seed2021__DUET_ffill epoch=2 val=0.656434 best=2 seconds=5.2
+TRAIN AQShunyi__O2__H336__seed2021__DUET_ffill epoch=3 val=0.649593 best=3 seconds=7.8
+TRAIN AQShunyi__O2__H336__seed2021__DUET_ffill epoch=4 val=0.651343 best=3 seconds=10.3
+TRAIN AQShunyi__O2__H336__seed2021__DUET_ffill epoch=5 val=0.656954 best=3 seconds=12.8
+TRAIN AQShunyi__O2__H336__seed2021__DUET_ffill epoch=6 val=0.650327 best=3 seconds=15.4
+TRAIN AQShunyi__O2__H336__seed2021__DUET_ffill epoch=7 val=0.650377 best=3 seconds=18.0
+TEST LOCKED AQShunyi__O2__H336__seed2021__DUET_ffill 0.900562384364467 0.5789463226019782
+TRAIN AQShunyi__O2__H336__seed2021__PatchTST epoch=1 val=0.681520 best=1 seconds=3.2
+TRAIN AQShunyi__O2__H336__seed2021__PatchTST epoch=2 val=0.678097 best=2 seconds=6.4
+TRAIN AQShunyi__O2__H336__seed2021__PatchTST epoch=3 val=0.679901 best=2 seconds=9.6
+TRAIN AQShunyi__O2__H336__seed2021__PatchTST epoch=4 val=0.672723 best=4 seconds=12.8
+TRAIN AQShunyi__O2__H336__seed2021__PatchTST epoch=5 val=0.676275 best=4 seconds=16.0
+TRAIN AQShunyi__O2__H336__seed2021__PatchTST epoch=6 val=0.671297 best=6 seconds=19.2
+TRAIN AQShunyi__O2__H336__seed2021__PatchTST epoch=7 val=0.672238 best=6 seconds=22.4
+TRAIN AQShunyi__O2__H336__seed2021__PatchTST epoch=8 val=0.672394 best=6 seconds=25.6
+TRAIN AQShunyi__O2__H336__seed2021__PatchTST epoch=9 val=0.669128 best=9 seconds=28.8
+TRAIN AQShunyi__O2__H336__seed2021__PatchTST epoch=10 val=0.668530 best=10 seconds=32.0
+TRAIN AQShunyi__O2__H336__seed2021__PatchTST epoch=11 val=0.672701 best=10 seconds=35.2
+TRAIN AQShunyi__O2__H336__seed2021__PatchTST epoch=12 val=0.671393 best=10 seconds=38.4
+TRAIN AQShunyi__O2__H336__seed2021__PatchTST epoch=13 val=0.670954 best=10 seconds=41.6
+TRAIN AQShunyi__O2__H336__seed2021__PatchTST epoch=14 val=0.673967 best=10 seconds=44.8
+TEST LOCKED AQShunyi__O2__H336__seed2021__PatchTST 0.9420961899211672 0.5894591326491807
+TRAIN AQShunyi__O2__H336__seed2021__iTransformer epoch=1 val=0.694636 best=1 seconds=1.0
+TRAIN AQShunyi__O2__H336__seed2021__iTransformer epoch=2 val=0.693725 best=2 seconds=2.1
+TRAIN AQShunyi__O2__H336__seed2021__iTransformer epoch=3 val=0.688485 best=3 seconds=3.3
+TRAIN AQShunyi__O2__H336__seed2021__iTransformer epoch=4 val=0.686738 best=4 seconds=4.3
+TRAIN AQShunyi__O2__H336__seed2021__iTransformer epoch=5 val=0.686537 best=5 seconds=5.4
+TRAIN AQShunyi__O2__H336__seed2021__iTransformer epoch=6 val=0.686763 best=5 seconds=6.5
+TRAIN AQShunyi__O2__H336__seed2021__iTransformer epoch=7 val=0.688345 best=5 seconds=7.4
+TRAIN AQShunyi__O2__H336__seed2021__iTransformer epoch=8 val=0.688854 best=5 seconds=8.5
+TRAIN AQShunyi__O2__H336__seed2021__iTransformer epoch=9 val=0.689155 best=5 seconds=9.5
+TEST LOCKED AQShunyi__O2__H336__seed2021__iTransformer 0.9579856214738669 0.5993801249960891
+TRAIN AQShunyi__O2__H336__seed2021__S3_Base epoch=1 val=0.656271 best=1 seconds=3.6
+TRAIN AQShunyi__O2__H336__seed2021__S3_Base epoch=2 val=0.645993 best=2 seconds=6.9
+TRAIN AQShunyi__O2__H336__seed2021__S3_Base epoch=3 val=0.649542 best=2 seconds=10.3
+TRAIN AQShunyi__O2__H336__seed2021__S3_Base epoch=4 val=0.652031 best=2 seconds=13.7
+TRAIN AQShunyi__O2__H336__seed2021__S3_Base epoch=5 val=0.653707 best=2 seconds=17.0
+TRAIN AQShunyi__O2__H336__seed2021__S3_Base epoch=6 val=0.653735 best=2 seconds=20.4
+TEST LOCKED AQShunyi__O2__H336__seed2021__S3_Base 0.859352024284675 0.5619094104252068
+TRAIN AQShunyi__O2__H336__seed2021__S4_Cluster_Full epoch=0 val=0.602694 best=0 seconds=0.3
+TRAIN AQShunyi__O2__H336__seed2021__S4_Cluster_Full epoch=1 val=0.600241 best=1 seconds=4.5
+TRAIN AQShunyi__O2__H336__seed2021__S4_Cluster_Full epoch=2 val=0.600242 best=1 seconds=8.7
+TRAIN AQShunyi__O2__H336__seed2021__S4_Cluster_Full epoch=3 val=0.600349 best=1 seconds=12.9
+TRAIN AQShunyi__O2__H336__seed2021__S4_Cluster_Full epoch=4 val=0.600398 best=1 seconds=17.1
+TRAIN AQShunyi__O2__H336__seed2021__S4_Cluster_Full epoch=5 val=0.602919 best=1 seconds=24.4
+TRAIN AQShunyi__O2__H336__seed2021__S4_Cluster_Full epoch=6 val=0.601568 best=1 seconds=31.7
+TRAIN AQShunyi__O2__H336__seed2021__S4_Cluster_Full epoch=7 val=0.604644 best=1 seconds=38.9
+TEST LOCKED AQShunyi__O2__H336__seed2021__S4_Cluster_Full 0.7923979014215765 0.5266312524549545
+Traceback (most recent call last):
+  File "D:\project\�о�����ҵѡ��\�������𴫸����ݵĶ�Դʱ���ص�˫����Ԥ���о�\experiments_thesis_readiness\run_experiment.py", line 186, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "D:\project\�о�����ҵѡ��\�������𴫸����ݵĶ�Դʱ���ص�˫����Ԥ���о�\experiments_thesis_readiness\run_experiment.py", line 162, in main
+    data=load_dataset(dataset,scenario,seed)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\project\�о�����ҵѡ��\�������𴫸����ݵĶ�Դʱ���ص�˫����Ԥ���о�\experiments_thesis_readiness\data.py", line 47, in load_dataset
+    assert dates.is_monotonic_increasing and dates.is_unique
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

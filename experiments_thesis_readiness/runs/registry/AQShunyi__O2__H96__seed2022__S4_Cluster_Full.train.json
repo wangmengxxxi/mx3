@@ -1,0 +1,22 @@
+{
+  "status": "locked",
+  "key": "AQShunyi__O2__H96__seed2022__S4_Cluster_Full",
+  "dataset": "AQShunyi",
+  "scenario": "O2",
+  "H": 96,
+  "seed": 2022,
+  "model": "S4_Cluster_Full",
+  "sections": [
+    4
+  ],
+  "train_count": 1,
+  "best_epoch": 3,
+  "best_validation_mae": 0.5797519219867332,
+  "epochs": 7,
+  "train_windows": 12177,
+  "val_windows": 1706,
+  "parameters": 4703978,
+  "train_seconds": 39.8712644999905,
+  "checkpoint_sha256": "674502b1fe57ed365cc73f81d87c40f0a18fa028ec15cc42193939efbf312547",
+  "warmstart_s3_sha256": "c444f8f870b383b3f97a9e39c081e17b1da21e165608337d352916c8c6c075ae"
+}

@@ -1,0 +1,22 @@
+{
+  "status": "locked",
+  "key": "AQShunyi__O2__H96__seed2021__DLinear",
+  "dataset": "AQShunyi",
+  "scenario": "O2",
+  "H": 96,
+  "seed": 2021,
+  "model": "DLinear",
+  "sections": [
+    1
+  ],
+  "train_count": 1,
+  "best_epoch": 3,
+  "best_validation_mae": 0.6568946716935856,
+  "epochs": 7,
+  "train_windows": 12177,
+  "val_windows": 1706,
+  "parameters": 18624,
+  "train_seconds": 2.8888873999821953,
+  "checkpoint_sha256": "894e42ecc6060036ecead3e5a521f622be29ff150ba63a83be4b1f7ef181e181",
+  "warmstart_s3_sha256": null
+}

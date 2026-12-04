@@ -1,0 +1,15 @@
+{
+  "dataset": "AQBeijing66",
+  "scenario": "O2",
+  "H": 96,
+  "seed": 2021,
+  "model": "S4_Dense_NoGate",
+  "sections": [
+    2
+  ],
+  "relation_parameters": {
+    "A": 4356
+  },
+  "total_relation_parameters": 4356,
+  "collaborator_parameters": 53066
+}

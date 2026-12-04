@@ -1,0 +1,8 @@
+{
+  "model": "Crossformer",
+  "field": "output_attention",
+  "value": false,
+  "reason": "Repository TwoStageAttentionLayer requires this field at construction.",
+  "user_authorization": "允许仅为 Crossformer 补充 output_attention=False",
+  "other_requested_parameters_changed": false
+}

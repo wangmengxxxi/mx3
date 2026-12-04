@@ -1,0 +1,22 @@
+{
+  "status": "locked",
+  "key": "Weather__O2__H96__seed2021__S4_LinearLOO_NoCluster",
+  "dataset": "Weather",
+  "scenario": "O2",
+  "H": 96,
+  "seed": 2021,
+  "model": "S4_LinearLOO_NoCluster",
+  "sections": [
+    2
+  ],
+  "train_count": 1,
+  "best_epoch": 5,
+  "best_validation_mae": 0.3065610923850382,
+  "epochs": 8,
+  "train_windows": 9174,
+  "val_windows": 1294,
+  "parameters": 4697152,
+  "train_seconds": 25.978634700004477,
+  "checkpoint_sha256": "d34e5945a047b23328cf11cbc06830610a3473cb01c2aea36c12fa986d30cd96",
+  "warmstart_s3_sha256": "082ee5e94a2bd3d53423fe701237893110aeed69afa5a88b2d1221ea4c8da098"
+}

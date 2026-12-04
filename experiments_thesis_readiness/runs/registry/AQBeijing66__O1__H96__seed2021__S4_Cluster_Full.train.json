@@ -1,0 +1,22 @@
+{
+  "status": "locked",
+  "key": "AQBeijing66__O1__H96__seed2021__S4_Cluster_Full",
+  "dataset": "AQBeijing66",
+  "scenario": "O1",
+  "H": 96,
+  "seed": 2021,
+  "model": "S4_Cluster_Full",
+  "sections": [
+    2
+  ],
+  "train_count": 1,
+  "best_epoch": 4,
+  "best_validation_mae": 0.5547194948910336,
+  "epochs": 7,
+  "train_windows": 6089,
+  "val_windows": 853,
+  "parameters": 4758413,
+  "train_seconds": 147.76159979999647,
+  "checkpoint_sha256": "8f093be6481470a7facf1e06b6a7ad01d0de6578686da35210d9b056a5306d3f",
+  "warmstart_s3_sha256": "f3222909431fec5db2ff61186cb237ed20df4280369599a713c6a5e741dc5b84"
+}

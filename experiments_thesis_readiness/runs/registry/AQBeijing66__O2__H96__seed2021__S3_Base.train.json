@@ -1,0 +1,22 @@
+{
+  "status": "locked",
+  "key": "AQBeijing66__O2__H96__seed2021__S3_Base",
+  "dataset": "AQBeijing66",
+  "scenario": "O2",
+  "H": 96,
+  "seed": 2021,
+  "model": "S3_Base",
+  "sections": [
+    2
+  ],
+  "train_count": 1,
+  "best_epoch": 6,
+  "best_validation_mae": 0.6035332618229681,
+  "epochs": 10,
+  "train_windows": 6089,
+  "val_windows": 853,
+  "parameters": 4681301,
+  "train_seconds": 66.03987200002302,
+  "checkpoint_sha256": "29aa26e064dbd27cec8f6ba96e994a0b6fc8a1297d35ff2e6bfa0beb521eefd0",
+  "warmstart_s3_sha256": null
+}

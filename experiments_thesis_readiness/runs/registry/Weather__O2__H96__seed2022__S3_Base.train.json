@@ -1,0 +1,22 @@
+{
+  "status": "locked",
+  "key": "Weather__O2__H96__seed2022__S3_Base",
+  "dataset": "Weather",
+  "scenario": "O2",
+  "H": 96,
+  "seed": 2022,
+  "model": "S3_Base",
+  "sections": [
+    4
+  ],
+  "train_count": 1,
+  "best_epoch": 12,
+  "best_validation_mae": 0.3361255663252711,
+  "epochs": 15,
+  "train_windows": 9174,
+  "val_windows": 1294,
+  "parameters": 4681211,
+  "train_seconds": 50.056282900011865,
+  "checkpoint_sha256": "0876f948cfc07ada784a901bbc180887e08bd57ca0febb38bcdb4353d53ecab8",
+  "warmstart_s3_sha256": null
+}

@@ -1,0 +1,26 @@
+{
+  "status": "complete",
+  "train_count": 1,
+  "test_passes": 1,
+  "origin_predictions": 1730,
+  "score_sha256": "2b30acc671fba46179782f755ff8109220781593b84560dc34cf9c542203d5d0",
+  "checkpoint_sha256": "e5c91a7fa3a02c475e1b95d5d1e68ff9bbefc50c41722944a30f4efda2edf78a",
+  "metrics": {
+    "dataset": "AQShunyi",
+    "scenario": "C1",
+    "H": 96,
+    "seed": 2022,
+    "model": "DUET_ffill",
+    "sections": [
+      4
+    ],
+    "key": "AQShunyi__C1__H96__seed2022__DUET_ffill",
+    "mse": 0.7585199318529678,
+    "mae": 0.5179512054210111,
+    "fault_mse": null,
+    "fault_count": 0,
+    "scored_points": 1775572,
+    "origins": 1730,
+    "test_seconds": 6.639701000007335
+  }
+}

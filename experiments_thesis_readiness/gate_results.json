@@ -1,0 +1,766 @@
+{
+  "all_passed": true,
+  "algorithm_specification_compliance": true,
+  "model_classes": 10,
+  "checks": [
+    {
+      "n": 7,
+      "H": 96,
+      "model": "DLinear",
+      "future_99999_byte_error": 0.0,
+      "loo_error": null,
+      "batch_singleton_error": 1.6689300537109375e-06
+    },
+    {
+      "n": 7,
+      "H": 96,
+      "model": "PatchTST",
+      "future_99999_byte_error": 0.0,
+      "loo_error": null,
+      "batch_singleton_error": 1.430511474609375e-06
+    },
+    {
+      "n": 7,
+      "H": 96,
+      "model": "iTransformer",
+      "future_99999_byte_error": 0.0,
+      "loo_error": null,
+      "batch_singleton_error": 5.960464477539062e-07
+    },
+    {
+      "n": 7,
+      "H": 96,
+      "model": "Crossformer",
+      "future_99999_byte_error": 0.0,
+      "loo_error": null,
+      "batch_singleton_error": 1.0728836059570312e-06
+    },
+    {
+      "n": 7,
+      "H": 96,
+      "model": "DUET_ffill",
+      "future_99999_byte_error": 0.0,
+      "loo_error": null,
+      "batch_singleton_error": null,
+      "cross_origin_byte_error": 0.0
+    },
+    {
+      "n": 7,
+      "H": 96,
+      "model": "S3_Base",
+      "future_99999_byte_error": 0.0,
+      "loo_error": null,
+      "batch_singleton_error": null,
+      "cross_origin_byte_error": 0.0
+    },
+    {
+      "n": 7,
+      "H": 96,
+      "model": "S4_LinearLOO_NoCluster",
+      "future_99999_byte_error": 0.0,
+      "loo_error": 0.0,
+      "batch_singleton_error": null,
+      "cross_origin_byte_error": 0.0
+    },
+    {
+      "n": 7,
+      "H": 96,
+      "model": "S4_Dense_NoGate",
+      "future_99999_byte_error": 0.0,
+      "loo_error": 0.0,
+      "batch_singleton_error": null,
+      "cross_origin_byte_error": 0.0
+    },
+    {
+      "n": 7,
+      "H": 96,
+      "model": "S4_Dense_Gated",
+      "future_99999_byte_error": 0.0,
+      "loo_error": 0.0,
+      "batch_singleton_error": null,
+      "cross_origin_byte_error": 0.0
+    },
+    {
+      "n": 7,
+      "H": 96,
+      "model": "S4_Cluster_Full",
+      "future_99999_byte_error": 0.0,
+      "loo_error": 0.0,
+      "batch_singleton_error": null,
+      "cross_origin_byte_error": 0.0
+    },
+    {
+      "n": 11,
+      "H": 96,
+      "model": "DLinear",
+      "future_99999_byte_error": 0.0,
+      "loo_error": null,
+      "batch_singleton_error": 1.430511474609375e-06
+    },
+    {
+      "n": 11,
+      "H": 96,
+      "model": "PatchTST",
+      "future_99999_byte_error": 0.0,
+      "loo_error": null,
+      "batch_singleton_error": 1.5497207641601562e-06
+    },
+    {
+      "n": 11,
+      "H": 96,
+      "model": "iTransformer",
+      "future_99999_byte_error": 0.0,
+      "loo_error": null,
+      "batch_singleton_error": 7.152557373046875e-07
+    },
+    {
+      "n": 11,
+      "H": 96,
+      "model": "Crossformer",
+      "future_99999_byte_error": 0.0,
+      "loo_error": null,
+      "batch_singleton_error": 1.0728836059570312e-06
+    },
+    {
+      "n": 11,
+      "H": 96,
+      "model": "DUET_ffill",
+      "future_99999_byte_error": 0.0,
+      "loo_error": null,
+      "batch_singleton_error": null,
+      "cross_origin_byte_error": 0.0
+    },
+    {
+      "n": 11,
+      "H": 96,
+      "model": "S3_Base",
+      "future_99999_byte_error": 0.0,
+      "loo_error": null,
+      "batch_singleton_error": null,
+      "cross_origin_byte_error": 0.0
+    },
+    {
+      "n": 11,
+      "H": 96,
+      "model": "S4_LinearLOO_NoCluster",
+      "future_99999_byte_error": 0.0,
+      "loo_error": 0.0,
+      "batch_singleton_error": null,
+      "cross_origin_byte_error": 0.0
+    },
+    {
+      "n": 11,
+      "H": 96,
+      "model": "S4_Dense_NoGate",
+      "future_99999_byte_error": 0.0,
+      "loo_error": 0.0,
+      "batch_singleton_error": null,
+      "cross_origin_byte_error": 0.0
+    },
+    {
+      "n": 11,
+      "H": 96,
+      "model": "S4_Dense_Gated",
+      "future_99999_byte_error": 0.0,
+      "loo_error": 0.0,
+      "batch_singleton_error": null,
+      "cross_origin_byte_error": 0.0
+    },
+    {
+      "n": 11,
+      "H": 96,
+      "model": "S4_Cluster_Full",
+      "future_99999_byte_error": 0.0,
+      "loo_error": 0.0,
+      "batch_singleton_error": null,
+      "cross_origin_byte_error": 0.0
+    },
+    {
+      "n": 21,
+      "H": 96,
+      "model": "DLinear",
+      "future_99999_byte_error": 0.0,
+      "loo_error": null,
+      "batch_singleton_error": 1.9073486328125e-06
+    },
+    {
+      "n": 21,
+      "H": 96,
+      "model": "PatchTST",
+      "future_99999_byte_error": 0.0,
+      "loo_error": null,
+      "batch_singleton_error": 1.1920928955078125e-06
+    },
+    {
+      "n": 21,
+      "H": 96,
+      "model": "iTransformer",
+      "future_99999_byte_error": 0.0,
+      "loo_error": null,
+      "batch_singleton_error": 6.556510925292969e-07
+    },
+    {
+      "n": 21,
+      "H": 96,
+      "model": "Crossformer",
+      "future_99999_byte_error": 0.0,
+      "loo_error": null,
+      "batch_singleton_error": 1.1920928955078125e-06
+    },
+    {
+      "n": 21,
+      "H": 96,
+      "model": "DUET_ffill",
+      "future_99999_byte_error": 0.0,
+      "loo_error": null,
+      "batch_singleton_error": null,
+      "cross_origin_byte_error": 0.0
+    },
+    {
+      "n": 21,
+      "H": 96,
+      "model": "S3_Base",
+      "future_99999_byte_error": 0.0,
+      "loo_error": null,
+      "batch_singleton_error": null,
+      "cross_origin_byte_error": 0.0
+    },
+    {
+      "n": 21,
+      "H": 96,
+      "model": "S4_LinearLOO_NoCluster",
+      "future_99999_byte_error": 0.0,
+      "loo_error": 0.0,
+      "batch_singleton_error": null,
+      "cross_origin_byte_error": 0.0
+    },
+    {
+      "n": 21,
+      "H": 96,
+      "model": "S4_Dense_NoGate",
+      "future_99999_byte_error": 0.0,
+      "loo_error": 0.0,
+      "batch_singleton_error": null,
+      "cross_origin_byte_error": 0.0
+    },
+    {
+      "n": 21,
+      "H": 96,
+      "model": "S4_Dense_Gated",
+      "future_99999_byte_error": 0.0,
+      "loo_error": 0.0,
+      "batch_singleton_error": null,
+      "cross_origin_byte_error": 0.0
+    },
+    {
+      "n": 21,
+      "H": 96,
+      "model": "S4_Cluster_Full",
+      "future_99999_byte_error": 0.0,
+      "loo_error": 0.0,
+      "batch_singleton_error": null,
+      "cross_origin_byte_error": 0.0
+    },
+    {
+      "n": 66,
+      "H": 96,
+      "model": "DLinear",
+      "future_99999_byte_error": 0.0,
+      "loo_error": null,
+      "batch_singleton_error": 0.0
+    },
+    {
+      "n": 66,
+      "H": 96,
+      "model": "PatchTST",
+      "future_99999_byte_error": 0.0,
+      "loo_error": null,
+      "batch_singleton_error": 1.9073486328125e-06
+    },
+    {
+      "n": 66,
+      "H": 96,
+      "model": "iTransformer",
+      "future_99999_byte_error": 0.0,
+      "loo_error": null,
+      "batch_singleton_error": 5.960464477539062e-07
+    },
+    {
+      "n": 66,
+      "H": 96,
+      "model": "Crossformer",
+      "future_99999_byte_error": 0.0,
+      "loo_error": null,
+      "batch_singleton_error": 1.7881393432617188e-06
+    },
+    {
+      "n": 66,
+      "H": 96,
+      "model": "DUET_ffill",
+      "future_99999_byte_error": 0.0,
+      "loo_error": null,
+      "batch_singleton_error": null,
+      "cross_origin_byte_error": 0.0
+    },
+    {
+      "n": 66,
+      "H": 96,
+      "model": "S3_Base",
+      "future_99999_byte_error": 0.0,
+      "loo_error": null,
+      "batch_singleton_error": null,
+      "cross_origin_byte_error": 0.0
+    },
+    {
+      "n": 66,
+      "H": 96,
+      "model": "S4_LinearLOO_NoCluster",
+      "future_99999_byte_error": 0.0,
+      "loo_error": 0.0,
+      "batch_singleton_error": null,
+      "cross_origin_byte_error": 0.0
+    },
+    {
+      "n": 66,
+      "H": 96,
+      "model": "S4_Dense_NoGate",
+      "future_99999_byte_error": 0.0,
+      "loo_error": 0.0,
+      "batch_singleton_error": null,
+      "cross_origin_byte_error": 0.0
+    },
+    {
+      "n": 66,
+      "H": 96,
+      "model": "S4_Dense_Gated",
+      "future_99999_byte_error": 0.0,
+      "loo_error": 0.0,
+      "batch_singleton_error": null,
+      "cross_origin_byte_error": 0.0
+    },
+    {
+      "n": 66,
+      "H": 96,
+      "model": "S4_Cluster_Full",
+      "future_99999_byte_error": 0.0,
+      "loo_error": 0.0,
+      "batch_singleton_error": null,
+      "cross_origin_byte_error": 0.0
+    },
+    {
+      "n": 7,
+      "H": 192,
+      "model": "DLinear",
+      "future_99999_byte_error": 0.0,
+      "loo_error": null,
+      "batch_singleton_error": 1.6689300537109375e-06
+    },
+    {
+      "n": 7,
+      "H": 192,
+      "model": "PatchTST",
+      "future_99999_byte_error": 0.0,
+      "loo_error": null,
+      "batch_singleton_error": 1.5497207641601562e-06
+    },
+    {
+      "n": 7,
+      "H": 192,
+      "model": "iTransformer",
+      "future_99999_byte_error": 0.0,
+      "loo_error": null,
+      "batch_singleton_error": 5.960464477539062e-07
+    },
+    {
+      "n": 7,
+      "H": 192,
+      "model": "Crossformer",
+      "future_99999_byte_error": 0.0,
+      "loo_error": null,
+      "batch_singleton_error": 1.1324882507324219e-06
+    },
+    {
+      "n": 7,
+      "H": 192,
+      "model": "DUET_ffill",
+      "future_99999_byte_error": 0.0,
+      "loo_error": null,
+      "batch_singleton_error": null,
+      "cross_origin_byte_error": 0.0
+    },
+    {
+      "n": 7,
+      "H": 192,
+      "model": "S3_Base",
+      "future_99999_byte_error": 0.0,
+      "loo_error": null,
+      "batch_singleton_error": null,
+      "cross_origin_byte_error": 0.0
+    },
+    {
+      "n": 7,
+      "H": 192,
+      "model": "S4_LinearLOO_NoCluster",
+      "future_99999_byte_error": 0.0,
+      "loo_error": 0.0,
+      "batch_singleton_error": null,
+      "cross_origin_byte_error": 0.0
+    },
+    {
+      "n": 7,
+      "H": 192,
+      "model": "S4_Dense_NoGate",
+      "future_99999_byte_error": 0.0,
+      "loo_error": 0.0,
+      "batch_singleton_error": null,
+      "cross_origin_byte_error": 0.0
+    },
+    {
+      "n": 7,
+      "H": 192,
+      "model": "S4_Dense_Gated",
+      "future_99999_byte_error": 0.0,
+      "loo_error": 0.0,
+      "batch_singleton_error": null,
+      "cross_origin_byte_error": 0.0
+    },
+    {
+      "n": 7,
+      "H": 192,
+      "model": "S4_Cluster_Full",
+      "future_99999_byte_error": 0.0,
+      "loo_error": 0.0,
+      "batch_singleton_error": null,
+      "cross_origin_byte_error": 0.0
+    },
+    {
+      "n": 11,
+      "H": 336,
+      "model": "DLinear",
+      "future_99999_byte_error": 0.0,
+      "loo_error": null,
+      "batch_singleton_error": 1.430511474609375e-06
+    },
+    {
+      "n": 11,
+      "H": 336,
+      "model": "PatchTST",
+      "future_99999_byte_error": 0.0,
+      "loo_error": null,
+      "batch_singleton_error": 1.9073486328125e-06
+    },
+    {
+      "n": 11,
+      "H": 336,
+      "model": "iTransformer",
+      "future_99999_byte_error": 0.0,
+      "loo_error": null,
+      "batch_singleton_error": 8.344650268554688e-07
+    },
+    {
+      "n": 11,
+      "H": 336,
+      "model": "Crossformer",
+      "future_99999_byte_error": 0.0,
+      "loo_error": null,
+      "batch_singleton_error": 1.6689300537109375e-06
+    },
+    {
+      "n": 11,
+      "H": 336,
+      "model": "DUET_ffill",
+      "future_99999_byte_error": 0.0,
+      "loo_error": null,
+      "batch_singleton_error": null,
+      "cross_origin_byte_error": 0.0
+    },
+    {
+      "n": 11,
+      "H": 336,
+      "model": "S3_Base",
+      "future_99999_byte_error": 0.0,
+      "loo_error": null,
+      "batch_singleton_error": null,
+      "cross_origin_byte_error": 0.0
+    },
+    {
+      "n": 11,
+      "H": 336,
+      "model": "S4_LinearLOO_NoCluster",
+      "future_99999_byte_error": 0.0,
+      "loo_error": 0.0,
+      "batch_singleton_error": null,
+      "cross_origin_byte_error": 0.0
+    },
+    {
+      "n": 11,
+      "H": 336,
+      "model": "S4_Dense_NoGate",
+      "future_99999_byte_error": 0.0,
+      "loo_error": 0.0,
+      "batch_singleton_error": null,
+      "cross_origin_byte_error": 0.0
+    },
+    {
+      "n": 11,
+      "H": 336,
+      "model": "S4_Dense_Gated",
+      "future_99999_byte_error": 0.0,
+      "loo_error": 0.0,
+      "batch_singleton_error": null,
+      "cross_origin_byte_error": 0.0
+    },
+    {
+      "n": 11,
+      "H": 336,
+      "model": "S4_Cluster_Full",
+      "future_99999_byte_error": 0.0,
+      "loo_error": 0.0,
+      "batch_singleton_error": null,
+      "cross_origin_byte_error": 0.0
+    },
+    {
+      "n": 66,
+      "H": 192,
+      "model": "DLinear",
+      "future_99999_byte_error": 0.0,
+      "loo_error": null,
+      "batch_singleton_error": 0.0
+    },
+    {
+      "n": 66,
+      "H": 192,
+      "model": "PatchTST",
+      "future_99999_byte_error": 0.0,
+      "loo_error": null,
+      "batch_singleton_error": 2.0265579223632812e-06
+    },
+    {
+      "n": 66,
+      "H": 192,
+      "model": "iTransformer",
+      "future_99999_byte_error": 0.0,
+      "loo_error": null,
+      "batch_singleton_error": 7.152557373046875e-07
+    },
+    {
+      "n": 66,
+      "H": 192,
+      "model": "Crossformer",
+      "future_99999_byte_error": 0.0,
+      "loo_error": null,
+      "batch_singleton_error": 1.5497207641601562e-06
+    },
+    {
+      "n": 66,
+      "H": 192,
+      "model": "DUET_ffill",
+      "future_99999_byte_error": 0.0,
+      "loo_error": null,
+      "batch_singleton_error": null,
+      "cross_origin_byte_error": 0.0
+    },
+    {
+      "n": 66,
+      "H": 192,
+      "model": "S3_Base",
+      "future_99999_byte_error": 0.0,
+      "loo_error": null,
+      "batch_singleton_error": null,
+      "cross_origin_byte_error": 0.0
+    },
+    {
+      "n": 66,
+      "H": 192,
+      "model": "S4_LinearLOO_NoCluster",
+      "future_99999_byte_error": 0.0,
+      "loo_error": 0.0,
+      "batch_singleton_error": null,
+      "cross_origin_byte_error": 0.0
+    },
+    {
+      "n": 66,
+      "H": 192,
+      "model": "S4_Dense_NoGate",
+      "future_99999_byte_error": 0.0,
+      "loo_error": 0.0,
+      "batch_singleton_error": null,
+      "cross_origin_byte_error": 0.0
+    },
+    {
+      "n": 66,
+      "H": 192,
+      "model": "S4_Dense_Gated",
+      "future_99999_byte_error": 0.0,
+      "loo_error": 0.0,
+      "batch_singleton_error": null,
+      "cross_origin_byte_error": 0.0
+    },
+    {
+      "n": 66,
+      "H": 192,
+      "model": "S4_Cluster_Full",
+      "future_99999_byte_error": 0.0,
+      "loo_error": 0.0,
+      "batch_singleton_error": null,
+      "cross_origin_byte_error": 0.0
+    },
+    {
+      "n": 66,
+      "H": 336,
+      "model": "DLinear",
+      "future_99999_byte_error": 0.0,
+      "loo_error": null,
+      "batch_singleton_error": 0.0
+    },
+    {
+      "n": 66,
+      "H": 336,
+      "model": "PatchTST",
+      "future_99999_byte_error": 0.0,
+      "loo_error": null,
+      "batch_singleton_error": 3.814697265625e-06
+    },
+    {
+      "n": 66,
+      "H": 336,
+      "model": "iTransformer",
+      "future_99999_byte_error": 0.0,
+      "loo_error": null,
+      "batch_singleton_error": 1.0132789611816406e-06
+    },
+    {
+      "n": 66,
+      "H": 336,
+      "model": "Crossformer",
+      "future_99999_byte_error": 0.0,
+      "loo_error": null,
+      "batch_singleton_error": 1.9073486328125e-06
+    },
+    {
+      "n": 66,
+      "H": 336,
+      "model": "DUET_ffill",
+      "future_99999_byte_error": 0.0,
+      "loo_error": null,
+      "batch_singleton_error": null,
+      "cross_origin_byte_error": 0.0
+    },
+    {
+      "n": 66,
+      "H": 336,
+      "model": "S3_Base",
+      "future_99999_byte_error": 0.0,
+      "loo_error": null,
+      "batch_singleton_error": null,
+      "cross_origin_byte_error": 0.0
+    },
+    {
+      "n": 66,
+      "H": 336,
+      "model": "S4_LinearLOO_NoCluster",
+      "future_99999_byte_error": 0.0,
+      "loo_error": 0.0,
+      "batch_singleton_error": null,
+      "cross_origin_byte_error": 0.0
+    },
+    {
+      "n": 66,
+      "H": 336,
+      "model": "S4_Dense_NoGate",
+      "future_99999_byte_error": 0.0,
+      "loo_error": 0.0,
+      "batch_singleton_error": null,
+      "cross_origin_byte_error": 0.0
+    },
+    {
+      "n": 66,
+      "H": 336,
+      "model": "S4_Dense_Gated",
+      "future_99999_byte_error": 0.0,
+      "loo_error": 0.0,
+      "batch_singleton_error": null,
+      "cross_origin_byte_error": 0.0
+    },
+    {
+      "n": 66,
+      "H": 336,
+      "model": "S4_Cluster_Full",
+      "future_99999_byte_error": 0.0,
+      "loo_error": 0.0,
+      "batch_singleton_error": null,
+      "cross_origin_byte_error": 0.0
+    }
+  ],
+  "formula_checks": {
+    "7": {
+      "S4_LinearLOO_NoCluster": 0.0,
+      "S4_Dense_NoGate": 0.0,
+      "S4_Dense_Gated": 0.0,
+      "S4_Cluster_Full": 0.0
+    },
+    "11": {
+      "S4_LinearLOO_NoCluster": 0.0,
+      "S4_Dense_NoGate": 0.0,
+      "S4_Dense_Gated": 0.0,
+      "S4_Cluster_Full": 0.0
+    },
+    "21": {
+      "S4_LinearLOO_NoCluster": 0.0,
+      "S4_Dense_NoGate": 0.0,
+      "S4_Dense_Gated": 0.0,
+      "S4_Cluster_Full": 0.0
+    },
+    "66": {
+      "S4_LinearLOO_NoCluster": 0.0,
+      "S4_Dense_NoGate": 0.0,
+      "S4_Dense_Gated": 0.0,
+      "S4_Cluster_Full": 0.0
+    }
+  },
+  "memory_checks": [
+    {
+      "model": "DUET_ffill",
+      "N": 66,
+      "H": 96,
+      "B": 32,
+      "peak_allocated_bytes": 358507520
+    },
+    {
+      "model": "S3_Base",
+      "N": 66,
+      "H": 96,
+      "B": 32,
+      "peak_allocated_bytes": 410214912
+    },
+    {
+      "model": "S4_LinearLOO_NoCluster",
+      "N": 66,
+      "H": 96,
+      "B": 32,
+      "peak_allocated_bytes": 612572672
+    },
+    {
+      "model": "S4_Dense_NoGate",
+      "N": 66,
+      "H": 96,
+      "B": 32,
+      "peak_allocated_bytes": 720232960
+    },
+    {
+      "model": "S4_Dense_Gated",
+      "N": 66,
+      "H": 96,
+      "B": 32,
+      "peak_allocated_bytes": 616368128
+    },
+    {
+      "model": "S4_Cluster_Full",
+      "N": 66,
+      "H": 96,
+      "B": 32,
+      "peak_allocated_bytes": 1880704000
+    }
+  ],
+  "elapsed_seconds": 23.989994600007776
+}

@@ -1,0 +1,22 @@
+{
+  "status": "locked",
+  "key": "Weather__C1__H96__seed2021__Crossformer",
+  "dataset": "Weather",
+  "scenario": "C1",
+  "H": 96,
+  "seed": 2021,
+  "model": "Crossformer",
+  "sections": [
+    1
+  ],
+  "train_count": 1,
+  "best_epoch": 8,
+  "best_validation_mae": 0.2701971888357926,
+  "epochs": 12,
+  "train_windows": 9174,
+  "val_windows": 1294,
+  "parameters": 8033060,
+  "train_seconds": 140.94378150001285,
+  "checkpoint_sha256": "e3236e408140969ac3e7fe7e4848b959b26e56f537a39418fa6bf85895faf2ab",
+  "warmstart_s3_sha256": null
+}

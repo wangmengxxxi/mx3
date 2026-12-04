@@ -1,0 +1,22 @@
+{
+  "status": "locked",
+  "key": "ETTh1__C1__H336__seed2021__PatchTST",
+  "dataset": "ETTh1",
+  "scenario": "C1",
+  "H": 336,
+  "seed": 2021,
+  "model": "PatchTST",
+  "sections": [
+    3
+  ],
+  "train_count": 1,
+  "best_epoch": 7,
+  "best_validation_mae": 0.4380408849108713,
+  "epochs": 11,
+  "train_windows": 5882,
+  "val_windows": 704,
+  "parameters": 2091344,
+  "train_seconds": 12.292656299978262,
+  "checkpoint_sha256": "18c933b70bf037924c268f78911787a9b2912d062b2448db64d41187883b2489",
+  "warmstart_s3_sha256": null
+}
