@@ -1,0 +1,30 @@
+{
+  "status": "locked",
+  "key": "AQBeijing_Heldout66__RealBlock__H96__seed2021__S3_Base",
+  "dataset": "AQBeijing_Heldout66",
+  "scenario": "RealBlock",
+  "model": "S3_Base",
+  "H": 96,
+  "seed": 2021,
+  "task_groups": [
+    "A4"
+  ],
+  "train_count": 1,
+  "best_epoch": 3,
+  "selected_stage": "Base",
+  "best_validation_mae": 0.5482399039435807,
+  "epochs": 7,
+  "train_seconds": 47.02105250000022,
+  "peak_memory_mb": 510.97705078125,
+  "peak_reserved_mb": 572.0,
+  "train_windows": 6089,
+  "val_windows": 853,
+  "warmstart_s3_sha256": null,
+  "total_relation_parameters": 0,
+  "relation_breakdown": {},
+  "collaborator_parameters": 0,
+  "temporal_parameters": 0,
+  "total_model_parameters": 4681301,
+  "trainable_model_parameters": 4681301,
+  "checkpoint_sha256": "e6a21a5ceba3a8e21b5c3099db047d4cbe5a2134b85d5e4fae2c069d05425253"
+}

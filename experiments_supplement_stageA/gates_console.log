@@ -1,0 +1,14 @@
+CAUSAL_GATES 7
+CAUSAL_GATES 11
+CAUSAL_GATES 21
+CAUSAL_GATES 66
+MEMORY_GATE S3_Base {'model': 'S3_Base', 'peak_memory_mb': 360.9267578125}
+MEMORY_GATE B2_DUET_MaskAug {'model': 'B2_DUET_MaskAug', 'peak_memory_mb': 416.14306640625}
+MEMORY_GATE A0_SlowBase_Only {'model': 'A0_SlowBase_Only', 'peak_memory_mb': 465.22021484375}
+MEMORY_GATE A1_LinearLOO {'model': 'A1_LinearLOO', 'peak_memory_mb': 651.375}
+MEMORY_GATE A2_Dense_Exact {'model': 'A2_Dense_Exact', 'peak_memory_mb': 605.8779296875}
+MEMORY_GATE A3_LowRank_PlusConv {'model': 'A3_LowRank_PlusConv', 'peak_memory_mb': 1811.84423828125}
+MEMORY_GATE A4_Cluster_Hard {'model': 'A4_Cluster_Hard', 'peak_memory_mb': 1862.83642578125}
+MEMORY_GATE A5_Cluster_Random {'model': 'A5_Cluster_Random', 'peak_memory_mb': 1914.3291015625}
+MEMORY_GATE S4_Cluster_Full {'model': 'S4_Cluster_Full', 'peak_memory_mb': 1965.95751953125}
+MEMORY_GATE ChannelTokenFormer {'model': 'ChannelTokenFormer', 'peak_memory_mb': 982.703125}

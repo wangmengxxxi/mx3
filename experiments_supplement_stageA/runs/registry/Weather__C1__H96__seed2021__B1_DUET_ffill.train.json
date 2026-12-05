@@ -1,0 +1,30 @@
+{
+  "status": "locked",
+  "key": "Weather__C1__H96__seed2021__B1_DUET_ffill",
+  "dataset": "Weather",
+  "scenario": "C1",
+  "model": "B1_DUET_ffill",
+  "H": 96,
+  "seed": 2021,
+  "task_groups": [
+    "A3"
+  ],
+  "train_count": 1,
+  "best_epoch": 15,
+  "selected_stage": "Base",
+  "best_validation_mae": 0.29010190706614997,
+  "epochs": 15,
+  "train_seconds": 34.52350039999874,
+  "peak_memory_mb": 280.2509765625,
+  "peak_reserved_mb": 330.0,
+  "train_windows": 9174,
+  "val_windows": 1294,
+  "warmstart_s3_sha256": null,
+  "total_relation_parameters": 0,
+  "relation_breakdown": {},
+  "collaborator_parameters": 0,
+  "temporal_parameters": 0,
+  "total_model_parameters": 4681211,
+  "trainable_model_parameters": 4681211,
+  "checkpoint_sha256": "dbe623bf1d4e5b817c28e3af667dc5006ba0e371494572bf5fad1f34b2fdf354"
+}

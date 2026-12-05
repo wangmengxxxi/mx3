@@ -1,0 +1,31 @@
+{
+  "status": "complete",
+  "train_count": 1,
+  "test_passes": 1,
+  "origin_predictions": 848,
+  "score_sha256": "526ea8883e4efd70c40a96a5ee66eef110540e0db998cf4d9383664f447fd3b2",
+  "channel_score_sha256": "e6316e9eeac8533544f38c85409c7c78e7bd0785952fa686665cbfbc4a42bc07",
+  "checkpoint_sha256": "85c77e21dfb959a2ce9de9b8e82bee6d76f5903d9b53a8c7622222151a33c410",
+  "metrics": {
+    "key": "ETTh1__C1__H96__seed2021__S3_AlignOnly",
+    "dataset": "ETTh1",
+    "scenario": "C1",
+    "model": "S3_AlignOnly",
+    "H": 96,
+    "seed": 2021,
+    "task_groups": [
+      "A3"
+    ],
+    "mse": 0.548310791665054,
+    "mae": 0.530365919836323,
+    "fault_mse": null,
+    "healthy_mse": 0.548310791665054,
+    "reconstruction_mse": null,
+    "fault_count": 0,
+    "healthy_count": 569856,
+    "scored_points": 569856,
+    "reconstruction_count": 0,
+    "origins": 848,
+    "test_seconds": 2.8619598999994196
+  }
+}

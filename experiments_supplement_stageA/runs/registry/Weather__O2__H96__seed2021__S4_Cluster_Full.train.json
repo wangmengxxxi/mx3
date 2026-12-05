@@ -1,0 +1,35 @@
+{
+  "status": "locked",
+  "key": "Weather__O2__H96__seed2021__S4_Cluster_Full",
+  "dataset": "Weather",
+  "scenario": "O2",
+  "model": "S4_Cluster_Full",
+  "H": 96,
+  "seed": 2021,
+  "task_groups": [
+    "A1",
+    "A2"
+  ],
+  "train_count": 1,
+  "best_epoch": 2,
+  "selected_stage": "Stage1",
+  "best_validation_mae": 0.30993030215206957,
+  "epochs": 7,
+  "train_seconds": 50.49592620000112,
+  "peak_memory_mb": 720.89501953125,
+  "peak_reserved_mb": 1008.0,
+  "train_windows": 9174,
+  "val_windows": 1294,
+  "warmstart_s3_sha256": "43df9267b1a75edb1049bd0d423898fd58be6d252bc1f04bd0167c7f18d40d9b",
+  "total_relation_parameters": 917,
+  "relation_breakdown": {
+    "gamma": 21,
+    "E": 672,
+    "P": 224
+  },
+  "collaborator_parameters": 32881,
+  "temporal_parameters": 16464,
+  "total_model_parameters": 4714092,
+  "trainable_model_parameters": 4714092,
+  "checkpoint_sha256": "a7c8c4b3c70cadfc3c0d89e95636ef50666966a7872c75972e21085d57528fdf"
+}

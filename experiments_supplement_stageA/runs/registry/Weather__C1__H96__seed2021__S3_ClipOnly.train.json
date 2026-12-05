@@ -1,0 +1,30 @@
+{
+  "status": "locked",
+  "key": "Weather__C1__H96__seed2021__S3_ClipOnly",
+  "dataset": "Weather",
+  "scenario": "C1",
+  "model": "S3_ClipOnly",
+  "H": 96,
+  "seed": 2021,
+  "task_groups": [
+    "A3"
+  ],
+  "train_count": 1,
+  "best_epoch": 12,
+  "selected_stage": "Base",
+  "best_validation_mae": 0.27496893235527586,
+  "epochs": 15,
+  "train_seconds": 34.472337100000004,
+  "peak_memory_mb": 281.10888671875,
+  "peak_reserved_mb": 330.0,
+  "train_windows": 9174,
+  "val_windows": 1294,
+  "warmstart_s3_sha256": null,
+  "total_relation_parameters": 0,
+  "relation_breakdown": {},
+  "collaborator_parameters": 0,
+  "temporal_parameters": 0,
+  "total_model_parameters": 4681211,
+  "trainable_model_parameters": 4681211,
+  "checkpoint_sha256": "126196567d435dd5656659a6ef7282b5a1ec89f3a1da9d2c27153de2e469d72c"
+}

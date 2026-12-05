@@ -1,0 +1,62 @@
+DATA_READY AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer
+HEARTBEAT AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer 1 0
+HEARTBEAT AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer 1 50
+HEARTBEAT AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer 1 100
+HEARTBEAT AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer 1 150
+EPOCH {"key": "AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer", "epoch": 1, "stage": "Base", "val_mae": 0.6585044154447774, "best_epoch": 1, "seconds": 11.7994247000006, "task": 0.6086685570122684, "rec": 0.0, "align": 0.0, "structure": 0.0}
+HEARTBEAT AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer 2 0
+HEARTBEAT AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer 2 50
+HEARTBEAT AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer 2 100
+HEARTBEAT AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer 2 150
+EPOCH {"key": "AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer", "epoch": 2, "stage": "Base", "val_mae": 0.6245557996765658, "best_epoch": 2, "seconds": 22.30604140000105, "task": 0.5880972153229239, "rec": 0.0, "align": 0.0, "structure": 0.0}
+HEARTBEAT AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer 3 0
+HEARTBEAT AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer 3 50
+HEARTBEAT AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer 3 100
+HEARTBEAT AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer 3 150
+EPOCH {"key": "AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer", "epoch": 3, "stage": "Base", "val_mae": 0.6198892952607188, "best_epoch": 3, "seconds": 32.80681110000114, "task": 0.5761677789750523, "rec": 0.0, "align": 0.0, "structure": 0.0}
+HEARTBEAT AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer 4 0
+HEARTBEAT AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer 4 50
+HEARTBEAT AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer 4 100
+HEARTBEAT AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer 4 150
+EPOCH {"key": "AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer", "epoch": 4, "stage": "Base", "val_mae": 0.6138638777882502, "best_epoch": 4, "seconds": 43.37396380000064, "task": 0.5692647633128142, "rec": 0.0, "align": 0.0, "structure": 0.0}
+HEARTBEAT AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer 5 0
+HEARTBEAT AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer 5 50
+HEARTBEAT AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer 5 100
+HEARTBEAT AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer 5 150
+EPOCH {"key": "AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer", "epoch": 5, "stage": "Base", "val_mae": 0.6128202563872782, "best_epoch": 5, "seconds": 53.88690240000142, "task": 0.5640233759792688, "rec": 0.0, "align": 0.0, "structure": 0.0}
+HEARTBEAT AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer 6 0
+HEARTBEAT AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer 6 50
+HEARTBEAT AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer 6 100
+HEARTBEAT AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer 6 150
+EPOCH {"key": "AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer", "epoch": 6, "stage": "Base", "val_mae": 0.613079256738973, "best_epoch": 5, "seconds": 64.39199490000101, "task": 0.5618342261039774, "rec": 0.0, "align": 0.0, "structure": 0.0}
+HEARTBEAT AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer 7 0
+HEARTBEAT AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer 7 50
+HEARTBEAT AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer 7 100
+HEARTBEAT AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer 7 150
+EPOCH {"key": "AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer", "epoch": 7, "stage": "Base", "val_mae": 0.609261599558392, "best_epoch": 7, "seconds": 74.99418010000045, "task": 0.5605456579418082, "rec": 0.0, "align": 0.0, "structure": 0.0}
+HEARTBEAT AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer 8 0
+HEARTBEAT AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer 8 50
+HEARTBEAT AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer 8 100
+HEARTBEAT AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer 8 150
+EPOCH {"key": "AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer", "epoch": 8, "stage": "Base", "val_mae": 0.6040128011937188, "best_epoch": 8, "seconds": 85.48747950000143, "task": 0.5592176152773553, "rec": 0.0, "align": 0.0, "structure": 0.0}
+HEARTBEAT AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer 9 0
+HEARTBEAT AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer 9 50
+HEARTBEAT AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer 9 100
+HEARTBEAT AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer 9 150
+EPOCH {"key": "AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer", "epoch": 9, "stage": "Base", "val_mae": 0.6056351332365096, "best_epoch": 8, "seconds": 95.96539100000155, "task": 0.5582912080575034, "rec": 0.0, "align": 0.0, "structure": 0.0}
+HEARTBEAT AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer 10 0
+HEARTBEAT AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer 10 50
+HEARTBEAT AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer 10 100
+HEARTBEAT AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer 10 150
+EPOCH {"key": "AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer", "epoch": 10, "stage": "Base", "val_mae": 0.6055791160016017, "best_epoch": 8, "seconds": 106.43857400000161, "task": 0.5578137809381435, "rec": 0.0, "align": 0.0, "structure": 0.0}
+HEARTBEAT AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer 11 0
+HEARTBEAT AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer 11 50
+HEARTBEAT AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer 11 100
+HEARTBEAT AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer 11 150
+EPOCH {"key": "AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer", "epoch": 11, "stage": "Base", "val_mae": 0.6085392366460964, "best_epoch": 8, "seconds": 116.93508720000136, "task": 0.5563982057321758, "rec": 0.0, "align": 0.0, "structure": 0.0}
+HEARTBEAT AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer 12 0
+HEARTBEAT AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer 12 50
+HEARTBEAT AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer 12 100
+HEARTBEAT AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer 12 150
+EPOCH {"key": "AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer", "epoch": 12, "stage": "Base", "val_mae": 0.6102326735706098, "best_epoch": 8, "seconds": 127.45153580000078, "task": 0.5563242491627238, "rec": 0.0, "align": 0.0, "structure": 0.0}
+TEST_LOCKED AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer 0.8621542850552643 1.066800203755808

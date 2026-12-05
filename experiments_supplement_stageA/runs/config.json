@@ -1,0 +1,116 @@
+{
+  "L": 96,
+  "H": 96,
+  "seed": 2021,
+  "width": 512,
+  "epochs": 15,
+  "patience": 4,
+  "lr": 0.001,
+  "optimizer": "Adam",
+  "clip": 5.0,
+  "stage1_epochs": 4,
+  "stage1_lr": 0.002,
+  "stage2_epochs": 8,
+  "stage2_collab_lr": 0.0008,
+  "stage2_base_lr": 0.00015,
+  "stage2_patience": 3,
+  "selection": "minimum val_mae across Epoch0/Stage1/Stage2; strict improvement, earliest tie",
+  "stage1_loss": "rec + .15 observed_rec + .05 structure",
+  "stage2_loss": "task+penalty+.15 rec+.05 align+.005 structure",
+  "loss": "finite-label L1",
+  "align": "smooth_l1 transformer + smooth_l1 pre_head; shared stop-gradient clean training teacher",
+  "augmentation": {
+    "probability": 0.5,
+    "block": [
+      32,
+      96
+    ],
+    "shared_rng": "2021 + epoch*100000 + batch_index, independent of model RNG"
+  },
+  "strides": {
+    "ETTh1": [
+      2,
+      2,
+      4,
+      64
+    ],
+    "AQShunyi": [
+      2,
+      2,
+      4,
+      64
+    ],
+    "Weather": [
+      4,
+      4,
+      8,
+      64
+    ],
+    "AQBeijing66": [
+      4,
+      4,
+      8,
+      32
+    ],
+    "AQBeijing_Heldout66": [
+      4,
+      4,
+      8,
+      32
+    ]
+  },
+  "lowrank": "U=sigmoid(gamma)*softmax(E@P.T/0.2); exact same parameters and K-group convolution; structure=0",
+  "hard": "prob=hard-soft.detach()+soft; cosine temperature=.2; structure enabled",
+  "random": "orthogonal E/P frozen, structure=0",
+  "slow": "192 effective observations, inherited causal statistics",
+  "ridge": {
+    "alpha": 10.0,
+    "target": "finite clean training labels with eff target true",
+    "predictors": "online peer repair and missing indicators; exclude own channel"
+  },
+  "ctf": {
+    "patch_len": 16,
+    "d_model": 128,
+    "d_ff": 256,
+    "heads": 4,
+    "layers": 2,
+    "keep_prob": 0.8,
+    "dropout": 0.1,
+    "activation": "gelu",
+    "factor": 1,
+    "corrected_global_readout": true,
+    "per_sample_masks": true,
+    "normalization": "official all positions including zero-coded missing",
+    "skip": "66-channel OOM or no epoch/data progress for 600 seconds"
+  },
+  "realblock": {
+    "block": [
+      48,
+      144
+    ],
+    "rate": 0.2,
+    "seed": 2021,
+    "test_only": true
+  },
+  "bootstrap": {
+    "replicates": 2000,
+    "block_steps": 384,
+    "method": "circular paired moving block",
+    "aggregate": "equal-weight cells relative reductions",
+    "p": "two-sided sign-tail plus-one bootstrap probability",
+    "holm": "separate predeclared A1/A2/A3/A4 families including aggregate and individual comparisons"
+  },
+  "physical_bootstrap": "resample six original station IDs with replacement; exclude pairs with identical original ID; reject/resample <2 unique IDs; paired across models",
+  "criteria": {
+    "J1": "B2: mean mse gain>3%, fault gain>8%, both CI lower>0; Holm for formal significance",
+    "J2": "each B3/available CTF baseline: majority mse wins and mean fault gain CI lower>0; Holm",
+    "J3a": "each Dense/LowRank comparator: mean mse OR fault gain>0 with positive CI and Holm",
+    "J3b": "mean mse OR fault gain>0 vs Hard; qualitative overlap shown but cannot rescue numeric failure",
+    "J4": "each N66 cell: relation saving>=35%, mse degradation<=1%, paired station margin difference CI>0 and Holm",
+    "J5": "deduplicated A1/A2 units: mean healthy deterioration vs S3<=1%",
+    "J6": "ClipOnly and AlignOnly each mean relative mse gain>0 vs B1; S3 lowest equal-cell mean mse",
+    "J7": "RealBlock: mse and fault significantly better than S3 and B2, all four positive CIs and Holm"
+  },
+  "timing": "no wall-clock cap; no matrix/epochs/width/origin reduction",
+  "expected_unique": 58
+}

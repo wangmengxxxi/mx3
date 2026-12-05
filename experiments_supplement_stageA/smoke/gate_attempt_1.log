@@ -1,0 +1,12 @@
+CAUSAL_GATES 7
+Traceback (most recent call last):
+  File "D:\project\�о�����ҵѡ��\�������𴫸����ݵĶ�Դʱ���ص�˫����Ԥ���о�\experiments_supplement_stageA\gates.py", line 104, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "D:\project\�о�����ҵѡ��\�������𴫸����ݵĶ�Դʱ���ص�˫����Ԥ���о�\experiments_supplement_stageA\gates.py", line 54, in main
+    for (ka,pa),(kb,pb) in zip(full.named_parameters(),low.named_parameters()):assert ka==kb;equal(pa,pb)
+                                                                                             ^^^^^^^^^^^^
+  File "D:\project\�о�����ҵѡ��\�������𴫸����ݵĶ�Դʱ���ص�˫����Ԥ���о�\experiments_supplement_stageA\gates.py", line 16, in equal
+    assert torch.equal(a.contiguous().view(torch.uint8),b.contiguous().view(torch.uint8))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: self.dim() cannot be 0 to view Float as Byte (different element sizes)

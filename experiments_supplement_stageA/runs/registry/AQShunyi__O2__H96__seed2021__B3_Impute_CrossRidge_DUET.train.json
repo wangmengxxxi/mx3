@@ -1,0 +1,30 @@
+{
+  "status": "locked",
+  "key": "AQShunyi__O2__H96__seed2021__B3_Impute_CrossRidge_DUET",
+  "dataset": "AQShunyi",
+  "scenario": "O2",
+  "model": "B3_Impute_CrossRidge_DUET",
+  "H": 96,
+  "seed": 2021,
+  "task_groups": [
+    "A1"
+  ],
+  "train_count": 1,
+  "best_epoch": 3,
+  "selected_stage": "Base",
+  "best_validation_mae": 0.5896383655490115,
+  "epochs": 7,
+  "train_seconds": 18.129950000000463,
+  "peak_memory_mb": 197.3486328125,
+  "peak_reserved_mb": 224.0,
+  "train_windows": 12177,
+  "val_windows": 1706,
+  "warmstart_s3_sha256": null,
+  "total_relation_parameters": 0,
+  "relation_breakdown": {},
+  "collaborator_parameters": 0,
+  "temporal_parameters": 0,
+  "total_model_parameters": 4681191,
+  "trainable_model_parameters": 4681191,
+  "checkpoint_sha256": "ce11dea464430b9efc2bc84ce50c9768545ed6eabed50dc830ea4c62235fc264"
+}

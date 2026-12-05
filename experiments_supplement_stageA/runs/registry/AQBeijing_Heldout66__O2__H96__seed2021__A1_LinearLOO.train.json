@@ -1,0 +1,32 @@
+{
+  "status": "locked",
+  "key": "AQBeijing_Heldout66__O2__H96__seed2021__A1_LinearLOO",
+  "dataset": "AQBeijing_Heldout66",
+  "scenario": "O2",
+  "model": "A1_LinearLOO",
+  "H": 96,
+  "seed": 2021,
+  "task_groups": [
+    "A2"
+  ],
+  "train_count": 1,
+  "best_epoch": 4,
+  "selected_stage": "Stage1",
+  "best_validation_mae": 0.5536761691808867,
+  "epochs": 7,
+  "train_seconds": 64.07276550000097,
+  "peak_memory_mb": 653.32080078125,
+  "peak_reserved_mb": 750.0,
+  "train_windows": 6089,
+  "val_windows": 853,
+  "warmstart_s3_sha256": "dd07b3a45bddba939de0d72e04bc1e8033d1e4cd0411013379f393373ec65134",
+  "total_relation_parameters": 4356,
+  "relation_breakdown": {
+    "W_lin": 4356
+  },
+  "collaborator_parameters": 53066,
+  "temporal_parameters": 0,
+  "total_model_parameters": 4734367,
+  "trainable_model_parameters": 4734367,
+  "checkpoint_sha256": "2425b9a57f653f92404e7cd83011e473e8d7ec69761a4341688b4a72b5c1cada"
+}

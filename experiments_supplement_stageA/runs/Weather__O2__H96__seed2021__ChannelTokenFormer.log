@@ -1,0 +1,62 @@
+DATA_READY Weather__O2__H96__seed2021__ChannelTokenFormer
+HEARTBEAT Weather__O2__H96__seed2021__ChannelTokenFormer 1 0
+HEARTBEAT Weather__O2__H96__seed2021__ChannelTokenFormer 1 50
+HEARTBEAT Weather__O2__H96__seed2021__ChannelTokenFormer 1 100
+EPOCH {"key": "Weather__O2__H96__seed2021__ChannelTokenFormer", "epoch": 1, "stage": "Base", "val_mae": 0.404048292177301, "best_epoch": 1, "seconds": 3.5127998999996635, "task": 0.49175404260555905, "rec": 0.0, "align": 0.0, "structure": 0.0}
+HEARTBEAT Weather__O2__H96__seed2021__ChannelTokenFormer 2 0
+HEARTBEAT Weather__O2__H96__seed2021__ChannelTokenFormer 2 50
+HEARTBEAT Weather__O2__H96__seed2021__ChannelTokenFormer 2 100
+EPOCH {"key": "Weather__O2__H96__seed2021__ChannelTokenFormer", "epoch": 2, "stage": "Base", "val_mae": 0.3889650067035801, "best_epoch": 2, "seconds": 5.778111900001022, "task": 0.4436747121314208, "rec": 0.0, "align": 0.0, "structure": 0.0}
+HEARTBEAT Weather__O2__H96__seed2021__ChannelTokenFormer 3 0
+HEARTBEAT Weather__O2__H96__seed2021__ChannelTokenFormer 3 50
+HEARTBEAT Weather__O2__H96__seed2021__ChannelTokenFormer 3 100
+EPOCH {"key": "Weather__O2__H96__seed2021__ChannelTokenFormer", "epoch": 3, "stage": "Base", "val_mae": 0.3776986000070581, "best_epoch": 3, "seconds": 8.059139999999388, "task": 0.4325938295159075, "rec": 0.0, "align": 0.0, "structure": 0.0}
+HEARTBEAT Weather__O2__H96__seed2021__ChannelTokenFormer 4 0
+HEARTBEAT Weather__O2__H96__seed2021__ChannelTokenFormer 4 50
+HEARTBEAT Weather__O2__H96__seed2021__ChannelTokenFormer 4 100
+EPOCH {"key": "Weather__O2__H96__seed2021__ChannelTokenFormer", "epoch": 4, "stage": "Base", "val_mae": 0.36924308229746217, "best_epoch": 4, "seconds": 10.327331000000413, "task": 0.4192000050097704, "rec": 0.0, "align": 0.0, "structure": 0.0}
+HEARTBEAT Weather__O2__H96__seed2021__ChannelTokenFormer 5 0
+HEARTBEAT Weather__O2__H96__seed2021__ChannelTokenFormer 5 50
+HEARTBEAT Weather__O2__H96__seed2021__ChannelTokenFormer 5 100
+EPOCH {"key": "Weather__O2__H96__seed2021__ChannelTokenFormer", "epoch": 5, "stage": "Base", "val_mae": 0.3617680611084805, "best_epoch": 5, "seconds": 12.588991200000237, "task": 0.40978450141847134, "rec": 0.0, "align": 0.0, "structure": 0.0}
+HEARTBEAT Weather__O2__H96__seed2021__ChannelTokenFormer 6 0
+HEARTBEAT Weather__O2__H96__seed2021__ChannelTokenFormer 6 50
+HEARTBEAT Weather__O2__H96__seed2021__ChannelTokenFormer 6 100
+EPOCH {"key": "Weather__O2__H96__seed2021__ChannelTokenFormer", "epoch": 6, "stage": "Base", "val_mae": 0.3554303634447771, "best_epoch": 6, "seconds": 14.877950100000817, "task": 0.40159979317751193, "rec": 0.0, "align": 0.0, "structure": 0.0}
+HEARTBEAT Weather__O2__H96__seed2021__ChannelTokenFormer 7 0
+HEARTBEAT Weather__O2__H96__seed2021__ChannelTokenFormer 7 50
+HEARTBEAT Weather__O2__H96__seed2021__ChannelTokenFormer 7 100
+EPOCH {"key": "Weather__O2__H96__seed2021__ChannelTokenFormer", "epoch": 7, "stage": "Base", "val_mae": 0.35235952624997174, "best_epoch": 7, "seconds": 17.133314900000187, "task": 0.3962855239709218, "rec": 0.0, "align": 0.0, "structure": 0.0}
+HEARTBEAT Weather__O2__H96__seed2021__ChannelTokenFormer 8 0
+HEARTBEAT Weather__O2__H96__seed2021__ChannelTokenFormer 8 50
+HEARTBEAT Weather__O2__H96__seed2021__ChannelTokenFormer 8 100
+EPOCH {"key": "Weather__O2__H96__seed2021__ChannelTokenFormer", "epoch": 8, "stage": "Base", "val_mae": 0.3560742290520504, "best_epoch": 7, "seconds": 19.40866079999978, "task": 0.3923964968158139, "rec": 0.0, "align": 0.0, "structure": 0.0}
+HEARTBEAT Weather__O2__H96__seed2021__ChannelTokenFormer 9 0
+HEARTBEAT Weather__O2__H96__seed2021__ChannelTokenFormer 9 50
+HEARTBEAT Weather__O2__H96__seed2021__ChannelTokenFormer 9 100
+EPOCH {"key": "Weather__O2__H96__seed2021__ChannelTokenFormer", "epoch": 9, "stage": "Base", "val_mae": 0.3482820739169598, "best_epoch": 9, "seconds": 21.660168700000213, "task": 0.3897724033643802, "rec": 0.0, "align": 0.0, "structure": 0.0}
+HEARTBEAT Weather__O2__H96__seed2021__ChannelTokenFormer 10 0
+HEARTBEAT Weather__O2__H96__seed2021__ChannelTokenFormer 10 50
+HEARTBEAT Weather__O2__H96__seed2021__ChannelTokenFormer 10 100
+EPOCH {"key": "Weather__O2__H96__seed2021__ChannelTokenFormer", "epoch": 10, "stage": "Base", "val_mae": 0.3493896665559316, "best_epoch": 9, "seconds": 23.915072100000543, "task": 0.3878109028769864, "rec": 0.0, "align": 0.0, "structure": 0.0}
+HEARTBEAT Weather__O2__H96__seed2021__ChannelTokenFormer 11 0
+HEARTBEAT Weather__O2__H96__seed2021__ChannelTokenFormer 11 50
+HEARTBEAT Weather__O2__H96__seed2021__ChannelTokenFormer 11 100
+EPOCH {"key": "Weather__O2__H96__seed2021__ChannelTokenFormer", "epoch": 11, "stage": "Base", "val_mae": 0.34355186708910346, "best_epoch": 11, "seconds": 26.157605700000204, "task": 0.3862540171378189, "rec": 0.0, "align": 0.0, "structure": 0.0}
+HEARTBEAT Weather__O2__H96__seed2021__ChannelTokenFormer 12 0
+HEARTBEAT Weather__O2__H96__seed2021__ChannelTokenFormer 12 50
+HEARTBEAT Weather__O2__H96__seed2021__ChannelTokenFormer 12 100
+EPOCH {"key": "Weather__O2__H96__seed2021__ChannelTokenFormer", "epoch": 12, "stage": "Base", "val_mae": 0.3477888327463081, "best_epoch": 11, "seconds": 28.405391100000998, "task": 0.38446358612014186, "rec": 0.0, "align": 0.0, "structure": 0.0}
+HEARTBEAT Weather__O2__H96__seed2021__ChannelTokenFormer 13 0
+HEARTBEAT Weather__O2__H96__seed2021__ChannelTokenFormer 13 50
+HEARTBEAT Weather__O2__H96__seed2021__ChannelTokenFormer 13 100
+EPOCH {"key": "Weather__O2__H96__seed2021__ChannelTokenFormer", "epoch": 13, "stage": "Base", "val_mae": 0.34438791834440347, "best_epoch": 11, "seconds": 30.6576086999994, "task": 0.38118476420640945, "rec": 0.0, "align": 0.0, "structure": 0.0}
+HEARTBEAT Weather__O2__H96__seed2021__ChannelTokenFormer 14 0
+HEARTBEAT Weather__O2__H96__seed2021__ChannelTokenFormer 14 50
+HEARTBEAT Weather__O2__H96__seed2021__ChannelTokenFormer 14 100
+EPOCH {"key": "Weather__O2__H96__seed2021__ChannelTokenFormer", "epoch": 14, "stage": "Base", "val_mae": 0.33940555161382335, "best_epoch": 14, "seconds": 32.9121539000007, "task": 0.3808007865316338, "rec": 0.0, "align": 0.0, "structure": 0.0}
+HEARTBEAT Weather__O2__H96__seed2021__ChannelTokenFormer 15 0
+HEARTBEAT Weather__O2__H96__seed2021__ChannelTokenFormer 15 50
+HEARTBEAT Weather__O2__H96__seed2021__ChannelTokenFormer 15 100
+EPOCH {"key": "Weather__O2__H96__seed2021__ChannelTokenFormer", "epoch": 15, "stage": "Base", "val_mae": 0.33940911952232794, "best_epoch": 14, "seconds": 35.166962900000726, "task": 0.37889959456192124, "rec": 0.0, "align": 0.0, "structure": 0.0}
+TEST_LOCKED Weather__O2__H96__seed2021__ChannelTokenFormer 0.23613988692460092 0.44151496260008516

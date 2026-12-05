@@ -1,0 +1,6 @@
+{
+  "python": "D:\\Miniconda3\\envs\\pytorch\\python.exe",
+  "torch": "2.11.0+cu128",
+  "gpu": "NVIDIA GeForce RTX 5060",
+  "git_head": "921d89ac7f849781d0d3048a1e6ab3d7057a971e"
+}

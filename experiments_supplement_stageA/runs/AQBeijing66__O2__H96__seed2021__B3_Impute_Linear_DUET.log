@@ -1,0 +1,9 @@
+DATA_READY AQBeijing66__O2__H96__seed2021__B3_Impute_Linear_DUET
+EPOCH {"key": "AQBeijing66__O2__H96__seed2021__B3_Impute_Linear_DUET", "epoch": 1, "stage": "Base", "val_mae": 0.638714833045099, "best_epoch": 1, "seconds": 6.439532200000031, "task": 0.6072140077021734, "rec": 0.0, "align": 0.0, "structure": 0.0}
+EPOCH {"key": "AQBeijing66__O2__H96__seed2021__B3_Impute_Linear_DUET", "epoch": 2, "stage": "Base", "val_mae": 0.6302741870184029, "best_epoch": 2, "seconds": 11.574592300001314, "task": 0.5807941100360211, "rec": 0.0, "align": 0.0, "structure": 0.0}
+EPOCH {"key": "AQBeijing66__O2__H96__seed2021__B3_Impute_Linear_DUET", "epoch": 3, "stage": "Base", "val_mae": 0.6244827588806684, "best_epoch": 3, "seconds": 16.657214300001215, "task": 0.5732552933443279, "rec": 0.0, "align": 0.0, "structure": 0.0}
+EPOCH {"key": "AQBeijing66__O2__H96__seed2021__B3_Impute_Linear_DUET", "epoch": 4, "stage": "Base", "val_mae": 0.6255089127312101, "best_epoch": 3, "seconds": 21.770783400001164, "task": 0.5673557101744008, "rec": 0.0, "align": 0.0, "structure": 0.0}
+EPOCH {"key": "AQBeijing66__O2__H96__seed2021__B3_Impute_Linear_DUET", "epoch": 5, "stage": "Base", "val_mae": 0.6294805749143012, "best_epoch": 3, "seconds": 26.848067599999922, "task": 0.5645324182135897, "rec": 0.0, "align": 0.0, "structure": 0.0}
+EPOCH {"key": "AQBeijing66__O2__H96__seed2021__B3_Impute_Linear_DUET", "epoch": 6, "stage": "Base", "val_mae": 0.6282274622596024, "best_epoch": 3, "seconds": 31.903614700000617, "task": 0.5605595364620548, "rec": 0.0, "align": 0.0, "structure": 0.0}
+EPOCH {"key": "AQBeijing66__O2__H96__seed2021__B3_Impute_Linear_DUET", "epoch": 7, "stage": "Base", "val_mae": 0.6416753733876475, "best_epoch": 3, "seconds": 37.03667910000149, "task": 0.558177966565986, "rec": 0.0, "align": 0.0, "structure": 0.0}
+TEST_LOCKED AQBeijing66__O2__H96__seed2021__B3_Impute_Linear_DUET 0.879620024970323 1.3341421827888558

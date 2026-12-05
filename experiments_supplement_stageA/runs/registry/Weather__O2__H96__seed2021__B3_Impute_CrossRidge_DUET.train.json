@@ -1,0 +1,30 @@
+{
+  "status": "locked",
+  "key": "Weather__O2__H96__seed2021__B3_Impute_CrossRidge_DUET",
+  "dataset": "Weather",
+  "scenario": "O2",
+  "model": "B3_Impute_CrossRidge_DUET",
+  "H": 96,
+  "seed": 2021,
+  "task_groups": [
+    "A1"
+  ],
+  "train_count": 1,
+  "best_epoch": 5,
+  "selected_stage": "Base",
+  "best_validation_mae": 0.31455851849412103,
+  "epochs": 9,
+  "train_seconds": 22.103014000000258,
+  "peak_memory_mb": 284.517578125,
+  "peak_reserved_mb": 330.0,
+  "train_windows": 9174,
+  "val_windows": 1294,
+  "warmstart_s3_sha256": null,
+  "total_relation_parameters": 0,
+  "relation_breakdown": {},
+  "collaborator_parameters": 0,
+  "temporal_parameters": 0,
+  "total_model_parameters": 4681211,
+  "trainable_model_parameters": 4681211,
+  "checkpoint_sha256": "a3527327d6f200238dfe1b57425d56c281a5d6167ec4c32c55fa9e52cb734a82"
+}

@@ -1,0 +1,30 @@
+{
+  "status": "locked",
+  "key": "AQBeijing_Heldout66__O2__H96__seed2021__S3_Base",
+  "dataset": "AQBeijing_Heldout66",
+  "scenario": "O2",
+  "model": "S3_Base",
+  "H": 96,
+  "seed": 2021,
+  "task_groups": [
+    "A1"
+  ],
+  "train_count": 1,
+  "best_epoch": 8,
+  "selected_stage": "Base",
+  "best_validation_mae": 0.600886819210155,
+  "epochs": 12,
+  "train_seconds": 112.6028632000016,
+  "peak_memory_mb": 512.04638671875,
+  "peak_reserved_mb": 574.0,
+  "train_windows": 6089,
+  "val_windows": 853,
+  "warmstart_s3_sha256": null,
+  "total_relation_parameters": 0,
+  "relation_breakdown": {},
+  "collaborator_parameters": 0,
+  "temporal_parameters": 0,
+  "total_model_parameters": 4681301,
+  "trainable_model_parameters": 4681301,
+  "checkpoint_sha256": "dd07b3a45bddba939de0d72e04bc1e8033d1e4cd0411013379f393373ec65134"
+}

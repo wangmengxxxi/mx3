@@ -1,0 +1,30 @@
+{
+  "status": "locked",
+  "key": "AQBeijing_Heldout66__RealBlock__H96__seed2021__B3_Impute_CrossRidge_DUET",
+  "dataset": "AQBeijing_Heldout66",
+  "scenario": "RealBlock",
+  "model": "B3_Impute_CrossRidge_DUET",
+  "H": 96,
+  "seed": 2021,
+  "task_groups": [
+    "A4"
+  ],
+  "train_count": 1,
+  "best_epoch": 3,
+  "selected_stage": "Base",
+  "best_validation_mae": 0.5452788160394443,
+  "epochs": 7,
+  "train_seconds": 39.98987370000032,
+  "peak_memory_mb": 459.748046875,
+  "peak_reserved_mb": 564.0,
+  "train_windows": 6089,
+  "val_windows": 853,
+  "warmstart_s3_sha256": null,
+  "total_relation_parameters": 0,
+  "relation_breakdown": {},
+  "collaborator_parameters": 0,
+  "temporal_parameters": 0,
+  "total_model_parameters": 4681301,
+  "trainable_model_parameters": 4681301,
+  "checkpoint_sha256": "64d8dad5d0fe7ec8d69b67dbf1febff6c366120bbb5bc6be269cb8946b8a577e"
+}

@@ -1,0 +1,31 @@
+{
+  "status": "complete",
+  "train_count": 1,
+  "test_passes": 1,
+  "origin_predictions": 1306,
+  "score_sha256": "4e20e2b333e155f43bec80ff5991058d7eb428af0be37fec0ebc6ec4ac2f2cb4",
+  "channel_score_sha256": "fea1b8da30666db767db9af3f7931d870358f9adba69cc182310e2fe81635ec6",
+  "checkpoint_sha256": "7b6ae2fb3178e133784645120cb6fc1af1b04d307dde3e7673cb1e2ef898f001",
+  "metrics": {
+    "key": "Weather__C1__H96__seed2021__S3_AlignOnly",
+    "dataset": "Weather",
+    "scenario": "C1",
+    "model": "S3_AlignOnly",
+    "H": 96,
+    "seed": 2021,
+    "task_groups": [
+      "A3"
+    ],
+    "mse": 0.1686890097536032,
+    "mae": 0.22288144817538422,
+    "fault_mse": null,
+    "healthy_mse": 0.1686890097536032,
+    "reconstruction_mse": null,
+    "fault_count": 0,
+    "healthy_count": 2632896,
+    "scored_points": 2632896,
+    "reconstruction_count": 0,
+    "origins": 1306,
+    "test_seconds": 4.556804200001352
+  }
+}

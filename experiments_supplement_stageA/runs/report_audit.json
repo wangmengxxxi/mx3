@@ -1,0 +1,11 @@
+{
+  "completed": 58,
+  "expected": 58,
+  "inference_performed": false,
+  "report_sha256": "cb092880f38b49e131ca46004adc147ce9cba5b939ac6fa3243b505af67d2fc7",
+  "locked_report_source_unchanged": true,
+  "postrun_disclosure_source_sha256": "5e7726401256f8980a8eff7ce96bac638a3261ff0c48b8bbe33f164c28886ff2",
+  "original_report_sha256": "66694f80f6044e5a6f59c64ea218077c8617ea1e8fa199a7c2f5cf5f85ccecc6",
+  "final_verification_sha256": "769645dc67d0c73a34bd3a2661ebeec6ad965f198e4d69e27c086aeecb178c51",
+  "display_timing_synchronized_with_final_audit": true
+}

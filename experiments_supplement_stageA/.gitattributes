@@ -1,0 +1,4 @@
+# Preserve exact audited bytes despite Windows core.autocrlf=true.
+** -text whitespace=cr-at-eol,-blank-at-eof
+# Official reference copies retain their pre-existing whitespace and locked hashes.
+vendor/** whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol

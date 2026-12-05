@@ -1,0 +1,10 @@
+# Rebuildable data and local model weights remain outside Git.
+/data_cache/*.csv
+/data_cache/*.pt
+/runs/cache/
+/runs/mpl_cache/
+__pycache__/
+*.pyc
+
+# Small, fixed statistical resampling evidence is part of the audit archive.
+!/runs/audit/*.bootstrap_indices.npz

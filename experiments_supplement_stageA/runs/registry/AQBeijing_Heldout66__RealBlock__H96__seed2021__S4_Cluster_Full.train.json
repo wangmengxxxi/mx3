@@ -1,0 +1,34 @@
+{
+  "status": "locked",
+  "key": "AQBeijing_Heldout66__RealBlock__H96__seed2021__S4_Cluster_Full",
+  "dataset": "AQBeijing_Heldout66",
+  "scenario": "RealBlock",
+  "model": "S4_Cluster_Full",
+  "H": 96,
+  "seed": 2021,
+  "task_groups": [
+    "A4"
+  ],
+  "train_count": 1,
+  "best_epoch": 5,
+  "selected_stage": "Stage2",
+  "best_validation_mae": 0.5452587608911541,
+  "epochs": 8,
+  "train_seconds": 175.0087820000008,
+  "peak_memory_mb": 1861.9873046875,
+  "peak_reserved_mb": 3048.0,
+  "train_windows": 6089,
+  "val_windows": 853,
+  "warmstart_s3_sha256": "e6a21a5ceba3a8e21b5c3099db047d4cbe5a2134b85d5e4fae2c069d05425253",
+  "total_relation_parameters": 2530,
+  "relation_breakdown": {
+    "gamma": 66,
+    "E": 2112,
+    "P": 352
+  },
+  "collaborator_parameters": 77112,
+  "temporal_parameters": 25872,
+  "total_model_parameters": 4758413,
+  "trainable_model_parameters": 4758413,
+  "checkpoint_sha256": "c2556189ff7589ef124d0d6fb8c63c4e375710b84ea324e3aa25b607a82aad5d"
+}

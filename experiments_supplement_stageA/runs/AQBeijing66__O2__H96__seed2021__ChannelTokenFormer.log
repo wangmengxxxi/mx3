@@ -1,0 +1,67 @@
+DATA_READY AQBeijing66__O2__H96__seed2021__ChannelTokenFormer
+HEARTBEAT AQBeijing66__O2__H96__seed2021__ChannelTokenFormer 1 0
+HEARTBEAT AQBeijing66__O2__H96__seed2021__ChannelTokenFormer 1 50
+HEARTBEAT AQBeijing66__O2__H96__seed2021__ChannelTokenFormer 1 100
+HEARTBEAT AQBeijing66__O2__H96__seed2021__ChannelTokenFormer 1 150
+EPOCH {"key": "AQBeijing66__O2__H96__seed2021__ChannelTokenFormer", "epoch": 1, "stage": "Base", "val_mae": 0.6589106949922413, "best_epoch": 1, "seconds": 9.568478199998935, "task": 0.6090917222162816, "rec": 0.0, "align": 0.0, "structure": 0.0}
+HEARTBEAT AQBeijing66__O2__H96__seed2021__ChannelTokenFormer 2 0
+HEARTBEAT AQBeijing66__O2__H96__seed2021__ChannelTokenFormer 2 50
+HEARTBEAT AQBeijing66__O2__H96__seed2021__ChannelTokenFormer 2 100
+HEARTBEAT AQBeijing66__O2__H96__seed2021__ChannelTokenFormer 2 150
+EPOCH {"key": "AQBeijing66__O2__H96__seed2021__ChannelTokenFormer", "epoch": 2, "stage": "Base", "val_mae": 0.6279870195028524, "best_epoch": 2, "seconds": 17.910397399999056, "task": 0.5888940997772816, "rec": 0.0, "align": 0.0, "structure": 0.0}
+HEARTBEAT AQBeijing66__O2__H96__seed2021__ChannelTokenFormer 3 0
+HEARTBEAT AQBeijing66__O2__H96__seed2021__ChannelTokenFormer 3 50
+HEARTBEAT AQBeijing66__O2__H96__seed2021__ChannelTokenFormer 3 100
+HEARTBEAT AQBeijing66__O2__H96__seed2021__ChannelTokenFormer 3 150
+EPOCH {"key": "AQBeijing66__O2__H96__seed2021__ChannelTokenFormer", "epoch": 3, "stage": "Base", "val_mae": 0.6191418848513435, "best_epoch": 3, "seconds": 26.231570799998735, "task": 0.576074342609076, "rec": 0.0, "align": 0.0, "structure": 0.0}
+HEARTBEAT AQBeijing66__O2__H96__seed2021__ChannelTokenFormer 4 0
+HEARTBEAT AQBeijing66__O2__H96__seed2021__ChannelTokenFormer 4 50
+HEARTBEAT AQBeijing66__O2__H96__seed2021__ChannelTokenFormer 4 100
+HEARTBEAT AQBeijing66__O2__H96__seed2021__ChannelTokenFormer 4 150
+EPOCH {"key": "AQBeijing66__O2__H96__seed2021__ChannelTokenFormer", "epoch": 4, "stage": "Base", "val_mae": 0.6137434872297114, "best_epoch": 4, "seconds": 34.53692450000017, "task": 0.5690339223252541, "rec": 0.0, "align": 0.0, "structure": 0.0}
+HEARTBEAT AQBeijing66__O2__H96__seed2021__ChannelTokenFormer 5 0
+HEARTBEAT AQBeijing66__O2__H96__seed2021__ChannelTokenFormer 5 50
+HEARTBEAT AQBeijing66__O2__H96__seed2021__ChannelTokenFormer 5 100
+HEARTBEAT AQBeijing66__O2__H96__seed2021__ChannelTokenFormer 5 150
+EPOCH {"key": "AQBeijing66__O2__H96__seed2021__ChannelTokenFormer", "epoch": 5, "stage": "Base", "val_mae": 0.6121418242265224, "best_epoch": 5, "seconds": 42.85383929999989, "task": 0.5642950606595784, "rec": 0.0, "align": 0.0, "structure": 0.0}
+HEARTBEAT AQBeijing66__O2__H96__seed2021__ChannelTokenFormer 6 0
+HEARTBEAT AQBeijing66__O2__H96__seed2021__ChannelTokenFormer 6 50
+HEARTBEAT AQBeijing66__O2__H96__seed2021__ChannelTokenFormer 6 100
+HEARTBEAT AQBeijing66__O2__H96__seed2021__ChannelTokenFormer 6 150
+EPOCH {"key": "AQBeijing66__O2__H96__seed2021__ChannelTokenFormer", "epoch": 6, "stage": "Base", "val_mae": 0.6152571673874395, "best_epoch": 5, "seconds": 51.176327799999854, "task": 0.5621869058509148, "rec": 0.0, "align": 0.0, "structure": 0.0}
+HEARTBEAT AQBeijing66__O2__H96__seed2021__ChannelTokenFormer 7 0
+HEARTBEAT AQBeijing66__O2__H96__seed2021__ChannelTokenFormer 7 50
+HEARTBEAT AQBeijing66__O2__H96__seed2021__ChannelTokenFormer 7 100
+HEARTBEAT AQBeijing66__O2__H96__seed2021__ChannelTokenFormer 7 150
+EPOCH {"key": "AQBeijing66__O2__H96__seed2021__ChannelTokenFormer", "epoch": 7, "stage": "Base", "val_mae": 0.6118839999776507, "best_epoch": 7, "seconds": 59.513295599999765, "task": 0.560942157088774, "rec": 0.0, "align": 0.0, "structure": 0.0}
+HEARTBEAT AQBeijing66__O2__H96__seed2021__ChannelTokenFormer 8 0
+HEARTBEAT AQBeijing66__O2__H96__seed2021__ChannelTokenFormer 8 50
+HEARTBEAT AQBeijing66__O2__H96__seed2021__ChannelTokenFormer 8 100
+HEARTBEAT AQBeijing66__O2__H96__seed2021__ChannelTokenFormer 8 150
+EPOCH {"key": "AQBeijing66__O2__H96__seed2021__ChannelTokenFormer", "epoch": 8, "stage": "Base", "val_mae": 0.6051625297799781, "best_epoch": 8, "seconds": 67.86347829999977, "task": 0.5595119068135765, "rec": 0.0, "align": 0.0, "structure": 0.0}
+HEARTBEAT AQBeijing66__O2__H96__seed2021__ChannelTokenFormer 9 0
+HEARTBEAT AQBeijing66__O2__H96__seed2021__ChannelTokenFormer 9 50
+HEARTBEAT AQBeijing66__O2__H96__seed2021__ChannelTokenFormer 9 100
+HEARTBEAT AQBeijing66__O2__H96__seed2021__ChannelTokenFormer 9 150
+EPOCH {"key": "AQBeijing66__O2__H96__seed2021__ChannelTokenFormer", "epoch": 9, "stage": "Base", "val_mae": 0.6049804003512862, "best_epoch": 9, "seconds": 76.20261449999998, "task": 0.5584322810173035, "rec": 0.0, "align": 0.0, "structure": 0.0}
+HEARTBEAT AQBeijing66__O2__H96__seed2021__ChannelTokenFormer 10 0
+HEARTBEAT AQBeijing66__O2__H96__seed2021__ChannelTokenFormer 10 50
+HEARTBEAT AQBeijing66__O2__H96__seed2021__ChannelTokenFormer 10 100
+HEARTBEAT AQBeijing66__O2__H96__seed2021__ChannelTokenFormer 10 150
+EPOCH {"key": "AQBeijing66__O2__H96__seed2021__ChannelTokenFormer", "epoch": 10, "stage": "Base", "val_mae": 0.605962733730222, "best_epoch": 9, "seconds": 84.49792829999933, "task": 0.5578521142143229, "rec": 0.0, "align": 0.0, "structure": 0.0}
+HEARTBEAT AQBeijing66__O2__H96__seed2021__ChannelTokenFormer 11 0
+HEARTBEAT AQBeijing66__O2__H96__seed2021__ChannelTokenFormer 11 50
+HEARTBEAT AQBeijing66__O2__H96__seed2021__ChannelTokenFormer 11 100
+HEARTBEAT AQBeijing66__O2__H96__seed2021__ChannelTokenFormer 11 150
+EPOCH {"key": "AQBeijing66__O2__H96__seed2021__ChannelTokenFormer", "epoch": 11, "stage": "Base", "val_mae": 0.6074225262945623, "best_epoch": 9, "seconds": 92.7770488999995, "task": 0.5560362916342251, "rec": 0.0, "align": 0.0, "structure": 0.0}
+HEARTBEAT AQBeijing66__O2__H96__seed2021__ChannelTokenFormer 12 0
+HEARTBEAT AQBeijing66__O2__H96__seed2021__ChannelTokenFormer 12 50
+HEARTBEAT AQBeijing66__O2__H96__seed2021__ChannelTokenFormer 12 100
+HEARTBEAT AQBeijing66__O2__H96__seed2021__ChannelTokenFormer 12 150
+EPOCH {"key": "AQBeijing66__O2__H96__seed2021__ChannelTokenFormer", "epoch": 12, "stage": "Base", "val_mae": 0.612942045710215, "best_epoch": 9, "seconds": 101.05040819999886, "task": 0.5549659005010316, "rec": 0.0, "align": 0.0, "structure": 0.0}
+HEARTBEAT AQBeijing66__O2__H96__seed2021__ChannelTokenFormer 13 0
+HEARTBEAT AQBeijing66__O2__H96__seed2021__ChannelTokenFormer 13 50
+HEARTBEAT AQBeijing66__O2__H96__seed2021__ChannelTokenFormer 13 100
+HEARTBEAT AQBeijing66__O2__H96__seed2021__ChannelTokenFormer 13 150
+EPOCH {"key": "AQBeijing66__O2__H96__seed2021__ChannelTokenFormer", "epoch": 13, "stage": "Base", "val_mae": 0.6062485011823623, "best_epoch": 9, "seconds": 109.34866729999885, "task": 0.5530706681506172, "rec": 0.0, "align": 0.0, "structure": 0.0}
+TEST_LOCKED AQBeijing66__O2__H96__seed2021__ChannelTokenFormer 0.8138155345406655 0.9989252337822827

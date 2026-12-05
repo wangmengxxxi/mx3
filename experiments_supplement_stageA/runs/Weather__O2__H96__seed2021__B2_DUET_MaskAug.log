@@ -1,0 +1,7 @@
+DATA_READY Weather__O2__H96__seed2021__B2_DUET_MaskAug
+EPOCH {"key": "Weather__O2__H96__seed2021__B2_DUET_MaskAug", "epoch": 1, "stage": "Base", "val_mae": 0.4158678755541784, "best_epoch": 1, "seconds": 4.024735999999393, "task": 0.43523559408883256, "rec": 0.0, "align": 0.0, "structure": 0.0}
+EPOCH {"key": "Weather__O2__H96__seed2021__B2_DUET_MaskAug", "epoch": 2, "stage": "Base", "val_mae": 0.4910872148164855, "best_epoch": 1, "seconds": 6.691861199999039, "task": 0.5111941196438339, "rec": 0.0, "align": 0.0, "structure": 0.0}
+EPOCH {"key": "Weather__O2__H96__seed2021__B2_DUET_MaskAug", "epoch": 3, "stage": "Base", "val_mae": 0.4819549592740782, "best_epoch": 1, "seconds": 9.337542199999007, "task": 0.5487978421151638, "rec": 0.0, "align": 0.0, "structure": 0.0}
+EPOCH {"key": "Weather__O2__H96__seed2021__B2_DUET_MaskAug", "epoch": 4, "stage": "Base", "val_mae": 0.4648599652475904, "best_epoch": 1, "seconds": 11.984396699999706, "task": 0.5401794974588685, "rec": 0.0, "align": 0.0, "structure": 0.0}
+EPOCH {"key": "Weather__O2__H96__seed2021__B2_DUET_MaskAug", "epoch": 5, "stage": "Base", "val_mae": 0.46572273838189865, "best_epoch": 1, "seconds": 14.634297599999627, "task": 0.5239310659882095, "rec": 0.0, "align": 0.0, "structure": 0.0}
+TEST_LOCKED Weather__O2__H96__seed2021__B2_DUET_MaskAug 0.25620811492996626 0.3725315501577786

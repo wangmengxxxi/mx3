@@ -1,0 +1,62 @@
+DATA_READY AQShunyi__O2__H96__seed2021__ChannelTokenFormer
+HEARTBEAT AQShunyi__O2__H96__seed2021__ChannelTokenFormer 1 0
+HEARTBEAT AQShunyi__O2__H96__seed2021__ChannelTokenFormer 1 50
+HEARTBEAT AQShunyi__O2__H96__seed2021__ChannelTokenFormer 1 100
+HEARTBEAT AQShunyi__O2__H96__seed2021__ChannelTokenFormer 1 150
+EPOCH {"key": "AQShunyi__O2__H96__seed2021__ChannelTokenFormer", "epoch": 1, "stage": "Base", "val_mae": 0.6312668978578346, "best_epoch": 1, "seconds": 2.7349926000006235, "task": 0.5996952428243547, "rec": 0.0, "align": 0.0, "structure": 0.0}
+HEARTBEAT AQShunyi__O2__H96__seed2021__ChannelTokenFormer 2 0
+HEARTBEAT AQShunyi__O2__H96__seed2021__ChannelTokenFormer 2 50
+HEARTBEAT AQShunyi__O2__H96__seed2021__ChannelTokenFormer 2 100
+HEARTBEAT AQShunyi__O2__H96__seed2021__ChannelTokenFormer 2 150
+EPOCH {"key": "AQShunyi__O2__H96__seed2021__ChannelTokenFormer", "epoch": 2, "stage": "Base", "val_mae": 0.618543470552456, "best_epoch": 2, "seconds": 4.350433900001008, "task": 0.5757305494153687, "rec": 0.0, "align": 0.0, "structure": 0.0}
+HEARTBEAT AQShunyi__O2__H96__seed2021__ChannelTokenFormer 3 0
+HEARTBEAT AQShunyi__O2__H96__seed2021__ChannelTokenFormer 3 50
+HEARTBEAT AQShunyi__O2__H96__seed2021__ChannelTokenFormer 3 100
+HEARTBEAT AQShunyi__O2__H96__seed2021__ChannelTokenFormer 3 150
+EPOCH {"key": "AQShunyi__O2__H96__seed2021__ChannelTokenFormer", "epoch": 3, "stage": "Base", "val_mae": 0.6127871363613498, "best_epoch": 3, "seconds": 5.980110500000592, "task": 0.5663561599416883, "rec": 0.0, "align": 0.0, "structure": 0.0}
+HEARTBEAT AQShunyi__O2__H96__seed2021__ChannelTokenFormer 4 0
+HEARTBEAT AQShunyi__O2__H96__seed2021__ChannelTokenFormer 4 50
+HEARTBEAT AQShunyi__O2__H96__seed2021__ChannelTokenFormer 4 100
+HEARTBEAT AQShunyi__O2__H96__seed2021__ChannelTokenFormer 4 150
+EPOCH {"key": "AQShunyi__O2__H96__seed2021__ChannelTokenFormer", "epoch": 4, "stage": "Base", "val_mae": 0.6098153341029344, "best_epoch": 4, "seconds": 7.605309000000489, "task": 0.5611922310284919, "rec": 0.0, "align": 0.0, "structure": 0.0}
+HEARTBEAT AQShunyi__O2__H96__seed2021__ChannelTokenFormer 5 0
+HEARTBEAT AQShunyi__O2__H96__seed2021__ChannelTokenFormer 5 50
+HEARTBEAT AQShunyi__O2__H96__seed2021__ChannelTokenFormer 5 100
+HEARTBEAT AQShunyi__O2__H96__seed2021__ChannelTokenFormer 5 150
+EPOCH {"key": "AQShunyi__O2__H96__seed2021__ChannelTokenFormer", "epoch": 5, "stage": "Base", "val_mae": 0.6110414595592811, "best_epoch": 4, "seconds": 9.210184200001095, "task": 0.5575454206990946, "rec": 0.0, "align": 0.0, "structure": 0.0}
+HEARTBEAT AQShunyi__O2__H96__seed2021__ChannelTokenFormer 6 0
+HEARTBEAT AQShunyi__O2__H96__seed2021__ChannelTokenFormer 6 50
+HEARTBEAT AQShunyi__O2__H96__seed2021__ChannelTokenFormer 6 100
+HEARTBEAT AQShunyi__O2__H96__seed2021__ChannelTokenFormer 6 150
+EPOCH {"key": "AQShunyi__O2__H96__seed2021__ChannelTokenFormer", "epoch": 6, "stage": "Base", "val_mae": 0.6134364340008799, "best_epoch": 4, "seconds": 10.834212900001148, "task": 0.5547641568783066, "rec": 0.0, "align": 0.0, "structure": 0.0}
+HEARTBEAT AQShunyi__O2__H96__seed2021__ChannelTokenFormer 7 0
+HEARTBEAT AQShunyi__O2__H96__seed2021__ChannelTokenFormer 7 50
+HEARTBEAT AQShunyi__O2__H96__seed2021__ChannelTokenFormer 7 100
+HEARTBEAT AQShunyi__O2__H96__seed2021__ChannelTokenFormer 7 150
+EPOCH {"key": "AQShunyi__O2__H96__seed2021__ChannelTokenFormer", "epoch": 7, "stage": "Base", "val_mae": 0.6128373168289707, "best_epoch": 4, "seconds": 12.433423000000403, "task": 0.5534098396438578, "rec": 0.0, "align": 0.0, "structure": 0.0}
+HEARTBEAT AQShunyi__O2__H96__seed2021__ChannelTokenFormer 8 0
+HEARTBEAT AQShunyi__O2__H96__seed2021__ChannelTokenFormer 8 50
+HEARTBEAT AQShunyi__O2__H96__seed2021__ChannelTokenFormer 8 100
+HEARTBEAT AQShunyi__O2__H96__seed2021__ChannelTokenFormer 8 150
+EPOCH {"key": "AQShunyi__O2__H96__seed2021__ChannelTokenFormer", "epoch": 8, "stage": "Base", "val_mae": 0.6035608098456506, "best_epoch": 8, "seconds": 14.01479830000062, "task": 0.5514052706863244, "rec": 0.0, "align": 0.0, "structure": 0.0}
+HEARTBEAT AQShunyi__O2__H96__seed2021__ChannelTokenFormer 9 0
+HEARTBEAT AQShunyi__O2__H96__seed2021__ChannelTokenFormer 9 50
+HEARTBEAT AQShunyi__O2__H96__seed2021__ChannelTokenFormer 9 100
+HEARTBEAT AQShunyi__O2__H96__seed2021__ChannelTokenFormer 9 150
+EPOCH {"key": "AQShunyi__O2__H96__seed2021__ChannelTokenFormer", "epoch": 9, "stage": "Base", "val_mae": 0.6166920664070116, "best_epoch": 8, "seconds": 15.630337900000086, "task": 0.5485027185909411, "rec": 0.0, "align": 0.0, "structure": 0.0}
+HEARTBEAT AQShunyi__O2__H96__seed2021__ChannelTokenFormer 10 0
+HEARTBEAT AQShunyi__O2__H96__seed2021__ChannelTokenFormer 10 50
+HEARTBEAT AQShunyi__O2__H96__seed2021__ChannelTokenFormer 10 100
+HEARTBEAT AQShunyi__O2__H96__seed2021__ChannelTokenFormer 10 150
+EPOCH {"key": "AQShunyi__O2__H96__seed2021__ChannelTokenFormer", "epoch": 10, "stage": "Base", "val_mae": 0.6148324183751782, "best_epoch": 8, "seconds": 17.215201200000593, "task": 0.5483771269234063, "rec": 0.0, "align": 0.0, "structure": 0.0}
+HEARTBEAT AQShunyi__O2__H96__seed2021__ChannelTokenFormer 11 0
+HEARTBEAT AQShunyi__O2__H96__seed2021__ChannelTokenFormer 11 50
+HEARTBEAT AQShunyi__O2__H96__seed2021__ChannelTokenFormer 11 100
+HEARTBEAT AQShunyi__O2__H96__seed2021__ChannelTokenFormer 11 150
+EPOCH {"key": "AQShunyi__O2__H96__seed2021__ChannelTokenFormer", "epoch": 11, "stage": "Base", "val_mae": 0.6072460590803835, "best_epoch": 8, "seconds": 18.797889600000417, "task": 0.5459583908787573, "rec": 0.0, "align": 0.0, "structure": 0.0}
+HEARTBEAT AQShunyi__O2__H96__seed2021__ChannelTokenFormer 12 0
+HEARTBEAT AQShunyi__O2__H96__seed2021__ChannelTokenFormer 12 50
+HEARTBEAT AQShunyi__O2__H96__seed2021__ChannelTokenFormer 12 100
+HEARTBEAT AQShunyi__O2__H96__seed2021__ChannelTokenFormer 12 150
+EPOCH {"key": "AQShunyi__O2__H96__seed2021__ChannelTokenFormer", "epoch": 12, "stage": "Base", "val_mae": 0.6066726382777504, "best_epoch": 8, "seconds": 20.36936770000102, "task": 0.5438634650245386, "rec": 0.0, "align": 0.0, "structure": 0.0}
+TEST_LOCKED AQShunyi__O2__H96__seed2021__ChannelTokenFormer 0.8016727861376525 0.8301084402167435

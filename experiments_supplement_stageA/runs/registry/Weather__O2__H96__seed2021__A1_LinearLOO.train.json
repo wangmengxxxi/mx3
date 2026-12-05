@@ -1,0 +1,32 @@
+{
+  "status": "locked",
+  "key": "Weather__O2__H96__seed2021__A1_LinearLOO",
+  "dataset": "Weather",
+  "scenario": "O2",
+  "model": "A1_LinearLOO",
+  "H": 96,
+  "seed": 2021,
+  "task_groups": [
+    "A2"
+  ],
+  "train_count": 1,
+  "best_epoch": 6,
+  "selected_stage": "Stage2",
+  "best_validation_mae": 0.30407489505115615,
+  "epochs": 9,
+  "train_seconds": 41.562863899998774,
+  "peak_memory_mb": 367.9619140625,
+  "peak_reserved_mb": 412.0,
+  "train_windows": 9174,
+  "val_windows": 1294,
+  "warmstart_s3_sha256": "43df9267b1a75edb1049bd0d423898fd58be6d252bc1f04bd0167c7f18d40d9b",
+  "total_relation_parameters": 441,
+  "relation_breakdown": {
+    "W_lin": 441
+  },
+  "collaborator_parameters": 15941,
+  "temporal_parameters": 0,
+  "total_model_parameters": 4697152,
+  "trainable_model_parameters": 4697152,
+  "checkpoint_sha256": "f61e0cf540266e73549aaaff337e9469a44106fc2b97673982e2761c7a0ea863"
+}

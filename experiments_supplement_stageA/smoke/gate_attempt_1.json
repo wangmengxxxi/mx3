@@ -1,0 +1,99 @@
+{
+  "all_passed": false,
+  "checks": [
+    {
+      "n": 7,
+      "model": "B1_DUET_ffill",
+      "future_byte_error": 0,
+      "cross_origin_byte_error": 0
+    },
+    {
+      "n": 7,
+      "model": "S3_ClipOnly",
+      "future_byte_error": 0,
+      "cross_origin_byte_error": 0
+    },
+    {
+      "n": 7,
+      "model": "S3_AlignOnly",
+      "future_byte_error": 0,
+      "cross_origin_byte_error": 0
+    },
+    {
+      "n": 7,
+      "model": "S3_Base",
+      "future_byte_error": 0,
+      "cross_origin_byte_error": 0
+    },
+    {
+      "n": 7,
+      "model": "B2_DUET_MaskAug",
+      "future_byte_error": 0,
+      "cross_origin_byte_error": 0
+    },
+    {
+      "n": 7,
+      "model": "B3_Impute_Linear_DUET",
+      "future_byte_error": 0,
+      "cross_origin_byte_error": 0
+    },
+    {
+      "n": 7,
+      "model": "B3_Impute_CrossRidge_DUET",
+      "future_byte_error": 0,
+      "cross_origin_byte_error": 0
+    },
+    {
+      "n": 7,
+      "model": "ChannelTokenFormer",
+      "future_byte_error": 0,
+      "cross_origin_byte_error": 0
+    },
+    {
+      "n": 7,
+      "model": "S4_Cluster_Full",
+      "future_byte_error": 0,
+      "cross_origin_byte_error": 0
+    },
+    {
+      "n": 7,
+      "model": "A0_SlowBase_Only",
+      "future_byte_error": 0,
+      "cross_origin_byte_error": 0
+    },
+    {
+      "n": 7,
+      "model": "A1_LinearLOO",
+      "future_byte_error": 0,
+      "cross_origin_byte_error": 0
+    },
+    {
+      "n": 7,
+      "model": "A2_Dense_Exact",
+      "future_byte_error": 0,
+      "cross_origin_byte_error": 0
+    },
+    {
+      "n": 7,
+      "model": "A3_LowRank_PlusConv",
+      "future_byte_error": 0,
+      "cross_origin_byte_error": 0
+    },
+    {
+      "n": 7,
+      "model": "A4_Cluster_Hard",
+      "future_byte_error": 0,
+      "cross_origin_byte_error": 0
+    },
+    {
+      "n": 7,
+      "model": "A5_Cluster_Random",
+      "future_byte_error": 0,
+      "cross_origin_byte_error": 0
+    }
+  ],
+  "memory": [],
+  "formula": {},
+  "error": "Traceback (most recent call last):\n  File \"D:\\project\\研究生毕业选题\\面向受损传感数据的多源时序重叠双聚类预测研究\\experiments_supplement_stageA\\gates.py\", line 54, in main\n    for (ka,pa),(kb,pb) in zip(full.named_parameters(),low.named_parameters()):assert ka==kb;equal(pa,pb)\n                                                                                             ^^^^^^^^^^^^\n  File \"D:\\project\\研究生毕业选题\\面向受损传感数据的多源时序重叠双聚类预测研究\\experiments_supplement_stageA\\gates.py\", line 16, in equal\n    assert torch.equal(a.contiguous().view(torch.uint8),b.contiguous().view(torch.uint8))\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: self.dim() cannot be 0 to view Float as Byte (different element sizes)\n",
+  "elapsed_seconds": 2.112687587738037
+}

@@ -1,0 +1,30 @@
+{
+  "status": "locked",
+  "key": "AQShunyi__C1__H96__seed2021__S3_AlignOnly",
+  "dataset": "AQShunyi",
+  "scenario": "C1",
+  "model": "S3_AlignOnly",
+  "H": 96,
+  "seed": 2021,
+  "task_groups": [
+    "A3"
+  ],
+  "train_count": 1,
+  "best_epoch": 4,
+  "selected_stage": "Base",
+  "best_validation_mae": 0.6055731751512488,
+  "epochs": 8,
+  "train_seconds": 26.63364089999959,
+  "peak_memory_mb": 206.63623046875,
+  "peak_reserved_mb": 246.0,
+  "train_windows": 12177,
+  "val_windows": 1706,
+  "warmstart_s3_sha256": null,
+  "total_relation_parameters": 0,
+  "relation_breakdown": {},
+  "collaborator_parameters": 0,
+  "temporal_parameters": 0,
+  "total_model_parameters": 4681191,
+  "trainable_model_parameters": 4681191,
+  "checkpoint_sha256": "f20c7f22f7d55db138fed8d381d8e28a009c2d74479040a3d92f28a65e0e42ac"
+}

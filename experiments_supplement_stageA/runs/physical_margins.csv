@@ -1,0 +1,7 @@
+dataset,model,coupling_margin
+AQBeijing66,S4_Cluster_Full,0.39769912315633144
+AQBeijing66,A4_Cluster_Hard,0.4893994084973
+AQBeijing66,A5_Cluster_Random,6.018804140576877e-05
+AQBeijing_Heldout66,S4_Cluster_Full,0.32276371986017033
+AQBeijing_Heldout66,A4_Cluster_Hard,0.4340703899939182
+AQBeijing_Heldout66,A5_Cluster_Random,0.002046873868675793

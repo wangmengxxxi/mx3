@@ -1,0 +1,30 @@
+{
+  "status": "locked",
+  "key": "AQBeijing66__O2__H96__seed2021__B2_DUET_MaskAug",
+  "dataset": "AQBeijing66",
+  "scenario": "O2",
+  "model": "B2_DUET_MaskAug",
+  "H": 96,
+  "seed": 2021,
+  "task_groups": [
+    "A1"
+  ],
+  "train_count": 1,
+  "best_epoch": 1,
+  "selected_stage": "Base",
+  "best_validation_mae": 0.6322547975256049,
+  "epochs": 5,
+  "train_seconds": 32.37867509999887,
+  "peak_memory_mb": 454.6865234375,
+  "peak_reserved_mb": 546.0,
+  "train_windows": 6089,
+  "val_windows": 853,
+  "warmstart_s3_sha256": null,
+  "total_relation_parameters": 0,
+  "relation_breakdown": {},
+  "collaborator_parameters": 0,
+  "temporal_parameters": 0,
+  "total_model_parameters": 4681565,
+  "trainable_model_parameters": 4681565,
+  "checkpoint_sha256": "b07a341ef655a0ce700275284f311681e813ee5c6ff7bbd8082443ffa558a4f4"
+}

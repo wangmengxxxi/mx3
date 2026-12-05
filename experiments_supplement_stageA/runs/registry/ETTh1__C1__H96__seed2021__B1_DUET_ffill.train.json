@@ -1,0 +1,30 @@
+{
+  "status": "locked",
+  "key": "ETTh1__C1__H96__seed2021__B1_DUET_ffill",
+  "dataset": "ETTh1",
+  "scenario": "C1",
+  "model": "B1_DUET_ffill",
+  "H": 96,
+  "seed": 2021,
+  "task_groups": [
+    "A3"
+  ],
+  "train_count": 1,
+  "best_epoch": 9,
+  "selected_stage": "Base",
+  "best_validation_mae": 0.42867887675955074,
+  "epochs": 13,
+  "train_seconds": 16.620183999999426,
+  "peak_memory_mb": 163.6259765625,
+  "peak_reserved_mb": 194.0,
+  "train_windows": 6002,
+  "val_windows": 824,
+  "warmstart_s3_sha256": null,
+  "total_relation_parameters": 0,
+  "relation_breakdown": {},
+  "collaborator_parameters": 0,
+  "temporal_parameters": 0,
+  "total_model_parameters": 4681183,
+  "trainable_model_parameters": 4681183,
+  "checkpoint_sha256": "b411c74c79dddb2ddac93e297eda658de66fc05fe5e801415c95edb7f5df5b05"
+}

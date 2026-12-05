@@ -1,0 +1,30 @@
+{
+  "status": "locked",
+  "key": "AQShunyi__O2__H96__seed2021__ChannelTokenFormer",
+  "dataset": "AQShunyi",
+  "scenario": "O2",
+  "model": "ChannelTokenFormer",
+  "H": 96,
+  "seed": 2021,
+  "task_groups": [
+    "A1"
+  ],
+  "train_count": 1,
+  "best_epoch": 8,
+  "selected_stage": "Base",
+  "best_validation_mae": 0.6035608098456506,
+  "epochs": 12,
+  "train_seconds": 20.37134700000024,
+  "peak_memory_mb": 187.66455078125,
+  "peak_reserved_mb": 228.0,
+  "train_windows": 12177,
+  "val_windows": 1706,
+  "warmstart_s3_sha256": null,
+  "total_relation_parameters": 0,
+  "relation_breakdown": {},
+  "collaborator_parameters": 0,
+  "temporal_parameters": 0,
+  "total_model_parameters": 281312,
+  "trainable_model_parameters": 281312,
+  "checkpoint_sha256": "0d4cf04abb5d7bcf5300675d27bf34f8f04d5f5a82a6cae819eb0662fc1a843c"
+}

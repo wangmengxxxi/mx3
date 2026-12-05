@@ -1,0 +1,10 @@
+{
+  "smoke_epoch_seconds": 4.181727300001512,
+  "estimate_minutes": [
+    80,
+    150
+  ],
+  "hard_limit": false,
+  "formal_tokens_before_start": 0,
+  "protected_unchanged": true
+}

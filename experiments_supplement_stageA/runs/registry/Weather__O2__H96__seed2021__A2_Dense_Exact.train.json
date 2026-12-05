@@ -1,0 +1,33 @@
+{
+  "status": "locked",
+  "key": "Weather__O2__H96__seed2021__A2_Dense_Exact",
+  "dataset": "Weather",
+  "scenario": "O2",
+  "model": "A2_Dense_Exact",
+  "H": 96,
+  "seed": 2021,
+  "task_groups": [
+    "A2"
+  ],
+  "train_count": 1,
+  "best_epoch": 5,
+  "selected_stage": "Stage2",
+  "best_validation_mae": 0.30321081600468563,
+  "epochs": 8,
+  "train_seconds": 36.479842999999164,
+  "peak_memory_mb": 378.14208984375,
+  "peak_reserved_mb": 442.0,
+  "train_windows": 9174,
+  "val_windows": 1294,
+  "warmstart_s3_sha256": "43df9267b1a75edb1049bd0d423898fd58be6d252bc1f04bd0167c7f18d40d9b",
+  "total_relation_parameters": 462,
+  "relation_breakdown": {
+    "gamma": 21,
+    "A": 441
+  },
+  "collaborator_parameters": 15962,
+  "temporal_parameters": 0,
+  "total_model_parameters": 4697173,
+  "trainable_model_parameters": 4697173,
+  "checkpoint_sha256": "290f558f3f8a4ca567860de882a8d4db1e9d8ace06fcfc9fb782493d27284967"
+}

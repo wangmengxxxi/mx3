@@ -1,0 +1,1 @@
+EPOCH {"key": "SMOKE_AQShunyi_O2_B2", "epoch": 1, "stage": "Base", "val_mae": 0.6604519342035823, "best_epoch": 1, "seconds": 4.176482300001226, "task": 0.5887625045801332, "rec": 0.0, "align": 0.0, "structure": 0.0}

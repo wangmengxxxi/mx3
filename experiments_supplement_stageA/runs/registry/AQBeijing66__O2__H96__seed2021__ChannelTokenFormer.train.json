@@ -1,0 +1,30 @@
+{
+  "status": "locked",
+  "key": "AQBeijing66__O2__H96__seed2021__ChannelTokenFormer",
+  "dataset": "AQBeijing66",
+  "scenario": "O2",
+  "model": "ChannelTokenFormer",
+  "H": 96,
+  "seed": 2021,
+  "task_groups": [
+    "A1"
+  ],
+  "train_count": 1,
+  "best_epoch": 9,
+  "selected_stage": "Base",
+  "best_validation_mae": 0.6049804003512862,
+  "epochs": 13,
+  "train_seconds": 109.35161789999984,
+  "peak_memory_mb": 933.26904296875,
+  "peak_reserved_mb": 1166.0,
+  "train_windows": 6089,
+  "val_windows": 853,
+  "warmstart_s3_sha256": null,
+  "total_relation_parameters": 0,
+  "relation_breakdown": {},
+  "collaborator_parameters": 0,
+  "temporal_parameters": 0,
+  "total_model_parameters": 288352,
+  "trainable_model_parameters": 288352,
+  "checkpoint_sha256": "63055ce40b2203df11572bbf57257947717308ecb16bdac6b02e366917168795"
+}

@@ -1,0 +1,30 @@
+{
+  "status": "locked",
+  "key": "ETTh1__C1__H96__seed2021__S3_Base",
+  "dataset": "ETTh1",
+  "scenario": "C1",
+  "model": "S3_Base",
+  "H": 96,
+  "seed": 2021,
+  "task_groups": [
+    "A3"
+  ],
+  "train_count": 1,
+  "best_epoch": 8,
+  "selected_stage": "Base",
+  "best_validation_mae": 0.3998292948546037,
+  "epochs": 12,
+  "train_seconds": 20.13260369999989,
+  "peak_memory_mb": 169.24658203125,
+  "peak_reserved_mb": 198.0,
+  "train_windows": 6002,
+  "val_windows": 824,
+  "warmstart_s3_sha256": null,
+  "total_relation_parameters": 0,
+  "relation_breakdown": {},
+  "collaborator_parameters": 0,
+  "temporal_parameters": 0,
+  "total_model_parameters": 4681183,
+  "trainable_model_parameters": 4681183,
+  "checkpoint_sha256": "35791e9222996ac393f6662b4ab721210c836a208d371431e3fb534e9e908779"
+}

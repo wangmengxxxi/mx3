@@ -1,0 +1,30 @@
+{
+  "status": "locked",
+  "key": "AQBeijing66__O2__H96__seed2021__A0_SlowBase_Only",
+  "dataset": "AQBeijing66",
+  "scenario": "O2",
+  "model": "A0_SlowBase_Only",
+  "H": 96,
+  "seed": 2021,
+  "task_groups": [
+    "A2"
+  ],
+  "train_count": 1,
+  "best_epoch": 4,
+  "selected_stage": "Stage1",
+  "best_validation_mae": 0.5660482593505181,
+  "epochs": 7,
+  "train_seconds": 38.17863000000034,
+  "peak_memory_mb": 514.04150390625,
+  "peak_reserved_mb": 588.0,
+  "train_windows": 6089,
+  "val_windows": 853,
+  "warmstart_s3_sha256": "c4aa189d9ffa44551362ec93803ed3d6e57921a5812ed84ebdea4857ce2a06c8",
+  "total_relation_parameters": 0,
+  "relation_breakdown": {},
+  "collaborator_parameters": 66,
+  "temporal_parameters": 0,
+  "total_model_parameters": 4681367,
+  "trainable_model_parameters": 4681367,
+  "checkpoint_sha256": "a6b2f075303cbbefbc532e4843ace674fc6dda76eb5a004a87dd9da76dab3d15"
+}

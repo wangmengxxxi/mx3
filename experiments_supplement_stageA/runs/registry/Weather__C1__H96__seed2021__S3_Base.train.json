@@ -1,0 +1,30 @@
+{
+  "status": "locked",
+  "key": "Weather__C1__H96__seed2021__S3_Base",
+  "dataset": "Weather",
+  "scenario": "C1",
+  "model": "S3_Base",
+  "H": 96,
+  "seed": 2021,
+  "task_groups": [
+    "A3"
+  ],
+  "train_count": 1,
+  "best_epoch": 12,
+  "selected_stage": "Base",
+  "best_validation_mae": 0.2704835139612189,
+  "epochs": 15,
+  "train_seconds": 45.11229749999984,
+  "peak_memory_mb": 300.95849609375,
+  "peak_reserved_mb": 352.0,
+  "train_windows": 9174,
+  "val_windows": 1294,
+  "warmstart_s3_sha256": null,
+  "total_relation_parameters": 0,
+  "relation_breakdown": {},
+  "collaborator_parameters": 0,
+  "temporal_parameters": 0,
+  "total_model_parameters": 4681211,
+  "trainable_model_parameters": 4681211,
+  "checkpoint_sha256": "514e8f3653bd760577ebf0b21d585a02f3c9c76e8b2d49eb2c5663a574a05763"
+}

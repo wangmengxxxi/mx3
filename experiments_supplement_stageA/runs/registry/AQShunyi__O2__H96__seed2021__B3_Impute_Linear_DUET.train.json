@@ -1,0 +1,30 @@
+{
+  "status": "locked",
+  "key": "AQShunyi__O2__H96__seed2021__B3_Impute_Linear_DUET",
+  "dataset": "AQShunyi",
+  "scenario": "O2",
+  "model": "B3_Impute_Linear_DUET",
+  "H": 96,
+  "seed": 2021,
+  "task_groups": [
+    "A1"
+  ],
+  "train_count": 1,
+  "best_epoch": 8,
+  "selected_stage": "Base",
+  "best_validation_mae": 0.6459867844084587,
+  "epochs": 12,
+  "train_seconds": 30.18999679999979,
+  "peak_memory_mb": 195.9736328125,
+  "peak_reserved_mb": 224.0,
+  "train_windows": 12177,
+  "val_windows": 1706,
+  "warmstart_s3_sha256": null,
+  "total_relation_parameters": 0,
+  "relation_breakdown": {},
+  "collaborator_parameters": 0,
+  "temporal_parameters": 0,
+  "total_model_parameters": 4681191,
+  "trainable_model_parameters": 4681191,
+  "checkpoint_sha256": "c3eea81e60188468d50e04b4e6ca986b6eb06617c32ba4dd10eb6a88e50f67a9"
+}

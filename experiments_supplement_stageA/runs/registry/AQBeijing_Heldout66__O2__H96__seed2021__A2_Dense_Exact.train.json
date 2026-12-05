@@ -1,0 +1,33 @@
+{
+  "status": "locked",
+  "key": "AQBeijing_Heldout66__O2__H96__seed2021__A2_Dense_Exact",
+  "dataset": "AQBeijing_Heldout66",
+  "scenario": "O2",
+  "model": "A2_Dense_Exact",
+  "H": 96,
+  "seed": 2021,
+  "task_groups": [
+    "A2"
+  ],
+  "train_count": 1,
+  "best_epoch": 4,
+  "selected_stage": "Stage1",
+  "best_validation_mae": 0.5530011086909324,
+  "epochs": 7,
+  "train_seconds": 68.46644579999702,
+  "peak_memory_mb": 708.89111328125,
+  "peak_reserved_mb": 944.0,
+  "train_windows": 6089,
+  "val_windows": 853,
+  "warmstart_s3_sha256": "dd07b3a45bddba939de0d72e04bc1e8033d1e4cd0411013379f393373ec65134",
+  "total_relation_parameters": 4422,
+  "relation_breakdown": {
+    "gamma": 66,
+    "A": 4356
+  },
+  "collaborator_parameters": 53132,
+  "temporal_parameters": 0,
+  "total_model_parameters": 4734433,
+  "trainable_model_parameters": 4734433,
+  "checkpoint_sha256": "ec11d6cc6a93195cc20ed32a23942759b103953d64e8f48fd1877b746177cc63"
+}

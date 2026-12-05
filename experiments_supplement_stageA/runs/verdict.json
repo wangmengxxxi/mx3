@@ -1,0 +1,62 @@
+{
+  "criteria": [
+    {
+      "criterion": "J1",
+      "status": "未通过",
+      "original_numeric_threshold": true,
+      "formal_pass": false,
+      "detail": "四O2单元等权平均；MSE>3%，fault>8%，两项CI及Holm。"
+    },
+    {
+      "criterion": "J2",
+      "status": "未通过",
+      "original_numeric_threshold": true,
+      "formal_pass": false,
+      "detail": "分别检验两类插补及已完成CTF；允许跳过项单列。"
+    },
+    {
+      "criterion": "J3a",
+      "status": "未通过",
+      "original_numeric_threshold": false,
+      "formal_pass": false,
+      "detail": "对Dense与精确等容量LowRank分别要求总体或故障指标优势，并纳入多重校正。"
+    },
+    {
+      "criterion": "J3b",
+      "status": "通过",
+      "original_numeric_threshold": true,
+      "formal_pass": true,
+      "detail": "STE硬划分；平均精度优势为裁定分支，跨界变量全部展示。"
+    },
+    {
+      "criterion": "J4",
+      "status": "未通过",
+      "original_numeric_threshold": true,
+      "formal_pass": false,
+      "detail": "两个66通道单元分别满足压缩、≤1%点估计非劣及站点配对margin优势；不宣称非劣置信区间检验。"
+    },
+    {
+      "criterion": "J5",
+      "status": "通过",
+      "original_numeric_threshold": true,
+      "formal_pass": true,
+      "detail": "A1/A2去重为四O2单元，健康通道平均退化≤1%。"
+    },
+    {
+      "criterion": "J6",
+      "status": "未通过",
+      "original_numeric_threshold": false,
+      "formal_pass": false,
+      "detail": "两个组件各自平均相对MSE降幅>0，完整S3的等单元平均MSE严格最低。"
+    },
+    {
+      "criterion": "J7",
+      "status": "通过",
+      "original_numeric_threshold": true,
+      "formal_pass": true,
+      "detail": "真实遮挡下两个基线×两个指标全部满足有利CI及Holm。"
+    }
+  ],
+  "completed": 58,
+  "expected": 58
+}

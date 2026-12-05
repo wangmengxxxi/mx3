@@ -1,0 +1,7 @@
+DATA_READY AQBeijing66__O2__H96__seed2021__B2_DUET_MaskAug
+EPOCH {"key": "AQBeijing66__O2__H96__seed2021__B2_DUET_MaskAug", "epoch": 1, "stage": "Base", "val_mae": 0.6322547975256049, "best_epoch": 1, "seconds": 7.76394049999908, "task": 0.58706259072139, "rec": 0.0, "align": 0.0, "structure": 0.0}
+EPOCH {"key": "AQBeijing66__O2__H96__seed2021__B2_DUET_MaskAug", "epoch": 2, "stage": "Base", "val_mae": 0.6390826351202364, "best_epoch": 1, "seconds": 13.997528099998817, "task": 0.5932089570929243, "rec": 0.0, "align": 0.0, "structure": 0.0}
+EPOCH {"key": "AQBeijing66__O2__H96__seed2021__B2_DUET_MaskAug", "epoch": 3, "stage": "Base", "val_mae": 0.6383859245424892, "best_epoch": 1, "seconds": 20.134380899999087, "task": 0.5922156968665997, "rec": 0.0, "align": 0.0, "structure": 0.0}
+EPOCH {"key": "AQBeijing66__O2__H96__seed2021__B2_DUET_MaskAug", "epoch": 4, "stage": "Base", "val_mae": 0.6461713054113085, "best_epoch": 1, "seconds": 26.240787799999453, "task": 0.5901221208547422, "rec": 0.0, "align": 0.0, "structure": 0.0}
+EPOCH {"key": "AQBeijing66__O2__H96__seed2021__B2_DUET_MaskAug", "epoch": 5, "stage": "Base", "val_mae": 0.6463016965551963, "best_epoch": 1, "seconds": 32.37351680000029, "task": 0.5926908301433343, "rec": 0.0, "align": 0.0, "structure": 0.0}
+TEST_LOCKED AQBeijing66__O2__H96__seed2021__B2_DUET_MaskAug 0.8755926563255446 1.2595560171317624

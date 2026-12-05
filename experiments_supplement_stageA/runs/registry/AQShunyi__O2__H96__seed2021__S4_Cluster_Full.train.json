@@ -1,0 +1,34 @@
+{
+  "status": "locked",
+  "key": "AQShunyi__O2__H96__seed2021__S4_Cluster_Full",
+  "dataset": "AQShunyi",
+  "scenario": "O2",
+  "model": "S4_Cluster_Full",
+  "H": 96,
+  "seed": 2021,
+  "task_groups": [
+    "A1"
+  ],
+  "train_count": 1,
+  "best_epoch": 5,
+  "selected_stage": "Stage2",
+  "best_validation_mae": 0.5746118099771621,
+  "epochs": 8,
+  "train_seconds": 46.35565299999871,
+  "peak_memory_mb": 381.03662109375,
+  "peak_reserved_mb": 466.0,
+  "train_windows": 12177,
+  "val_windows": 1706,
+  "warmstart_s3_sha256": "4213188e54508469a0cf25f14d9a4de8330f0d92b4ff18ad994b836948d6d0b6",
+  "total_relation_parameters": 555,
+  "relation_breakdown": {
+    "gamma": 11,
+    "E": 352,
+    "P": 192
+  },
+  "collaborator_parameters": 22787,
+  "temporal_parameters": 14112,
+  "total_model_parameters": 4703978,
+  "trainable_model_parameters": 4703978,
+  "checkpoint_sha256": "f8abaf6f613c701f5d4cba6a7d0f0ce309a79a3dbea72ba1dfca870056b27a75"
+}

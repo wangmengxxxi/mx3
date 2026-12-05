@@ -1,0 +1,10 @@
+DATA_READY AQShunyi__C1__H96__seed2021__S3_AlignOnly
+EPOCH {"key": "AQShunyi__C1__H96__seed2021__S3_AlignOnly", "epoch": 1, "stage": "Base", "val_mae": 0.6263454886274245, "best_epoch": 1, "seconds": 4.3924692000000505, "task": 0.5961675104046367, "rec": 0.0, "align": 0.08115425889248623, "structure": 0.0}
+EPOCH {"key": "AQShunyi__C1__H96__seed2021__S3_AlignOnly", "epoch": 2, "stage": "Base", "val_mae": 0.6146701994284263, "best_epoch": 2, "seconds": 7.6017051999988325, "task": 0.5494556728145839, "rec": 0.0, "align": 0.06679100461343196, "structure": 0.0}
+EPOCH {"key": "AQShunyi__C1__H96__seed2021__S3_AlignOnly", "epoch": 3, "stage": "Base", "val_mae": 0.6064138783813566, "best_epoch": 3, "seconds": 10.782014899999922, "task": 0.5391416158039533, "rec": 0.0, "align": 0.05388334715319554, "structure": 0.0}
+EPOCH {"key": "AQShunyi__C1__H96__seed2021__S3_AlignOnly", "epoch": 4, "stage": "Base", "val_mae": 0.6055731751512488, "best_epoch": 4, "seconds": 13.986505999999281, "task": 0.533168383137718, "rec": 0.0, "align": 0.046461029495088214, "structure": 0.0}
+EPOCH {"key": "AQShunyi__C1__H96__seed2021__S3_AlignOnly", "epoch": 5, "stage": "Base", "val_mae": 0.6113038673698513, "best_epoch": 4, "seconds": 17.220006899999134, "task": 0.5274028664172008, "rec": 0.0, "align": 0.047185564735485, "structure": 0.0}
+EPOCH {"key": "AQShunyi__C1__H96__seed2021__S3_AlignOnly", "epoch": 6, "stage": "Base", "val_mae": 0.6125733781378012, "best_epoch": 4, "seconds": 20.350275199998578, "task": 0.5244271642874673, "rec": 0.0, "align": 0.045210865223829035, "structure": 0.0}
+EPOCH {"key": "AQShunyi__C1__H96__seed2021__S3_AlignOnly", "epoch": 7, "stage": "Base", "val_mae": 0.6082002683923436, "best_epoch": 4, "seconds": 23.489859699999215, "task": 0.5204735186087524, "rec": 0.0, "align": 0.04502579589320727, "structure": 0.0}
+EPOCH {"key": "AQShunyi__C1__H96__seed2021__S3_AlignOnly", "epoch": 8, "stage": "Base", "val_mae": 0.6225668701079318, "best_epoch": 4, "seconds": 26.629171299999143, "task": 0.5178813497433488, "rec": 0.0, "align": 0.043847603021257835, "structure": 0.0}
+TEST_LOCKED AQShunyi__C1__H96__seed2021__S3_AlignOnly 0.7411303557938694 None

@@ -1,0 +1,8 @@
+DATA_READY AQBeijing_Heldout66__O2__H96__seed2021__B3_Impute_CrossRidge_DUET
+EPOCH {"key": "AQBeijing_Heldout66__O2__H96__seed2021__B3_Impute_CrossRidge_DUET", "epoch": 1, "stage": "Base", "val_mae": 0.5733954874018273, "best_epoch": 1, "seconds": 10.719887799999924, "task": 0.538632125754631, "rec": 0.0, "align": 0.0, "structure": 0.0}
+EPOCH {"key": "AQBeijing_Heldout66__O2__H96__seed2021__B3_Impute_CrossRidge_DUET", "epoch": 2, "stage": "Base", "val_mae": 0.5673679488098733, "best_epoch": 2, "seconds": 17.941899499999636, "task": 0.5234584758419016, "rec": 0.0, "align": 0.0, "structure": 0.0}
+EPOCH {"key": "AQBeijing_Heldout66__O2__H96__seed2021__B3_Impute_CrossRidge_DUET", "epoch": 3, "stage": "Base", "val_mae": 0.5689471280980999, "best_epoch": 2, "seconds": 25.154035999999905, "task": 0.5175575918240073, "rec": 0.0, "align": 0.0, "structure": 0.0}
+EPOCH {"key": "AQBeijing_Heldout66__O2__H96__seed2021__B3_Impute_CrossRidge_DUET", "epoch": 4, "stage": "Base", "val_mae": 0.5781037844317025, "best_epoch": 2, "seconds": 32.36746559999847, "task": 0.5136343058179186, "rec": 0.0, "align": 0.0, "structure": 0.0}
+EPOCH {"key": "AQBeijing_Heldout66__O2__H96__seed2021__B3_Impute_CrossRidge_DUET", "epoch": 5, "stage": "Base", "val_mae": 0.5736937415843308, "best_epoch": 2, "seconds": 39.611704299999474, "task": 0.510888290030794, "rec": 0.0, "align": 0.0, "structure": 0.0}
+EPOCH {"key": "AQBeijing_Heldout66__O2__H96__seed2021__B3_Impute_CrossRidge_DUET", "epoch": 6, "stage": "Base", "val_mae": 0.5688761434860389, "best_epoch": 2, "seconds": 46.838572900000145, "task": 0.5074101210576701, "rec": 0.0, "align": 0.0, "structure": 0.0}
+TEST_LOCKED AQBeijing_Heldout66__O2__H96__seed2021__B3_Impute_CrossRidge_DUET 0.809860599178368 0.9428702819624529
