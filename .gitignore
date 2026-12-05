@@ -35,10 +35,12 @@ datasets/raw_csv/*.csv
 **/download_parts/
 **/proxy_runtime/
 
-# 第三方参考对比仓库（保留 code/DUET 内部自身的 third_party 源码包不被屏蔽）
+# 第三方参考对比仓库（保留 code/DUET 内部自身的 third_party 源码包不被屏蔽；放行 ChannelTokenFormer 源码，忽略其自带示例 dataset）
 /third_party/
 **/amgc_work/
-code/references/
+code/references/*
+!code/references/ChannelTokenFormer/
+code/references/ChannelTokenFormer/dataset/
 
 # 论文 PDF 与抓取的网页原文（版权归原作者/网站）
 *.pdf
@@ -66,3 +68,6 @@ code/references/
 
 /experiments_thesis_readiness/data_cache/
 /experiments_thesis_readiness/runs/cache/
+
+# 放行北京 12 站原始空气质量压缩包（用于构造 AQBeijing66 / AQBeijing_Heldout66）
+!datasets/raw_csv/beijing_air_quality_uci.zip
