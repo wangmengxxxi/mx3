@@ -1,0 +1,726 @@
+{
+  "L": 96,
+  "H": 96,
+  "seeds": [
+    2021,
+    2022,
+    2023
+  ],
+  "width": 512,
+  "epochs": 15,
+  "patience": 4,
+  "lr": 0.001,
+  "clip": 5.0,
+  "stage1_epochs": 4,
+  "stage1_lr": 0.002,
+  "stage2_epochs": 8,
+  "stage2_collab_lr": 0.0008,
+  "stage2_base_lr": 0.00015,
+  "stage2_patience": 3,
+  "stage1_loss": "rec+.15*obs_rec+.05*struct",
+  "stage2_loss": "task+penalty+.15*rec+.005*struct",
+  "selection": "minimum validation MAE across all stages; earliest tie",
+  "warmstart": "read-only option1 pure M1 backbone, same unit",
+  "loss": "finite-label L1 prediction; smooth_l1 reconstruction",
+  "strides": {
+    "ETTh1": [
+      2,
+      2,
+      4,
+      64
+    ],
+    "AQShunyi": [
+      2,
+      2,
+      4,
+      64
+    ],
+    "Weather": [
+      4,
+      4,
+      8,
+      64
+    ],
+    "AQBeijing66": [
+      4,
+      4,
+      8,
+      32
+    ],
+    "AQBeijing_Heldout66": [
+      4,
+      4,
+      8,
+      32
+    ]
+  },
+  "augmentation": {
+    "C1": 0.25,
+    "O1": 0.5,
+    "O2": 0.5,
+    "RealBlock": 0.5,
+    "block": [
+      32,
+      96
+    ],
+    "rng": "seed+epoch*100000+batch_index"
+  },
+  "B2": "document exact grouped 3-layer convolution; 545*N parameters; observed identity; no slow statistics",
+  "M2": "one tau per channel, initial effective tau=48; 192 valid historical points",
+  "diagnostic": "17 graph-soft fixed epoch4 checkpoints; graph-hard main only",
+  "bootstrap": {
+    "replicates": 10000,
+    "block_steps": 384,
+    "method": "circular paired moving blocks; same time indices across models AND seeds within dataset/scenario",
+    "p": "two-sided sign-tail plus-one",
+    "primary_holm_hypotheses": 2,
+    "equal_cell_weight": true,
+    "indices": "read-only original indices; separate 2,4,15 hypothesis families"
+  },
+  "primary_family": [
+    {
+      "id": "K1_M1_Ch3_Clip",
+      "criterion": "K1",
+      "cells": [
+        [
+          "ETTh1",
+          "C1",
+          2021
+        ],
+        [
+          "ETTh1",
+          "C1",
+          2022
+        ],
+        [
+          "ETTh1",
+          "C1",
+          2023
+        ],
+        [
+          "AQShunyi",
+          "C1",
+          2021
+        ],
+        [
+          "AQShunyi",
+          "C1",
+          2022
+        ],
+        [
+          "AQShunyi",
+          "C1",
+          2023
+        ],
+        [
+          "Weather",
+          "C1",
+          2021
+        ],
+        [
+          "Weather",
+          "C1",
+          2022
+        ],
+        [
+          "Weather",
+          "C1",
+          2023
+        ]
+      ],
+      "target": "M1_Ch3_Clip",
+      "baseline": "M0_DUET_ffill",
+      "metric": "mse"
+    },
+    {
+      "id": "K1_M2_Ch3_SlowBase",
+      "criterion": "K1",
+      "cells": [
+        [
+          "ETTh1",
+          "C1",
+          2021
+        ],
+        [
+          "ETTh1",
+          "C1",
+          2022
+        ],
+        [
+          "ETTh1",
+          "C1",
+          2023
+        ],
+        [
+          "AQShunyi",
+          "C1",
+          2021
+        ],
+        [
+          "AQShunyi",
+          "C1",
+          2022
+        ],
+        [
+          "AQShunyi",
+          "C1",
+          2023
+        ],
+        [
+          "Weather",
+          "C1",
+          2021
+        ],
+        [
+          "Weather",
+          "C1",
+          2022
+        ],
+        [
+          "Weather",
+          "C1",
+          2023
+        ]
+      ],
+      "target": "M2_Ch3_SlowBase",
+      "baseline": "M0_DUET_ffill",
+      "metric": "mse"
+    },
+    {
+      "id": "K2_six",
+      "criterion": "K2",
+      "cells": [
+        [
+          "AQShunyi",
+          "O1",
+          2021
+        ],
+        [
+          "Weather",
+          "O1",
+          2021
+        ],
+        [
+          "AQBeijing_Heldout66",
+          "O1",
+          2021
+        ],
+        [
+          "AQShunyi",
+          "O2",
+          2021
+        ],
+        [
+          "Weather",
+          "O2",
+          2021
+        ],
+        [
+          "AQBeijing_Heldout66",
+          "O2",
+          2021
+        ]
+      ],
+      "target": "M2_Ch3_SlowBase",
+      "baseline": "M1_Ch3_Clip",
+      "metric": "fault_mse"
+    },
+    {
+      "id": "K2_nine",
+      "criterion": "K2",
+      "cells": [
+        [
+          "AQShunyi",
+          "O2",
+          2021
+        ],
+        [
+          "AQShunyi",
+          "O2",
+          2022
+        ],
+        [
+          "AQShunyi",
+          "O2",
+          2023
+        ],
+        [
+          "Weather",
+          "O2",
+          2021
+        ],
+        [
+          "Weather",
+          "O2",
+          2022
+        ],
+        [
+          "Weather",
+          "O2",
+          2023
+        ],
+        [
+          "AQBeijing_Heldout66",
+          "O2",
+          2021
+        ],
+        [
+          "AQBeijing_Heldout66",
+          "O2",
+          2022
+        ],
+        [
+          "AQBeijing_Heldout66",
+          "O2",
+          2023
+        ]
+      ],
+      "target": "M2_Ch3_SlowBase",
+      "baseline": "M1_Ch3_Clip",
+      "metric": "fault_mse"
+    },
+    {
+      "id": "K3_O1",
+      "criterion": "K3",
+      "cells": [
+        [
+          "AQShunyi",
+          "O1",
+          2021
+        ],
+        [
+          "Weather",
+          "O1",
+          2021
+        ],
+        [
+          "AQBeijing_Heldout66",
+          "O1",
+          2021
+        ]
+      ],
+      "target": "M4_Cluster_Full",
+      "baseline": "M2_Ch3_SlowBase",
+      "metric": "fault_mse"
+    },
+    {
+      "id": "K3_O2",
+      "criterion": "K3",
+      "cells": [
+        [
+          "AQShunyi",
+          "O2",
+          2021
+        ],
+        [
+          "AQShunyi",
+          "O2",
+          2022
+        ],
+        [
+          "AQShunyi",
+          "O2",
+          2023
+        ],
+        [
+          "Weather",
+          "O2",
+          2021
+        ],
+        [
+          "Weather",
+          "O2",
+          2022
+        ],
+        [
+          "Weather",
+          "O2",
+          2023
+        ],
+        [
+          "AQBeijing_Heldout66",
+          "O2",
+          2021
+        ],
+        [
+          "AQBeijing_Heldout66",
+          "O2",
+          2022
+        ],
+        [
+          "AQBeijing_Heldout66",
+          "O2",
+          2023
+        ]
+      ],
+      "target": "M4_Cluster_Full",
+      "baseline": "M2_Ch3_SlowBase",
+      "metric": "fault_mse"
+    },
+    {
+      "id": "K3_RealBlock",
+      "criterion": "K3",
+      "cells": [
+        [
+          "AQBeijing_Heldout66",
+          "RealBlock",
+          2021
+        ]
+      ],
+      "target": "M4_Cluster_Full",
+      "baseline": "M2_Ch3_SlowBase",
+      "metric": "fault_mse"
+    },
+    {
+      "id": "K4_ridge_six_mse",
+      "criterion": "K4",
+      "cells": [
+        [
+          "AQShunyi",
+          "O1",
+          2021
+        ],
+        [
+          "Weather",
+          "O1",
+          2021
+        ],
+        [
+          "AQBeijing_Heldout66",
+          "O1",
+          2021
+        ],
+        [
+          "AQShunyi",
+          "O2",
+          2021
+        ],
+        [
+          "Weather",
+          "O2",
+          2021
+        ],
+        [
+          "AQBeijing_Heldout66",
+          "O2",
+          2021
+        ]
+      ],
+      "target": "M4_Cluster_Full",
+      "baseline": "B3_CrossRidge_DUET",
+      "metric": "mse"
+    },
+    {
+      "id": "K4_ridge_six_fault_mse",
+      "criterion": "K4",
+      "cells": [
+        [
+          "AQShunyi",
+          "O1",
+          2021
+        ],
+        [
+          "Weather",
+          "O1",
+          2021
+        ],
+        [
+          "AQBeijing_Heldout66",
+          "O1",
+          2021
+        ],
+        [
+          "AQShunyi",
+          "O2",
+          2021
+        ],
+        [
+          "Weather",
+          "O2",
+          2021
+        ],
+        [
+          "AQBeijing_Heldout66",
+          "O2",
+          2021
+        ]
+      ],
+      "target": "M4_Cluster_Full",
+      "baseline": "B3_CrossRidge_DUET",
+      "metric": "fault_mse"
+    },
+    {
+      "id": "K4_ridge_nine_mse",
+      "criterion": "K4",
+      "cells": [
+        [
+          "AQShunyi",
+          "O2",
+          2021
+        ],
+        [
+          "AQShunyi",
+          "O2",
+          2022
+        ],
+        [
+          "AQShunyi",
+          "O2",
+          2023
+        ],
+        [
+          "Weather",
+          "O2",
+          2021
+        ],
+        [
+          "Weather",
+          "O2",
+          2022
+        ],
+        [
+          "Weather",
+          "O2",
+          2023
+        ],
+        [
+          "AQBeijing_Heldout66",
+          "O2",
+          2021
+        ],
+        [
+          "AQBeijing_Heldout66",
+          "O2",
+          2022
+        ],
+        [
+          "AQBeijing_Heldout66",
+          "O2",
+          2023
+        ]
+      ],
+      "target": "M4_Cluster_Full",
+      "baseline": "B3_CrossRidge_DUET",
+      "metric": "mse"
+    },
+    {
+      "id": "K4_ridge_nine_fault_mse",
+      "criterion": "K4",
+      "cells": [
+        [
+          "AQShunyi",
+          "O2",
+          2021
+        ],
+        [
+          "AQShunyi",
+          "O2",
+          2022
+        ],
+        [
+          "AQShunyi",
+          "O2",
+          2023
+        ],
+        [
+          "Weather",
+          "O2",
+          2021
+        ],
+        [
+          "Weather",
+          "O2",
+          2022
+        ],
+        [
+          "Weather",
+          "O2",
+          2023
+        ],
+        [
+          "AQBeijing_Heldout66",
+          "O2",
+          2021
+        ],
+        [
+          "AQBeijing_Heldout66",
+          "O2",
+          2022
+        ],
+        [
+          "AQBeijing_Heldout66",
+          "O2",
+          2023
+        ]
+      ],
+      "target": "M4_Cluster_Full",
+      "baseline": "B3_CrossRidge_DUET",
+      "metric": "fault_mse"
+    },
+    {
+      "id": "K4_ctf_six_mse",
+      "criterion": "K4",
+      "cells": [
+        [
+          "AQShunyi",
+          "O1",
+          2021
+        ],
+        [
+          "Weather",
+          "O1",
+          2021
+        ],
+        [
+          "AQBeijing_Heldout66",
+          "O1",
+          2021
+        ],
+        [
+          "AQShunyi",
+          "O2",
+          2021
+        ],
+        [
+          "Weather",
+          "O2",
+          2021
+        ],
+        [
+          "AQBeijing_Heldout66",
+          "O2",
+          2021
+        ]
+      ],
+      "target": "M4_Cluster_Full",
+      "baseline": "ChannelTokenFormer",
+      "metric": "mse"
+    },
+    {
+      "id": "K4_ctf_six_fault_mse",
+      "criterion": "K4",
+      "cells": [
+        [
+          "AQShunyi",
+          "O1",
+          2021
+        ],
+        [
+          "Weather",
+          "O1",
+          2021
+        ],
+        [
+          "AQBeijing_Heldout66",
+          "O1",
+          2021
+        ],
+        [
+          "AQShunyi",
+          "O2",
+          2021
+        ],
+        [
+          "Weather",
+          "O2",
+          2021
+        ],
+        [
+          "AQBeijing_Heldout66",
+          "O2",
+          2021
+        ]
+      ],
+      "target": "M4_Cluster_Full",
+      "baseline": "ChannelTokenFormer",
+      "metric": "fault_mse"
+    },
+    {
+      "id": "K7_fault_mse",
+      "criterion": "K7",
+      "cells": [
+        [
+          "AQBeijing_Heldout66",
+          "RealBlock",
+          2021
+        ]
+      ],
+      "target": "M4_Cluster_Full",
+      "baseline": "B3_CrossRidge_DUET",
+      "metric": "fault_mse"
+    },
+    {
+      "id": "K7_reconstruction_mse",
+      "criterion": "K7",
+      "cells": [
+        [
+          "AQBeijing_Heldout66",
+          "RealBlock",
+          2021
+        ]
+      ],
+      "target": "M4_Cluster_Full",
+      "baseline": "B3_CrossRidge_DUET",
+      "metric": "reconstruction_mse"
+    }
+  ],
+  "decisions": {
+    "K1_mse_gain": 0.03,
+    "K1_C1_M2_tolerance": 0.005,
+    "K2_fault_gain": 0.12,
+    "B2_practical_tie": 0.01,
+    "K3_fault_gain": 0.05,
+    "K5_relation_saving": 0.35,
+    "K5_mse_tolerance": 0.01,
+    "K5_active": "strictly higher mean active cluster count across four structure cells",
+    "K5_fault": "mean relative fault gain vs Hard >=0 across four cells",
+    "K6_tolerance": 0.01,
+    "K6_reference": "C1 mse vs M2; other 13 cells healthy vs M1; M4 vs M2 additional diagnostic",
+    "K7": "fault and reconstruction strict M4<M2<M1; M4 vs Ridge on both endpoints significant"
+  },
+  "timing": "no hard limit, preserve full budget and all origins; foreign GPU load logged",
+  "expected_unique": 21,
+  "models": [
+    "M4_GraphOverlap_Full",
+    "M4_GraphOverlap_Hard"
+  ],
+  "comparison": "graph-weighted within-cluster aggregation; original initial trainable states unchanged",
+  "graph": {
+    "source": "training-only absolute correlation; zero diagonal",
+    "learnable": false,
+    "aggregation": "graph weighted mean times original den/(den+1e-5)",
+    "zero_support": "original unweighted cluster aggregation",
+    "confidence": "original unweighted support, unchanged",
+    "initialization": "original farthest-first; no spectral init"
+  },
+  "primary_comparison": [
+    {
+      "id": "new_vs_old_mse",
+      "metric": "mse",
+      "cells": 17
+    },
+    {
+      "id": "new_vs_old_fault",
+      "metric": "fault_mse",
+      "cells": 14
+    }
+  ],
+  "factorial_family": [
+    "graph_hard_fault",
+    "graph_soft_fault",
+    "overlap_with_graph_fault",
+    "interaction_fault"
+  ],
+  "interaction": "((S-GS)-(H-GH))/H; mean four cells",
+  "recommendation": {
+    "improvement": 0.01,
+    "tolerated_degradation": 0.01,
+    "retain_positive_M2_fault": [
+      "O1",
+      "O2",
+      "RealBlock"
+    ],
+    "automatic_switch": false
+  },
+  "document_policy": "new probe reports only; thesis documents and all historical results immutable"
+}

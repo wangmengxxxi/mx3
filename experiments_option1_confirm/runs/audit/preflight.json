@@ -1,0 +1,15 @@
+{
+  "expected_tasks": 106,
+  "diagnostics": 34,
+  "primary_hypotheses": 15,
+  "bootstrap": 10000,
+  "min_holm_p": 0.0029997000299970002,
+  "smoke_seconds": 3.6163016999998945,
+  "estimated_minutes": [
+    120,
+    180
+  ],
+  "hard_cap": false,
+  "protected_unchanged": true,
+  "formal_tokens": 0
+}

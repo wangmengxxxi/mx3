@@ -1,0 +1,30 @@
+{
+  "all_passed": true,
+  "tables": [
+    {
+      "table": "表1_C1三种子.csv",
+      "rows": 12,
+      "tex_rows_match": true
+    },
+    {
+      "table": "表2_O1_O2对比与三种子.csv",
+      "rows": 45,
+      "tex_rows_match": true
+    },
+    {
+      "table": "表3_递进与结构审计.csv",
+      "rows": 48,
+      "tex_rows_match": true
+    },
+    {
+      "table": "表4_RealBlock.csv",
+      "rows": 7,
+      "tex_rows_match": true
+    }
+  ],
+  "source_lock_unchanged": true,
+  "protected_files": 3367,
+  "report_sha256": "e2e92b4605333c6ba175cdb08171f0d86ebdd3c0e1e7239cb4382ece95c75c65",
+  "summary_sha256": "5f10fca985806729b640f031a038f280e437937f6ffd31ed31ca8bbb8bae49bf",
+  "delivery_wall_minutes": 114.7721271832784
+}

@@ -1,0 +1,3 @@
+id,target,baseline,metric,variant,cells,available,wins,gain,ci_low,ci_high,p,valid_replicates,p_holm,significant_positive
+new_vs_old_mse,M4_GraphOverlap_Full,M4_Cluster_Full,mse,main,17,17,11,0.001817660503175673,-0.0003442694733351826,0.0037792513938584623,0.09199080091990801,10000,0.18398160183981602,False
+new_vs_old_fault,M4_GraphOverlap_Full,M4_Cluster_Full,fault_mse,main,14,14,8,-0.0025048755122017985,-0.008644681101968327,0.002724059878866447,0.3621637836216378,10000,0.3621637836216378,False

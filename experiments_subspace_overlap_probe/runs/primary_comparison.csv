@@ -1,0 +1,3 @@
+id,target,baseline,metric,variant,cells,available,wins,gain,ci_low,ci_high,p,valid_replicates,p_holm,significant_positive
+new_vs_old_mse,M4_Subspace_Full,M4_Cluster_Full,mse,main,17,17,11,0.0010667321758144332,-0.0010646616550130717,0.003245507073138028,0.31596840315968405,10000,0.6147385261473852,False
+new_vs_old_fault,M4_Subspace_Full,M4_Cluster_Full,fault_mse,main,14,14,10,0.004515571628151115,-0.004946215244575998,0.012460118246036196,0.3073692630736926,10000,0.6147385261473852,False

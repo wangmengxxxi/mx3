@@ -1,0 +1,8 @@
+{
+  "all_passed": true,
+  "original15_reproduced": true,
+  "original_K_verdict_reproduced": true,
+  "recommendation_boundaries_passed": true,
+  "synthetic_candidate_alias_used": true,
+  "inference_performed": false
+}

@@ -1,0 +1,11 @@
+DATA_READY Weather__O2__H96__seed2021__M4_Dense_Exact
+EPOCH {"key": "Weather__O2__H96__seed2021__M4_Dense_Exact", "epoch": 0, "stage": "Epoch0", "val_mae": 0.33877594472557065, "best_epoch": 0, "seconds": 0.6054995999984385, "task": 0.0, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "Weather__O2__H96__seed2021__M4_Dense_Exact", "epoch": 1, "stage": "Stage1", "val_mae": 0.3145615583851095, "best_epoch": 1, "seconds": 3.2467252999995253, "task": 0.0, "rec": 0.180416206518809, "structure": 0.0}
+EPOCH {"key": "Weather__O2__H96__seed2021__M4_Dense_Exact", "epoch": 2, "stage": "Stage1", "val_mae": 0.3122227864990624, "best_epoch": 2, "seconds": 5.070904600001086, "task": 0.0, "rec": 0.13645159903292856, "structure": 0.0}
+EPOCH {"key": "Weather__O2__H96__seed2021__M4_Dense_Exact", "epoch": 3, "stage": "Stage1", "val_mae": 0.3118021699169755, "best_epoch": 3, "seconds": 6.8845905999987735, "task": 0.0, "rec": 0.13032692950218916, "structure": 0.0}
+EPOCH {"key": "Weather__O2__H96__seed2021__M4_Dense_Exact", "epoch": 4, "stage": "Stage1", "val_mae": 0.31188271121197775, "best_epoch": 3, "seconds": 8.70134809999945, "task": 0.0, "rec": 0.12654410576861766, "structure": 0.0}
+EPOCH {"key": "Weather__O2__H96__seed2021__M4_Dense_Exact", "epoch": 5, "stage": "Stage2", "val_mae": 0.3083748512701374, "best_epoch": 5, "seconds": 12.622616600001493, "task": 0.327573550451133, "rec": 0.12843240766475597, "structure": 0.0}
+EPOCH {"key": "Weather__O2__H96__seed2021__M4_Dense_Exact", "epoch": 6, "stage": "Stage2", "val_mae": 0.31043934416734087, "best_epoch": 5, "seconds": 16.439319699999032, "task": 0.32649788570900756, "rec": 0.1382912282521526, "structure": 0.0}
+EPOCH {"key": "Weather__O2__H96__seed2021__M4_Dense_Exact", "epoch": 7, "stage": "Stage2", "val_mae": 0.31107148632580106, "best_epoch": 5, "seconds": 20.242836199999147, "task": 0.3253641434841686, "rec": 0.14212456821567482, "structure": 0.0}
+EPOCH {"key": "Weather__O2__H96__seed2021__M4_Dense_Exact", "epoch": 8, "stage": "Stage2", "val_mae": 0.3135135381385139, "best_epoch": 5, "seconds": 24.035883199998352, "task": 0.32458781202634174, "rec": 0.15108665554887718, "structure": 0.0}
+TEST_LOCKED Weather__O2__H96__seed2021__M4_Dense_Exact 0.1789132691236638 0.23233534907252695

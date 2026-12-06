@@ -1,0 +1,6 @@
+{
+  "formal_training_started": false,
+  "initial_gate_assertion": "7-channel hard partition had singleton clusters and zero coordinate gradient; expected fallback behavior",
+  "resolution": "verify fallback on singleton clusters, then nonzero coordinate gradients on controlled multi-peer hard cluster; model formula unchanged",
+  "formal_retries": 0
+}

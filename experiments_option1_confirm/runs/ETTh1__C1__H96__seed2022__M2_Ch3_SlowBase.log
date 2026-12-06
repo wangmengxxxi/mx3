@@ -1,0 +1,12 @@
+DATA_READY ETTh1__C1__H96__seed2022__M2_Ch3_SlowBase
+EPOCH {"key": "ETTh1__C1__H96__seed2022__M2_Ch3_SlowBase", "epoch": 0, "stage": "Epoch0", "val_mae": 0.3973322695072084, "best_epoch": 0, "seconds": 0.503558599997632, "task": 0.0, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "ETTh1__C1__H96__seed2022__M2_Ch3_SlowBase", "epoch": 1, "stage": "Stage1", "val_mae": 0.3973284071923625, "best_epoch": 1, "seconds": 1.7177632999992056, "task": 0.0, "rec": 0.22892546194030883, "structure": 0.0}
+EPOCH {"key": "ETTh1__C1__H96__seed2022__M2_Ch3_SlowBase", "epoch": 2, "stage": "Stage1", "val_mae": 0.39732341087365997, "best_epoch": 2, "seconds": 2.1078412999995635, "task": 0.0, "rec": 0.22767733164290163, "structure": 0.0}
+EPOCH {"key": "ETTh1__C1__H96__seed2022__M2_Ch3_SlowBase", "epoch": 3, "stage": "Stage1", "val_mae": 0.39731737754987556, "best_epoch": 3, "seconds": 2.507924399997137, "task": 0.0, "rec": 0.2283743034968985, "structure": 0.0}
+EPOCH {"key": "ETTh1__C1__H96__seed2022__M2_Ch3_SlowBase", "epoch": 4, "stage": "Stage1", "val_mae": 0.3973127568809732, "best_epoch": 4, "seconds": 2.928870999996434, "task": 0.0, "rec": 0.22745199168616154, "structure": 0.0}
+EPOCH {"key": "ETTh1__C1__H96__seed2022__M2_Ch3_SlowBase", "epoch": 5, "stage": "Stage2", "val_mae": 0.3936279921194386, "best_epoch": 5, "seconds": 4.509712699997181, "task": 0.42683881552929576, "rec": 0.22742628559787223, "structure": 0.0}
+EPOCH {"key": "ETTh1__C1__H96__seed2022__M2_Ch3_SlowBase", "epoch": 6, "stage": "Stage2", "val_mae": 0.3931967990573666, "best_epoch": 6, "seconds": 5.948866399998224, "task": 0.4225457545290602, "rec": 0.22825636033048022, "structure": 0.0}
+EPOCH {"key": "ETTh1__C1__H96__seed2022__M2_Ch3_SlowBase", "epoch": 7, "stage": "Stage2", "val_mae": 0.393246998568679, "best_epoch": 6, "seconds": 7.36547839999912, "task": 0.42080050484931214, "rec": 0.22752773745896968, "structure": 0.0}
+EPOCH {"key": "ETTh1__C1__H96__seed2022__M2_Ch3_SlowBase", "epoch": 8, "stage": "Stage2", "val_mae": 0.39326757818143565, "best_epoch": 6, "seconds": 8.776279999998224, "task": 0.41899786096938113, "rec": 0.22868355950142474, "structure": 0.0}
+EPOCH {"key": "ETTh1__C1__H96__seed2022__M2_Ch3_SlowBase", "epoch": 9, "stage": "Stage2", "val_mae": 0.39323804293635595, "best_epoch": 6, "seconds": 10.175304499996855, "task": 0.41605620815398847, "rec": 0.2280893623828888, "structure": 0.0}
+TEST_LOCKED ETTh1__C1__H96__seed2022__M2_Ch3_SlowBase 0.48516272564044527 None

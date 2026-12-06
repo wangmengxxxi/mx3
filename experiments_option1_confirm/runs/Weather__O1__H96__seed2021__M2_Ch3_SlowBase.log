@@ -1,0 +1,12 @@
+DATA_READY Weather__O1__H96__seed2021__M2_Ch3_SlowBase
+EPOCH {"key": "Weather__O1__H96__seed2021__M2_Ch3_SlowBase", "epoch": 0, "stage": "Epoch0", "val_mae": 0.31005796522011025, "best_epoch": 0, "seconds": 0.5687275000018417, "task": 0.0, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "Weather__O1__H96__seed2021__M2_Ch3_SlowBase", "epoch": 1, "stage": "Stage1", "val_mae": 0.31006406746295284, "best_epoch": 0, "seconds": 2.1015660999983083, "task": 0.0, "rec": 0.1802441089724501, "structure": 0.0}
+EPOCH {"key": "Weather__O1__H96__seed2021__M2_Ch3_SlowBase", "epoch": 2, "stage": "Stage1", "val_mae": 0.3099893648699699, "best_epoch": 2, "seconds": 2.848971100000199, "task": 0.0, "rec": 0.17936372105032206, "structure": 0.0}
+EPOCH {"key": "Weather__O1__H96__seed2021__M2_Ch3_SlowBase", "epoch": 3, "stage": "Stage1", "val_mae": 0.30993320147547404, "best_epoch": 3, "seconds": 3.656106099999306, "task": 0.0, "rec": 0.17983064469363955, "structure": 0.0}
+EPOCH {"key": "Weather__O1__H96__seed2021__M2_Ch3_SlowBase", "epoch": 4, "stage": "Stage1", "val_mae": 0.3099014706362575, "best_epoch": 4, "seconds": 4.474605999999767, "task": 0.0, "rec": 0.18007687303341097, "structure": 0.0}
+EPOCH {"key": "Weather__O1__H96__seed2021__M2_Ch3_SlowBase", "epoch": 5, "stage": "Stage2", "val_mae": 0.3011791380578129, "best_epoch": 5, "seconds": 7.382423800001561, "task": 0.3302920504162709, "rec": 0.18051244308137232, "structure": 0.0}
+EPOCH {"key": "Weather__O1__H96__seed2021__M2_Ch3_SlowBase", "epoch": 6, "stage": "Stage2", "val_mae": 0.299095211270975, "best_epoch": 6, "seconds": 10.124542599998676, "task": 0.32487683474189705, "rec": 0.1805659770551655, "structure": 0.0}
+EPOCH {"key": "Weather__O1__H96__seed2021__M2_Ch3_SlowBase", "epoch": 7, "stage": "Stage2", "val_mae": 0.30036388032321315, "best_epoch": 6, "seconds": 12.859961499998462, "task": 0.3219747795826859, "rec": 0.1807873747828934, "structure": 0.0}
+EPOCH {"key": "Weather__O1__H96__seed2021__M2_Ch3_SlowBase", "epoch": 8, "stage": "Stage2", "val_mae": 0.29960859965091863, "best_epoch": 6, "seconds": 15.604366499999742, "task": 0.32006600747505826, "rec": 0.18045520720382532, "structure": 0.0}
+EPOCH {"key": "Weather__O1__H96__seed2021__M2_Ch3_SlowBase", "epoch": 9, "stage": "Stage2", "val_mae": 0.29966354173584614, "best_epoch": 6, "seconds": 18.324021899999934, "task": 0.3183991517871618, "rec": 0.1800266539471017, "structure": 0.0}
+TEST_LOCKED Weather__O1__H96__seed2021__M2_Ch3_SlowBase 0.1759780009165604 0.2027814546267771

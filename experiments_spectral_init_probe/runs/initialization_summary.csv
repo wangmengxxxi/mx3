@@ -1,0 +1,18 @@
+key,group_sizes,assignment_agreement,initial_active_clusters,final_active_clusters
+ETTh1__C1__H96__seed2021__M4_Cluster_SpectralInit,"[2, 2, 1, 1, 1]",1.0,5,4
+AQShunyi__C1__H96__seed2021__M4_Cluster_SpectralInit,"[3, 1, 2, 3, 1, 1]",1.0,6,5
+Weather__C1__H96__seed2021__M4_Cluster_SpectralInit,"[2, 5, 4, 3, 2, 2, 3]",1.0,7,7
+AQShunyi__O1__H96__seed2021__M4_Cluster_SpectralInit,"[3, 1, 2, 3, 1, 1]",1.0,6,5
+Weather__O1__H96__seed2021__M4_Cluster_SpectralInit,"[2, 5, 4, 3, 2, 2, 3]",1.0,7,7
+AQBeijing_Heldout66__O1__H96__seed2021__M4_Cluster_SpectralInit,"[12, 6, 6, 6, 6, 6, 6, 6, 3, 6, 3]",1.0,11,11
+AQShunyi__O2__H96__seed2021__M4_Cluster_SpectralInit,"[3, 1, 2, 3, 1, 1]",1.0,6,5
+Weather__O2__H96__seed2021__M4_Cluster_SpectralInit,"[2, 5, 4, 3, 2, 2, 3]",1.0,7,6
+AQBeijing_Heldout66__O2__H96__seed2021__M4_Cluster_SpectralInit,"[12, 6, 6, 6, 6, 6, 6, 6, 3, 6, 3]",1.0,11,11
+AQBeijing66__O2__H96__seed2021__M4_Cluster_SpectralInit,"[10, 6, 5, 5, 6, 6, 6, 6, 6, 6, 4]",1.0,11,11
+AQShunyi__O2__H96__seed2022__M4_Cluster_SpectralInit,"[3, 1, 2, 3, 1, 1]",1.0,6,5
+AQShunyi__O2__H96__seed2023__M4_Cluster_SpectralInit,"[3, 1, 2, 3, 1, 1]",1.0,6,5
+Weather__O2__H96__seed2022__M4_Cluster_SpectralInit,"[2, 5, 4, 3, 2, 2, 3]",1.0,7,6
+Weather__O2__H96__seed2023__M4_Cluster_SpectralInit,"[2, 5, 4, 3, 2, 2, 3]",1.0,7,7
+AQBeijing_Heldout66__O2__H96__seed2022__M4_Cluster_SpectralInit,"[12, 6, 6, 6, 6, 6, 6, 6, 3, 6, 3]",1.0,11,11
+AQBeijing_Heldout66__O2__H96__seed2023__M4_Cluster_SpectralInit,"[12, 6, 6, 6, 6, 6, 6, 6, 3, 6, 3]",1.0,11,11
+AQBeijing_Heldout66__RealBlock__H96__seed2021__M4_Cluster_SpectralInit,"[12, 6, 6, 6, 6, 6, 6, 6, 3, 6, 3]",1.0,11,11

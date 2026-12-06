@@ -1,0 +1,14 @@
+% UTF-8; include with booktabs and a Chinese-capable LaTeX setup.
+\begin{tabular}{lllllllllllllllllll}
+\toprule
+dataset & scenario & seed & model & mse & mae & fault\_mse & healthy\_mse & collaborator\_parameters & total\_relation\_parameters & total\_model\_parameters & train\_seconds & inference\_ms\_per\_origin & peak\_memory\_mb & best\_epoch & selected\_stage & reconstruction\_mse & fault\_count & reconstruction\_count \\
+\midrule
+AQBeijing\_Heldout66 & RealBlock & 2021 & M1\_Ch3\_Clip & 0.860245 & 0.502187 & 1.295351 & 0.790255 & 0 & 0 & 4681301 & 35.670878 & 3.826175 & 446.268555 & 3 & Base & 1.407485 & 627456 & 1062149 \\
+AQBeijing\_Heldout66 & RealBlock & 2021 & B2\_Fair\_MaskAug & 0.785882 & 0.493457 & 1.104593 & 0.735601 & 35970 & 0 & 4717271 & 41.320369 & 4.498532 & 504.507812 & 5 & Stage2 & 1.270137 & 627456 & 1062149 \\
+AQBeijing\_Heldout66 & RealBlock & 2021 & M2\_Ch3\_SlowBase & 0.757188 & 0.475039 & 0.953055 & 0.723394 & 66 & 0 & 4681367 & 29.940006 & 3.775012 & 451.184570 & 5 & Stage2 & 0.884193 & 627456 & 1062149 \\
+AQBeijing\_Heldout66 & RealBlock & 2021 & B3\_CrossRidge\_DUET & 0.785403 & 0.478735 & 0.910114 & 0.763338 & 0 & 0 & 4681301 & 38.205686 & 3.676937 & 453.200684 & 3 & Base & 0.608898 & 627456 & 1062149 \\
+AQBeijing\_Heldout66 & RealBlock & 2021 & M4\_Dense\_Exact & 0.730751 & 0.462920 & 0.824631 & 0.714862 & 53132 & 4422 & 4734433 & 53.609118 & 5.428544 & 643.870117 & 5 & Stage2 & 0.420291 & 627456 & 1062149 \\
+AQBeijing\_Heldout66 & RealBlock & 2021 & M4\_Cluster\_Hard & 0.774126 & 0.472688 & 0.861191 & 0.759083 & 77112 & 2530 & 4758413 & 143.295017 & 6.384908 & 1800.521973 & 3 & Stage1 & 0.496561 & 627456 & 1062149 \\
+AQBeijing\_Heldout66 & RealBlock & 2021 & M4\_Cluster\_Full & 0.730401 & 0.463142 & 0.816092 & 0.715960 & 77112 & 2530 & 4758413 & 166.321721 & 6.185416 & 1799.954590 & 5 & Stage2 & 0.409614 & 627456 & 1062149 \\
+\bottomrule
+\end{tabular}

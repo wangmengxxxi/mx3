@@ -1,0 +1,29 @@
+% UTF-8; include with booktabs and a Chinese-capable LaTeX setup.
+\begin{tabular}{llllllllllllllllll}
+\toprule
+dataset & scenario & model & mse\_mean & mse\_std & mse\_count & mae\_mean & mae\_std & mae\_count & fault\_mse\_mean & fault\_mse\_std & fault\_mse\_count & healthy\_mse\_mean & healthy\_mse\_std & healthy\_mse\_count & reconstruction\_mse\_mean & reconstruction\_mse\_std & reconstruction\_mse\_count \\
+\midrule
+AQBeijing66 & O2 & M4\_Cluster\_Full & 0.733072 & -- & 1 & 0.476323 & -- & 1 & 0.761083 & -- & 1 & 0.723644 & -- & 1 & -- & -- & 0 \\
+AQBeijing66 & O2 & M4\_Subspace\_Full & 0.732776 & -- & 1 & 0.476250 & -- & 1 & 0.757672 & -- & 1 & 0.724397 & -- & 1 & -- & -- & 0 \\
+AQBeijing\_Heldout66 & O1 & M4\_Cluster\_Full & 0.764613 & -- & 1 & 0.470996 & -- & 1 & 0.791090 & -- & 1 & 0.759250 & -- & 1 & -- & -- & 0 \\
+AQBeijing\_Heldout66 & O1 & M4\_Subspace\_Full & 0.764659 & -- & 1 & 0.471216 & -- & 1 & 0.789733 & -- & 1 & 0.759581 & -- & 1 & -- & -- & 0 \\
+AQBeijing\_Heldout66 & O2 & M4\_Cluster\_Full & 0.749348 & 0.006829 & 3 & 0.470413 & 0.002703 & 3 & 0.782677 & 0.064541 & 3 & 0.737901 & 0.017400 & 3 & -- & -- & 0 \\
+AQBeijing\_Heldout66 & O2 & M4\_Subspace\_Full & 0.748980 & 0.006946 & 3 & 0.470266 & 0.002664 & 3 & 0.781647 & 0.064022 & 3 & 0.737754 & 0.017953 & 3 & -- & -- & 0 \\
+AQBeijing\_Heldout66 & RealBlock & M4\_Cluster\_Full & 0.730401 & -- & 1 & 0.463142 & -- & 1 & 0.816092 & -- & 1 & 0.715960 & -- & 1 & 0.409614 & -- & 1 \\
+AQBeijing\_Heldout66 & RealBlock & M4\_Subspace\_Full & 0.730263 & -- & 1 & 0.463356 & -- & 1 & 0.817113 & -- & 1 & 0.715422 & -- & 1 & 0.410831 & -- & 1 \\
+AQShunyi & C1 & M4\_Cluster\_Full & 0.686933 & -- & 1 & 0.480659 & -- & 1 & -- & -- & 0 & 0.686933 & -- & 1 & -- & -- & 0 \\
+AQShunyi & C1 & M4\_Subspace\_Full & 0.683953 & -- & 1 & 0.479921 & -- & 1 & -- & -- & 0 & 0.683953 & -- & 1 & -- & -- & 0 \\
+AQShunyi & O1 & M4\_Cluster\_Full & 0.697453 & -- & 1 & 0.485167 & -- & 1 & 0.942789 & -- & 1 & 0.652630 & -- & 1 & -- & -- & 0 \\
+AQShunyi & O1 & M4\_Subspace\_Full & 0.699334 & -- & 1 & 0.485022 & -- & 1 & 0.947015 & -- & 1 & 0.654082 & -- & 1 & -- & -- & 0 \\
+AQShunyi & O2 & M4\_Cluster\_Full & 0.701425 & 0.008616 & 3 & 0.487864 & 0.002419 & 3 & 0.688376 & 0.081695 & 3 & 0.705017 & 0.034298 & 3 & -- & -- & 0 \\
+AQShunyi & O2 & M4\_Subspace\_Full & 0.700469 & 0.010327 & 3 & 0.488109 & 0.001230 & 3 & 0.683621 & 0.076703 & 3 & 0.705284 & 0.035138 & 3 & -- & -- & 0 \\
+ETTh1 & C1 & M4\_Cluster\_Full & 0.483371 & -- & 1 & 0.476331 & -- & 1 & -- & -- & 0 & 0.483371 & -- & 1 & -- & -- & 0 \\
+ETTh1 & C1 & M4\_Subspace\_Full & 0.482449 & -- & 1 & 0.475166 & -- & 1 & -- & -- & 0 & 0.482449 & -- & 1 & -- & -- & 0 \\
+Weather & C1 & M4\_Cluster\_Full & 0.156361 & -- & 1 & 0.195763 & -- & 1 & -- & -- & 0 & 0.156361 & -- & 1 & -- & -- & 0 \\
+Weather & C1 & M4\_Subspace\_Full & 0.156828 & -- & 1 & 0.195528 & -- & 1 & -- & -- & 0 & 0.156828 & -- & 1 & -- & -- & 0 \\
+Weather & O1 & M4\_Cluster\_Full & 0.169411 & -- & 1 & 0.211028 & -- & 1 & 0.172384 & -- & 1 & 0.168814 & -- & 1 & -- & -- & 0 \\
+Weather & O1 & M4\_Subspace\_Full & 0.167816 & -- & 1 & 0.207832 & -- & 1 & 0.176721 & -- & 1 & 0.166027 & -- & 1 & -- & -- & 0 \\
+Weather & O2 & M4\_Cluster\_Full & 0.189128 & 0.013395 & 3 & 0.223439 & 0.005004 & 3 & 0.262021 & 0.027070 & 3 & 0.165370 & 0.009976 & 3 & -- & -- & 0 \\
+Weather & O2 & M4\_Subspace\_Full & 0.188954 & 0.012402 & 3 & 0.224351 & 0.003132 & 3 & 0.256302 & 0.025861 & 3 & 0.166992 & 0.008328 & 3 & -- & -- & 0 \\
+\bottomrule
+\end{tabular}

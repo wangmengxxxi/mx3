@@ -1,0 +1,6 @@
+# Preserve archived experiment bytes so recorded SHA-256 hashes survive checkout.
+experiments_option1_confirm/** -text
+experiments_spectral_init_probe/** -text
+experiments_graph_overlap_probe/** -text
+experiments_subspace_overlap_probe/** -text
+literature_followup_20261206/** -text

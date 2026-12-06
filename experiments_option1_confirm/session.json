@@ -1,0 +1,13 @@
+{
+  "start_unix": 1796459289.3446863,
+  "protected": [
+    "code",
+    "datasets",
+    "experiments_mvp",
+    "experiments_cluster_tta",
+    "experiments_channel_cluster_s4",
+    "experiments_thesis_readiness",
+    "experiments_supplement_stageA"
+  ],
+  "gpu_initial": "Sat Dec  5 16:28:20 2026       \n+-----------------------------------------------------------------------------------------+\n| NVIDIA-SMI 610.88                 KMD Version: 610.88        CUDA UMD Version: 13.3     |\n+-----------------------------------------+------------------------+----------------------+\n| GPU  Name                  Driver-Model | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n|                                         |                        |               MIG M. |\n|=========================================+========================+======================|\n|   0  NVIDIA GeForce RTX 5060      WDDM  |   00000000:01:00.0 Off |                  N/A |\n| 50%   61C    P0             95W /  145W |    4725MiB /   8151MiB |     78%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n\n+-----------------------------------------------------------------------------------------+\n| Processes:                                                                              |\n|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n|        ID   ID                                                               Usage      |\n|=========================================================================================|\n|    0   N/A  N/A           11636    C+G   ...GameViewer\\bin\\GameViewer.exe      N/A      |\n|    0   N/A  N/A           16280    C+G   D:\\software\\steam\\steam.exe           N/A      |\n|    0   N/A  N/A           19320    C+G   D:\\software\\oopz\\oopz.exe             N/A      |\n|    0   N/A  N/A           31032    C+G   ...\\Apex Legends\\r5apex_dx12.exe      N/A      |\n+-----------------------------------------------------------------------------------------+\n"
+}

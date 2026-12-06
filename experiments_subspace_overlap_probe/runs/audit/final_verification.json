@@ -1,0 +1,285 @@
+{
+  "all_passed": true,
+  "new_trains": 25,
+  "new_test_sessions": 25,
+  "diagnostics": 17,
+  "diagnostics_reused": 4,
+  "old_models_retrained": 0,
+  "formal_retries": 0,
+  "protected_files": 4897,
+  "source_lock_unchanged": true,
+  "checks": [
+    {
+      "key": "ETTh1__C1__H96__seed2021__M4_Subspace_Full",
+      "all_origins": true,
+      "all_counts_match_original": true,
+      "validation_selection": true,
+      "pure_m1": true,
+      "frozen_stage1": true,
+      "initialization": true
+    },
+    {
+      "key": "AQShunyi__C1__H96__seed2021__M4_Subspace_Full",
+      "all_origins": true,
+      "all_counts_match_original": true,
+      "validation_selection": true,
+      "pure_m1": true,
+      "frozen_stage1": true,
+      "initialization": true
+    },
+    {
+      "key": "Weather__C1__H96__seed2021__M4_Subspace_Full",
+      "all_origins": true,
+      "all_counts_match_original": true,
+      "validation_selection": true,
+      "pure_m1": true,
+      "frozen_stage1": true,
+      "initialization": true
+    },
+    {
+      "key": "AQShunyi__O1__H96__seed2021__M4_Subspace_Full",
+      "all_origins": true,
+      "all_counts_match_original": true,
+      "validation_selection": true,
+      "pure_m1": true,
+      "frozen_stage1": true,
+      "initialization": true
+    },
+    {
+      "key": "Weather__O1__H96__seed2021__M4_Subspace_Full",
+      "all_origins": true,
+      "all_counts_match_original": true,
+      "validation_selection": true,
+      "pure_m1": true,
+      "frozen_stage1": true,
+      "initialization": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__O1__H96__seed2021__M4_Subspace_Full",
+      "all_origins": true,
+      "all_counts_match_original": true,
+      "validation_selection": true,
+      "pure_m1": true,
+      "frozen_stage1": true,
+      "initialization": true
+    },
+    {
+      "key": "AQShunyi__O2__H96__seed2021__M4_Subspace_Full",
+      "all_origins": true,
+      "all_counts_match_original": true,
+      "validation_selection": true,
+      "pure_m1": true,
+      "frozen_stage1": true,
+      "initialization": true
+    },
+    {
+      "key": "Weather__O2__H96__seed2021__M4_Subspace_Full",
+      "all_origins": true,
+      "all_counts_match_original": true,
+      "validation_selection": true,
+      "pure_m1": true,
+      "frozen_stage1": true,
+      "initialization": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__O2__H96__seed2021__M4_Subspace_Full",
+      "all_origins": true,
+      "all_counts_match_original": true,
+      "validation_selection": true,
+      "pure_m1": true,
+      "frozen_stage1": true,
+      "initialization": true
+    },
+    {
+      "key": "AQBeijing66__O2__H96__seed2021__M4_Subspace_Full",
+      "all_origins": true,
+      "all_counts_match_original": true,
+      "validation_selection": true,
+      "pure_m1": true,
+      "frozen_stage1": true,
+      "initialization": true
+    },
+    {
+      "key": "AQShunyi__O2__H96__seed2022__M4_Subspace_Full",
+      "all_origins": true,
+      "all_counts_match_original": true,
+      "validation_selection": true,
+      "pure_m1": true,
+      "frozen_stage1": true,
+      "initialization": true
+    },
+    {
+      "key": "AQShunyi__O2__H96__seed2023__M4_Subspace_Full",
+      "all_origins": true,
+      "all_counts_match_original": true,
+      "validation_selection": true,
+      "pure_m1": true,
+      "frozen_stage1": true,
+      "initialization": true
+    },
+    {
+      "key": "Weather__O2__H96__seed2022__M4_Subspace_Full",
+      "all_origins": true,
+      "all_counts_match_original": true,
+      "validation_selection": true,
+      "pure_m1": true,
+      "frozen_stage1": true,
+      "initialization": true
+    },
+    {
+      "key": "Weather__O2__H96__seed2023__M4_Subspace_Full",
+      "all_origins": true,
+      "all_counts_match_original": true,
+      "validation_selection": true,
+      "pure_m1": true,
+      "frozen_stage1": true,
+      "initialization": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__O2__H96__seed2022__M4_Subspace_Full",
+      "all_origins": true,
+      "all_counts_match_original": true,
+      "validation_selection": true,
+      "pure_m1": true,
+      "frozen_stage1": true,
+      "initialization": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__O2__H96__seed2023__M4_Subspace_Full",
+      "all_origins": true,
+      "all_counts_match_original": true,
+      "validation_selection": true,
+      "pure_m1": true,
+      "frozen_stage1": true,
+      "initialization": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__RealBlock__H96__seed2021__M4_Subspace_Full",
+      "all_origins": true,
+      "all_counts_match_original": true,
+      "validation_selection": true,
+      "pure_m1": true,
+      "frozen_stage1": true,
+      "initialization": true
+    },
+    {
+      "key": "Weather__O2__H96__seed2021__M4_Subspace_Hard",
+      "all_origins": true,
+      "all_counts_match_original": true,
+      "validation_selection": true,
+      "pure_m1": true,
+      "frozen_stage1": true,
+      "initialization": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__O2__H96__seed2021__M4_Subspace_Hard",
+      "all_origins": true,
+      "all_counts_match_original": true,
+      "validation_selection": true,
+      "pure_m1": true,
+      "frozen_stage1": true,
+      "initialization": true
+    },
+    {
+      "key": "AQBeijing66__O2__H96__seed2021__M4_Subspace_Hard",
+      "all_origins": true,
+      "all_counts_match_original": true,
+      "validation_selection": true,
+      "pure_m1": true,
+      "frozen_stage1": true,
+      "initialization": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__RealBlock__H96__seed2021__M4_Subspace_Hard",
+      "all_origins": true,
+      "all_counts_match_original": true,
+      "validation_selection": true,
+      "pure_m1": true,
+      "frozen_stage1": true,
+      "initialization": true
+    },
+    {
+      "key": "Weather__O2__H96__seed2021__M4_CapacityPool_Full",
+      "all_origins": true,
+      "all_counts_match_original": true,
+      "validation_selection": true,
+      "pure_m1": true,
+      "frozen_stage1": true,
+      "initialization": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__O2__H96__seed2021__M4_CapacityPool_Full",
+      "all_origins": true,
+      "all_counts_match_original": true,
+      "validation_selection": true,
+      "pure_m1": true,
+      "frozen_stage1": true,
+      "initialization": true
+    },
+    {
+      "key": "AQBeijing66__O2__H96__seed2021__M4_CapacityPool_Full",
+      "all_origins": true,
+      "all_counts_match_original": true,
+      "validation_selection": true,
+      "pure_m1": true,
+      "frozen_stage1": true,
+      "initialization": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__RealBlock__H96__seed2021__M4_CapacityPool_Full",
+      "all_origins": true,
+      "all_counts_match_original": true,
+      "validation_selection": true,
+      "pure_m1": true,
+      "frozen_stage1": true,
+      "initialization": true
+    }
+  ],
+  "tables": [
+    {
+      "name": "表1_新旧17单元.csv",
+      "rows": 34,
+      "tex_matches": true
+    },
+    {
+      "name": "表2_六项问题对照.csv",
+      "rows": 35,
+      "tex_matches": true
+    },
+    {
+      "name": "表3_固定阶段诊断.csv",
+      "rows": 17,
+      "tex_matches": true
+    },
+    {
+      "name": "表4_结构与簇审计.csv",
+      "rows": 46,
+      "tex_matches": true
+    },
+    {
+      "name": "表5_K判据探索.csv",
+      "rows": 7,
+      "tex_matches": true
+    },
+    {
+      "name": "表6_三种子统计.csv",
+      "rows": 22,
+      "tex_matches": true
+    },
+    {
+      "name": "表7_子空间与重叠四组合.csv",
+      "rows": 6,
+      "tex_matches": true
+    },
+    {
+      "name": "表8_站点物理审计.csv",
+      "rows": 12,
+      "tex_matches": true
+    },
+    {
+      "name": "表9_子空间坐标审计.csv",
+      "rows": 216,
+      "tex_matches": true
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+DATA_READY AQBeijing66__O2__H96__seed2021__M4_Dense_Exact
+EPOCH {"key": "AQBeijing66__O2__H96__seed2021__M4_Dense_Exact", "epoch": 0, "stage": "Epoch0", "val_mae": 0.5722050370722563, "best_epoch": 0, "seconds": 0.7540569999982836, "task": 0.0, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "AQBeijing66__O2__H96__seed2021__M4_Dense_Exact", "epoch": 1, "stage": "Stage1", "val_mae": 0.5599632562620596, "best_epoch": 1, "seconds": 5.671770499997365, "task": 0.0, "rec": 0.18213768560848936, "structure": 0.0}
+EPOCH {"key": "AQBeijing66__O2__H96__seed2021__M4_Dense_Exact", "epoch": 2, "stage": "Stage1", "val_mae": 0.5588212143519272, "best_epoch": 2, "seconds": 9.765887499997916, "task": 0.0, "rec": 0.12920208891648896, "structure": 0.0}
+EPOCH {"key": "AQBeijing66__O2__H96__seed2021__M4_Dense_Exact", "epoch": 3, "stage": "Stage1", "val_mae": 0.5584596140036989, "best_epoch": 3, "seconds": 13.849247099999047, "task": 0.0, "rec": 0.11725281896703531, "structure": 0.0}
+EPOCH {"key": "AQBeijing66__O2__H96__seed2021__M4_Dense_Exact", "epoch": 4, "stage": "Stage1", "val_mae": 0.5582951670579976, "best_epoch": 4, "seconds": 17.936137299999245, "task": 0.0, "rec": 0.11160788965942972, "structure": 0.0}
+EPOCH {"key": "AQBeijing66__O2__H96__seed2021__M4_Dense_Exact", "epoch": 5, "stage": "Stage2", "val_mae": 0.5550746911471327, "best_epoch": 5, "seconds": 26.96190039999783, "task": 0.4976773992258841, "rec": 0.12274006609829309, "structure": 0.0}
+EPOCH {"key": "AQBeijing66__O2__H96__seed2021__M4_Dense_Exact", "epoch": 6, "stage": "Stage2", "val_mae": 0.5716769062201756, "best_epoch": 5, "seconds": 35.80693830000018, "task": 0.5040507450777822, "rec": 0.19178952815020897, "structure": 0.0}
+EPOCH {"key": "AQBeijing66__O2__H96__seed2021__M4_Dense_Exact", "epoch": 7, "stage": "Stage2", "val_mae": 0.5997765253843191, "best_epoch": 5, "seconds": 44.684851300000446, "task": 0.5103575005269175, "rec": 0.2798496311559727, "structure": 0.0}
+EPOCH {"key": "AQBeijing66__O2__H96__seed2021__M4_Dense_Exact", "epoch": 8, "stage": "Stage2", "val_mae": 0.5842108629580041, "best_epoch": 5, "seconds": 53.628993499998614, "task": 0.5090771070949694, "rec": 0.3021694897669148, "structure": 0.0}
+TEST_LOCKED AQBeijing66__O2__H96__seed2021__M4_Dense_Exact 0.6906742477219735 0.7448862337512073

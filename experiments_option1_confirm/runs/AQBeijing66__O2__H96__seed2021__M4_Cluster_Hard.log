@@ -1,0 +1,10 @@
+DATA_READY AQBeijing66__O2__H96__seed2021__M4_Cluster_Hard
+EPOCH {"key": "AQBeijing66__O2__H96__seed2021__M4_Cluster_Hard", "epoch": 0, "stage": "Epoch0", "val_mae": 0.5727571887490245, "best_epoch": 0, "seconds": 1.383011300000362, "task": 0.0, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "AQBeijing66__O2__H96__seed2021__M4_Cluster_Hard", "epoch": 1, "stage": "Stage1", "val_mae": 0.560489177899607, "best_epoch": 1, "seconds": 20.191393799999787, "task": 0.0, "rec": 0.17541387981457235, "structure": 0.060010697088004404}
+EPOCH {"key": "AQBeijing66__O2__H96__seed2021__M4_Cluster_Hard", "epoch": 2, "stage": "Stage1", "val_mae": 0.5620273888131547, "best_epoch": 1, "seconds": 38.16492429999926, "task": 0.0, "rec": 0.15335238202236084, "structure": 0.07328870849615617}
+EPOCH {"key": "AQBeijing66__O2__H96__seed2021__M4_Cluster_Hard", "epoch": 3, "stage": "Stage1", "val_mae": 0.5607732935547697, "best_epoch": 1, "seconds": 56.19032719999814, "task": 0.0, "rec": 0.15059542176143037, "structure": 0.07285990747403724}
+EPOCH {"key": "AQBeijing66__O2__H96__seed2021__M4_Cluster_Hard", "epoch": 4, "stage": "Stage1", "val_mae": 0.5605982534838261, "best_epoch": 1, "seconds": 74.21014759999889, "task": 0.0, "rec": 0.14774627975768445, "structure": 0.0713403853563426}
+EPOCH {"key": "AQBeijing66__O2__H96__seed2021__M4_Cluster_Hard", "epoch": 5, "stage": "Stage2", "val_mae": 0.5661451301933373, "best_epoch": 1, "seconds": 97.22410599999785, "task": 0.5040040858753064, "rec": 0.17083425078716577, "structure": 0.07203916333498755}
+EPOCH {"key": "AQBeijing66__O2__H96__seed2021__M4_Cluster_Hard", "epoch": 6, "stage": "Stage2", "val_mae": 0.5978412132723344, "best_epoch": 1, "seconds": 120.13424889999806, "task": 0.5300703636950848, "rec": 0.32869098550050047, "structure": 0.07339291188729372}
+EPOCH {"key": "AQBeijing66__O2__H96__seed2021__M4_Cluster_Hard", "epoch": 7, "stage": "Stage2", "val_mae": 0.590882638978764, "best_epoch": 1, "seconds": 143.1161480999981, "task": 0.5400077582029772, "rec": 0.40672239630010115, "structure": 0.07412518711068243}
+TEST_LOCKED AQBeijing66__O2__H96__seed2021__M4_Cluster_Hard 0.7384440080005017 0.7756542791625397

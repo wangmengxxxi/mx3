@@ -1,0 +1,11 @@
+DATA_READY AQShunyi__O2__H96__seed2021__M2_Ch3_SlowBase
+EPOCH {"key": "AQShunyi__O2__H96__seed2021__M2_Ch3_SlowBase", "epoch": 0, "stage": "Epoch0", "val_mae": 0.5900976308389363, "best_epoch": 0, "seconds": 0.579986500000814, "task": 0.0, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "AQShunyi__O2__H96__seed2021__M2_Ch3_SlowBase", "epoch": 1, "stage": "Stage1", "val_mae": 0.5900360015158982, "best_epoch": 1, "seconds": 2.352203100002953, "task": 0.0, "rec": 0.256876534348383, "structure": 0.0}
+EPOCH {"key": "AQShunyi__O2__H96__seed2021__M2_Ch3_SlowBase", "epoch": 2, "stage": "Stage1", "val_mae": 0.590009450340196, "best_epoch": 2, "seconds": 3.27576880000197, "task": 0.0, "rec": 0.2578523972739724, "structure": 0.0}
+EPOCH {"key": "AQShunyi__O2__H96__seed2021__M2_Ch3_SlowBase", "epoch": 3, "stage": "Stage1", "val_mae": 0.5899774350641969, "best_epoch": 3, "seconds": 4.1847688000016205, "task": 0.0, "rec": 0.2573147612716515, "structure": 0.0}
+EPOCH {"key": "AQShunyi__O2__H96__seed2021__M2_Ch3_SlowBase", "epoch": 4, "stage": "Stage1", "val_mae": 0.5899501134525732, "best_epoch": 4, "seconds": 5.155623700000433, "task": 0.0, "rec": 0.256743599294992, "structure": 0.0}
+EPOCH {"key": "AQShunyi__O2__H96__seed2021__M2_Ch3_SlowBase", "epoch": 5, "stage": "Stage2", "val_mae": 0.5842170144543193, "best_epoch": 5, "seconds": 8.457635099999607, "task": 0.5157341783895543, "rec": 0.2563525604483969, "structure": 0.0}
+EPOCH {"key": "AQShunyi__O2__H96__seed2021__M2_Ch3_SlowBase", "epoch": 6, "stage": "Stage2", "val_mae": 0.5856588275544333, "best_epoch": 5, "seconds": 11.537168500002736, "task": 0.5120533681352725, "rec": 0.25756152442300506, "structure": 0.0}
+EPOCH {"key": "AQShunyi__O2__H96__seed2021__M2_Ch3_SlowBase", "epoch": 7, "stage": "Stage2", "val_mae": 0.5871557168316989, "best_epoch": 5, "seconds": 14.611643100000947, "task": 0.509202330992484, "rec": 0.25728077788627585, "structure": 0.0}
+EPOCH {"key": "AQShunyi__O2__H96__seed2021__M2_Ch3_SlowBase", "epoch": 8, "stage": "Stage2", "val_mae": 0.5909197481350389, "best_epoch": 5, "seconds": 17.644485800003167, "task": 0.5056880514347116, "rec": 0.25738195411821935, "structure": 0.0}
+TEST_LOCKED AQShunyi__O2__H96__seed2021__M2_Ch3_SlowBase 0.7320495384829961 0.6689559174511442

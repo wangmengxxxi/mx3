@@ -1,0 +1,13 @@
+GATES 7
+GATES 11
+GATES 21
+GATES 66
+MEMORY M0_DUET_ffill {'model': 'M0_DUET_ffill', 'peak_mb': 520.5380859375}
+MEMORY M1_Ch3_Clip {'model': 'M1_Ch3_Clip', 'peak_mb': 569.2490234375}
+MEMORY B2_Fair_MaskAug {'model': 'B2_Fair_MaskAug', 'peak_mb': 522.31005859375}
+MEMORY M2_Ch3_SlowBase {'model': 'M2_Ch3_SlowBase', 'peak_mb': 522.05126953125}
+MEMORY B3_CrossRidge_DUET {'model': 'B3_CrossRidge_DUET', 'peak_mb': 568.705078125}
+MEMORY ChannelTokenFormer {'model': 'ChannelTokenFormer', 'peak_mb': 1135.5859375}
+MEMORY M4_Dense_Exact {'model': 'M4_Dense_Exact', 'peak_mb': 811.65625}
+MEMORY M4_Cluster_Hard {'model': 'M4_Cluster_Hard', 'peak_mb': 2018.271484375}
+MEMORY M4_Cluster_Full {'model': 'M4_Cluster_Full', 'peak_mb': 1867.92626953125}

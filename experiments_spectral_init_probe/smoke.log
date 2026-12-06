@@ -1,0 +1,2 @@
+EPOCH {"key": "SMOKE_AQShunyi_O2_SPECTRAL", "epoch": 0, "stage": "Epoch0", "val_mae": 0.5863143452983852, "best_epoch": 0, "seconds": 0.8217128000032972, "task": 0.0, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "SMOKE_AQShunyi_O2_SPECTRAL", "epoch": 1, "stage": "Stage1", "val_mae": 0.5799787076822417, "best_epoch": 1, "seconds": 5.958939299998747, "task": 0.0, "rec": 0.21347243280310904, "structure": 0.004861817522101222}

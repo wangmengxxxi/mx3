@@ -1,0 +1,10 @@
+DATA_READY AQBeijing_Heldout66__O2__H96__seed2023__M2_Ch3_SlowBase
+EPOCH {"key": "AQBeijing_Heldout66__O2__H96__seed2023__M2_Ch3_SlowBase", "epoch": 0, "stage": "Epoch0", "val_mae": 0.5640728953806373, "best_epoch": 0, "seconds": 0.6800914000014018, "task": 0.0, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "AQBeijing_Heldout66__O2__H96__seed2023__M2_Ch3_SlowBase", "epoch": 1, "stage": "Stage1", "val_mae": 0.5640675393717096, "best_epoch": 1, "seconds": 2.632662200001505, "task": 0.0, "rec": 0.2563083004889064, "structure": 0.0}
+EPOCH {"key": "AQBeijing_Heldout66__O2__H96__seed2023__M2_Ch3_SlowBase", "epoch": 2, "stage": "Stage1", "val_mae": 0.5640401280935747, "best_epoch": 2, "seconds": 3.8142594000019017, "task": 0.0, "rec": 0.2564182446109063, "structure": 0.0}
+EPOCH {"key": "AQBeijing_Heldout66__O2__H96__seed2023__M2_Ch3_SlowBase", "epoch": 3, "stage": "Stage1", "val_mae": 0.5640116445931845, "best_epoch": 3, "seconds": 4.996913300001324, "task": 0.0, "rec": 0.2562668487351602, "structure": 0.0}
+EPOCH {"key": "AQBeijing_Heldout66__O2__H96__seed2023__M2_Ch3_SlowBase", "epoch": 4, "stage": "Stage1", "val_mae": 0.5640066304416584, "best_epoch": 4, "seconds": 6.220286600000691, "task": 0.0, "rec": 0.25601308398845934, "structure": 0.0}
+EPOCH {"key": "AQBeijing_Heldout66__O2__H96__seed2023__M2_Ch3_SlowBase", "epoch": 5, "stage": "Stage2", "val_mae": 0.5761166271264726, "best_epoch": 4, "seconds": 12.203817100002198, "task": 0.5027421316551288, "rec": 0.2565298956570201, "structure": 0.0}
+EPOCH {"key": "AQBeijing_Heldout66__O2__H96__seed2023__M2_Ch3_SlowBase", "epoch": 6, "stage": "Stage2", "val_mae": 0.5787226979412959, "best_epoch": 4, "seconds": 18.09413190000123, "task": 0.4978839193339123, "rec": 0.25633119639613866, "structure": 0.0}
+EPOCH {"key": "AQBeijing_Heldout66__O2__H96__seed2023__M2_Ch3_SlowBase", "epoch": 7, "stage": "Stage2", "val_mae": 0.5788223030882707, "best_epoch": 4, "seconds": 23.90125850000186, "task": 0.49402384218121076, "rec": 0.2571119988307903, "structure": 0.0}
+TEST_LOCKED AQBeijing_Heldout66__O2__H96__seed2023__M2_Ch3_SlowBase 0.7718122714539427 0.8148876346529879

@@ -1,0 +1,10 @@
+{
+  "source_lock_unchanged": true,
+  "extreme_single_station_bootstrap_safe": true,
+  "new_summary_table_rows": 6,
+  "training_or_inference_performed": false,
+  "summary_sha256": "0280aa9237a03c3ef326e16f9502bf04ef039fa4b443bf778b418b06ee0c57bf",
+  "report_sha256": "f1c89b9c43f07731c2787249f870d8781eba2b6e305bd827e686df8a07dbbfcb",
+  "script_sha256": "1d513a56366bbe22756e34958f1ed07125631bd44dfcb2b5611e1eb0fc300677",
+  "delivery_total_wall_seconds": 3806.785856962204
+}

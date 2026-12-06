@@ -1,0 +1,49 @@
+{
+  "completed": 106,
+  "expected": 106,
+  "primary_hypotheses": 15,
+  "criteria": [
+    {
+      "criterion": "K1",
+      "status": "通过",
+      "passed": true,
+      "explanation": "C1九单元：两个模型对M0均>3%且主族显著；M2对M1平均退化≤0.5%。"
+    },
+    {
+      "criterion": "K2",
+      "status": "通过",
+      "passed": true,
+      "explanation": "两个汇总范围慢基线故障收益>12%且主族显著；对B2总体或故障平均退化≤1%视为实用持平，不称统计等效。"
+    },
+    {
+      "criterion": "K3",
+      "status": "通过",
+      "passed": true,
+      "explanation": "O1、O2九种子单元、RealBlock三项故障净增益均>5%且主族显著。"
+    },
+    {
+      "criterion": "K4",
+      "status": "通过",
+      "passed": true,
+      "explanation": "Ridge六单元及九种子单元、CTF六单元；总体多数单元胜出，总体及故障主族显著。"
+    },
+    {
+      "criterion": "K5",
+      "status": "未达到预设目标",
+      "passed": false,
+      "explanation": "三个66通道单元满足关系节省≥35%及MSE退化≤1%；四结构单元平均活跃簇更多、故障平均不劣于Hard。逐单元边界另列。"
+    },
+    {
+      "criterion": "K6",
+      "status": "通过",
+      "passed": true,
+      "explanation": "原文主判据：C1总体对M2，其他13单元健康对M1。M4对M2健康退化另列，不能被此判据掩盖。"
+    },
+    {
+      "criterion": "K7",
+      "status": "未达到预设目标",
+      "passed": false,
+      "explanation": "RealBlock故障预测及历史重构均M4<M2<M1，M4对Ridge两个终点主族显著。"
+    }
+  ]
+}

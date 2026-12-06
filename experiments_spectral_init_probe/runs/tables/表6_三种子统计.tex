@@ -1,0 +1,29 @@
+% UTF-8; include with booktabs and a Chinese-capable LaTeX setup.
+\begin{tabular}{llllllllllllllllll}
+\toprule
+dataset & scenario & model & mse\_mean & mse\_std & mse\_count & mae\_mean & mae\_std & mae\_count & fault\_mse\_mean & fault\_mse\_std & fault\_mse\_count & healthy\_mse\_mean & healthy\_mse\_std & healthy\_mse\_count & reconstruction\_mse\_mean & reconstruction\_mse\_std & reconstruction\_mse\_count \\
+\midrule
+AQBeijing66 & O2 & M4\_Cluster\_Full & 0.733072 & -- & 1 & 0.476323 & -- & 1 & 0.761083 & -- & 1 & 0.723644 & -- & 1 & -- & -- & 0 \\
+AQBeijing66 & O2 & M4\_Cluster\_SpectralInit & 0.731492 & -- & 1 & 0.475534 & -- & 1 & 0.756657 & -- & 1 & 0.723023 & -- & 1 & -- & -- & 0 \\
+AQBeijing\_Heldout66 & O1 & M4\_Cluster\_Full & 0.764613 & -- & 1 & 0.470996 & -- & 1 & 0.791090 & -- & 1 & 0.759250 & -- & 1 & -- & -- & 0 \\
+AQBeijing\_Heldout66 & O1 & M4\_Cluster\_SpectralInit & 0.764853 & -- & 1 & 0.471167 & -- & 1 & 0.789468 & -- & 1 & 0.759868 & -- & 1 & -- & -- & 0 \\
+AQBeijing\_Heldout66 & O2 & M4\_Cluster\_Full & 0.749348 & 0.006829 & 3 & 0.470413 & 0.002703 & 3 & 0.782677 & 0.064541 & 3 & 0.737901 & 0.017400 & 3 & -- & -- & 0 \\
+AQBeijing\_Heldout66 & O2 & M4\_Cluster\_SpectralInit & 0.749499 & 0.007040 & 3 & 0.470706 & 0.002680 & 3 & 0.781832 & 0.066677 & 3 & 0.738374 & 0.017093 & 3 & -- & -- & 0 \\
+AQBeijing\_Heldout66 & RealBlock & M4\_Cluster\_Full & 0.730401 & -- & 1 & 0.463142 & -- & 1 & 0.816092 & -- & 1 & 0.715960 & -- & 1 & 0.409614 & -- & 1 \\
+AQBeijing\_Heldout66 & RealBlock & M4\_Cluster\_SpectralInit & 0.730217 & -- & 1 & 0.463332 & -- & 1 & 0.818117 & -- & 1 & 0.715517 & -- & 1 & 0.413797 & -- & 1 \\
+AQShunyi & C1 & M4\_Cluster\_Full & 0.686933 & -- & 1 & 0.480659 & -- & 1 & -- & -- & 0 & 0.686933 & -- & 1 & -- & -- & 0 \\
+AQShunyi & C1 & M4\_Cluster\_SpectralInit & 0.685801 & -- & 1 & 0.480363 & -- & 1 & -- & -- & 0 & 0.685801 & -- & 1 & -- & -- & 0 \\
+AQShunyi & O1 & M4\_Cluster\_Full & 0.697453 & -- & 1 & 0.485167 & -- & 1 & 0.942789 & -- & 1 & 0.652630 & -- & 1 & -- & -- & 0 \\
+AQShunyi & O1 & M4\_Cluster\_SpectralInit & 0.697008 & -- & 1 & 0.484533 & -- & 1 & 0.935668 & -- & 1 & 0.653405 & -- & 1 & -- & -- & 0 \\
+AQShunyi & O2 & M4\_Cluster\_Full & 0.701425 & 0.008616 & 3 & 0.487864 & 0.002419 & 3 & 0.688376 & 0.081695 & 3 & 0.705017 & 0.034298 & 3 & -- & -- & 0 \\
+AQShunyi & O2 & M4\_Cluster\_SpectralInit & 0.698083 & 0.008596 & 3 & 0.487223 & 0.000706 & 3 & 0.676877 & 0.084933 & 3 & 0.704020 & 0.039171 & 3 & -- & -- & 0 \\
+ETTh1 & C1 & M4\_Cluster\_Full & 0.483371 & -- & 1 & 0.476331 & -- & 1 & -- & -- & 0 & 0.483371 & -- & 1 & -- & -- & 0 \\
+ETTh1 & C1 & M4\_Cluster\_SpectralInit & 0.477271 & -- & 1 & 0.473316 & -- & 1 & -- & -- & 0 & 0.477271 & -- & 1 & -- & -- & 0 \\
+Weather & C1 & M4\_Cluster\_Full & 0.156361 & -- & 1 & 0.195763 & -- & 1 & -- & -- & 0 & 0.156361 & -- & 1 & -- & -- & 0 \\
+Weather & C1 & M4\_Cluster\_SpectralInit & 0.157331 & -- & 1 & 0.196213 & -- & 1 & -- & -- & 0 & 0.157331 & -- & 1 & -- & -- & 0 \\
+Weather & O1 & M4\_Cluster\_Full & 0.169411 & -- & 1 & 0.211028 & -- & 1 & 0.172384 & -- & 1 & 0.168814 & -- & 1 & -- & -- & 0 \\
+Weather & O1 & M4\_Cluster\_SpectralInit & 0.170261 & -- & 1 & 0.210880 & -- & 1 & 0.176156 & -- & 1 & 0.169077 & -- & 1 & -- & -- & 0 \\
+Weather & O2 & M4\_Cluster\_Full & 0.189128 & 0.013395 & 3 & 0.223439 & 0.005004 & 3 & 0.262021 & 0.027070 & 3 & 0.165370 & 0.009976 & 3 & -- & -- & 0 \\
+Weather & O2 & M4\_Cluster\_SpectralInit & 0.188702 & 0.013808 & 3 & 0.223428 & 0.005959 & 3 & 0.259147 & 0.027621 & 3 & 0.165745 & 0.010728 & 3 & -- & -- & 0 \\
+\bottomrule
+\end{tabular}

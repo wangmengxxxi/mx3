@@ -1,0 +1,7 @@
+id,metric,cells,gain,ci_low,ci_high,p,valid_replicates,p_holm,significant_positive,target,baseline,variant,available,wins
+subspace_hard_fault,fault_mse,4,0.0,0.0,0.0,1.0,10000,1.0,False,,,,,
+subspace_soft_fault,fault_mse,4,0.0,0.0,0.0,1.0,10000,1.0,False,,,,,
+overlap_with_subspace_fault,fault_mse,4,0.023824371734733958,0.013299168510757605,0.03696096949248176,0.00019998000199980003,10000,0.0011998800119988001,True,,,,,
+interaction_fault,fault_mse,4,0.0,0.0,0.0,1.0,10000,1.0,False,,,,,
+capacity_mse,mse,4,0.0,0.0,0.0,1.0,10000,1.0,False,M4_Subspace_Full,M4_CapacityPool_Full,main,4.0,0.0
+capacity_fault_mse,fault_mse,4,0.0,0.0,0.0,1.0,10000,1.0,False,M4_Subspace_Full,M4_CapacityPool_Full,main,4.0,0.0

@@ -1,0 +1,2 @@
+EPOCH {"key": "SMOKE_AQShunyi_O2_SUBSPACE", "epoch": 0, "stage": "Epoch0", "val_mae": 0.5862801552616217, "best_epoch": 0, "seconds": 0.8196510999987368, "task": 0.0, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "SMOKE_AQShunyi_O2_SUBSPACE", "epoch": 1, "stage": "Stage1", "val_mae": 0.5803733285137349, "best_epoch": 1, "seconds": 7.528129500002251, "task": 0.0, "rec": 0.21349450977060808, "structure": 0.005556865806169613}

@@ -1,0 +1,16 @@
+DATA_READY Weather__O2__H96__seed2023__M1_Ch3_Clip
+EPOCH {"key": "Weather__O2__H96__seed2023__M1_Ch3_Clip", "epoch": 1, "stage": "Base", "val_mae": 0.3539656928306163, "best_epoch": 1, "seconds": 3.3819099000029382, "task": 0.417425563145015, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "Weather__O2__H96__seed2023__M1_Ch3_Clip", "epoch": 2, "stage": "Base", "val_mae": 0.3422684710087964, "best_epoch": 2, "seconds": 5.601988800000981, "task": 0.39799934646321666, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "Weather__O2__H96__seed2023__M1_Ch3_Clip", "epoch": 3, "stage": "Base", "val_mae": 0.33751310127318007, "best_epoch": 3, "seconds": 7.828798200000165, "task": 0.3893536374800735, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "Weather__O2__H96__seed2023__M1_Ch3_Clip", "epoch": 4, "stage": "Base", "val_mae": 0.3343278280269269, "best_epoch": 4, "seconds": 10.040834200000972, "task": 0.38502322551276946, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "Weather__O2__H96__seed2023__M1_Ch3_Clip", "epoch": 5, "stage": "Base", "val_mae": 0.3336678124957474, "best_epoch": 5, "seconds": 12.32113290000052, "task": 0.3812001273036003, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "Weather__O2__H96__seed2023__M1_Ch3_Clip", "epoch": 6, "stage": "Base", "val_mae": 0.33497273132619204, "best_epoch": 5, "seconds": 14.560653300002741, "task": 0.3855177029553387, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "Weather__O2__H96__seed2023__M1_Ch3_Clip", "epoch": 7, "stage": "Base", "val_mae": 0.33002373489084524, "best_epoch": 7, "seconds": 16.790481700001692, "task": 0.3789298048035966, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "Weather__O2__H96__seed2023__M1_Ch3_Clip", "epoch": 8, "stage": "Base", "val_mae": 0.32923464799535035, "best_epoch": 8, "seconds": 19.096289799999795, "task": 0.37691730157368714, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "Weather__O2__H96__seed2023__M1_Ch3_Clip", "epoch": 9, "stage": "Base", "val_mae": 0.3353084340442611, "best_epoch": 8, "seconds": 21.304822800000693, "task": 0.3742270740783877, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "Weather__O2__H96__seed2023__M1_Ch3_Clip", "epoch": 10, "stage": "Base", "val_mae": 0.3262776658642687, "best_epoch": 10, "seconds": 23.52456340000208, "task": 0.37383896340098643, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "Weather__O2__H96__seed2023__M1_Ch3_Clip", "epoch": 11, "stage": "Base", "val_mae": 0.3275249755691667, "best_epoch": 10, "seconds": 25.732165299999906, "task": 0.36839502594537205, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "Weather__O2__H96__seed2023__M1_Ch3_Clip", "epoch": 12, "stage": "Base", "val_mae": 0.3307964193648695, "best_epoch": 10, "seconds": 27.929179800001293, "task": 0.3707371689379215, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "Weather__O2__H96__seed2023__M1_Ch3_Clip", "epoch": 13, "stage": "Base", "val_mae": 0.33851564350775326, "best_epoch": 10, "seconds": 30.129523900002823, "task": 0.37182571987311047, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "Weather__O2__H96__seed2023__M1_Ch3_Clip", "epoch": 14, "stage": "Base", "val_mae": 0.3290905209256325, "best_epoch": 10, "seconds": 32.342698700002074, "task": 0.3751672932671176, "rec": 0.0, "structure": 0.0}
+TEST_LOCKED Weather__O2__H96__seed2023__M1_Ch3_Clip 0.2100298190003659 0.35604028366674184

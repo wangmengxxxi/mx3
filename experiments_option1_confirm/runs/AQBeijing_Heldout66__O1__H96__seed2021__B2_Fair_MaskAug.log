@@ -1,0 +1,10 @@
+DATA_READY AQBeijing_Heldout66__O1__H96__seed2021__B2_Fair_MaskAug
+EPOCH {"key": "AQBeijing_Heldout66__O1__H96__seed2021__B2_Fair_MaskAug", "epoch": 0, "stage": "Epoch0", "val_mae": 0.578342068516422, "best_epoch": 0, "seconds": 0.7068443999996816, "task": 0.0, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "AQBeijing_Heldout66__O1__H96__seed2021__B2_Fair_MaskAug", "epoch": 1, "stage": "Stage1", "val_mae": 0.5671283920534624, "best_epoch": 1, "seconds": 4.040982800001075, "task": 0.0, "rec": 0.26009035773614314, "structure": 0.0}
+EPOCH {"key": "AQBeijing_Heldout66__O1__H96__seed2021__B2_Fair_MaskAug", "epoch": 2, "stage": "Stage1", "val_mae": 0.5691027417330979, "best_epoch": 1, "seconds": 6.565553899999941, "task": 0.0, "rec": 0.23163717407830722, "structure": 0.0}
+EPOCH {"key": "AQBeijing_Heldout66__O1__H96__seed2021__B2_Fair_MaskAug", "epoch": 3, "stage": "Stage1", "val_mae": 0.5680188117728306, "best_epoch": 1, "seconds": 9.094276699997863, "task": 0.0, "rec": 0.22622451693287696, "structure": 0.0}
+EPOCH {"key": "AQBeijing_Heldout66__O1__H96__seed2021__B2_Fair_MaskAug", "epoch": 4, "stage": "Stage1", "val_mae": 0.5681759947446852, "best_epoch": 1, "seconds": 11.624730299998191, "task": 0.0, "rec": 0.22334919347188859, "structure": 0.0}
+EPOCH {"key": "AQBeijing_Heldout66__O1__H96__seed2021__B2_Fair_MaskAug", "epoch": 5, "stage": "Stage2", "val_mae": 0.5846240554356079, "best_epoch": 1, "seconds": 19.17841849999968, "task": 0.4948270940343747, "rec": 0.25615192910763607, "structure": 0.0}
+EPOCH {"key": "AQBeijing_Heldout66__O1__H96__seed2021__B2_Fair_MaskAug", "epoch": 6, "stage": "Stage2", "val_mae": 0.5889268979246512, "best_epoch": 1, "seconds": 26.52592789999835, "task": 0.49884801354083713, "rec": 0.31829848854329573, "structure": 0.0}
+EPOCH {"key": "AQBeijing_Heldout66__O1__H96__seed2021__B2_Fair_MaskAug", "epoch": 7, "stage": "Stage2", "val_mae": 0.5980666239344429, "best_epoch": 1, "seconds": 33.80968679999933, "task": 0.49490832283858854, "rec": 0.3352287176079775, "structure": 0.0}
+TEST_LOCKED AQBeijing_Heldout66__O1__H96__seed2021__B2_Fair_MaskAug 0.7826430380505331 0.8797110311591372

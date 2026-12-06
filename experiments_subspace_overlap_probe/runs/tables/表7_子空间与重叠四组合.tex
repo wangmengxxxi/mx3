@@ -1,0 +1,13 @@
+% UTF-8; include with booktabs and a Chinese-capable LaTeX setup.
+\begin{tabular}{lllllllllllllll}
+\toprule
+id & metric & cells & gain & ci\_low & ci\_high & p & valid\_replicates & p\_holm & significant\_positive & target & baseline & variant & available & wins \\
+\midrule
+subspace\_hard\_fault & fault\_mse & 4 & 0.004973 & -0.004284 & 0.015627 & 0.306369 & 10000 & 1.000000 & False & -- & -- & -- & -- & -- \\
+subspace\_soft\_fault & fault\_mse & 4 & 0.005572 & 0.001620 & 0.009664 & 0.008199 & 10000 & 0.040996 & True & -- & -- & -- & -- & -- \\
+overlap\_with\_subspace\_fault & fault\_mse & 4 & 0.024411 & 0.017544 & 0.032968 & 0.000200 & 10000 & 0.001200 & True & -- & -- & -- & -- & -- \\
+interaction\_fault & fault\_mse & 4 & 0.000518 & -0.010316 & 0.010561 & 0.950905 & 10000 & 1.000000 & False & -- & -- & -- & -- & -- \\
+capacity\_mse & mse & 4 & -0.000213 & -0.001342 & 0.000993 & 0.709929 & 10000 & 1.000000 & False & M4\_Subspace\_Full & M4\_CapacityPool\_Full & main & 4.000000 & 1.000000 \\
+capacity\_fault\_mse & fault\_mse & 4 & -0.000658 & -0.003697 & 0.002243 & 0.653335 & 10000 & 1.000000 & False & M4\_Subspace\_Full & M4\_CapacityPool\_Full & main & 4.000000 & 1.000000 \\
+\bottomrule
+\end{tabular}

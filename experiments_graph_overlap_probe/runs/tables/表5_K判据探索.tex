@@ -1,0 +1,14 @@
+% UTF-8; include with booktabs and a Chinese-capable LaTeX setup.
+\begin{tabular}{lllll}
+\toprule
+criterion & status & passed & explanation & original\_status \\
+\midrule
+K1 & 通过 & True & M1/M2未改变，原口径复用。 & 通过 \\
+K2 & 通过 & True & M2与公平B2未改变，原口径复用。 & 通过 \\
+K3 & 通过 & True & O1/O2/RealBlock故障净收益均>5\%且15项候选族Holm显著。 & 通过 \\
+K4 & 通过 & True & Ridge及CTF按原范围汇总，主族Holm与多数胜出条件均满足。 & 通过 \\
+K5 & 未达到预设目标 & False & 三个66通道关系节省≥35\%、MSE退化≤1\%；四结构单元平均活跃簇更多且故障不劣。 & 未达到预设目标 \\
+K6 & 通过 & True & 沿用原C1对M2、其余13单元健康对M1口径；另报告全部17单元健康对M2。 & 通过 \\
+K7 & 通过 & True & 真实遮挡故障预测及重构递进改善，对Ridge两指标均候选族Holm显著。 & 未达到预设目标 \\
+\bottomrule
+\end{tabular}

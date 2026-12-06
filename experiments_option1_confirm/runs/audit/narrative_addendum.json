@@ -1,0 +1,9 @@
+{
+  "training_source_changed": false,
+  "inference_performed": false,
+  "original_report_sha256": "1f7559815f7fa615b32890ddb99aae85fc4538f9777fbb02abbcadfde46e99f4",
+  "summary_sha256": "5f10fca985806729b640f031a038f280e437937f6ffd31ed31ca8bbb8bae49bf",
+  "report_sha256": "e2e92b4605333c6ba175cdb08171f0d86ebdd3c0e1e7239cb4382ece95c75c65",
+  "answers_sha256": "c1a40fdce0e661bbe42ac7d27fcc723a1f381c0592205216005e80ced69d1475",
+  "reason": "仅补充对已锁定结果的中文解释，不修改任何指标、判据或模型结果。"
+}

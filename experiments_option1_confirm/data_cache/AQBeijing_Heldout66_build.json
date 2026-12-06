@@ -1,0 +1,36 @@
+{
+  "shape": [
+    35064,
+    66
+  ],
+  "stations": [
+    "Dingling",
+    "Gucheng",
+    "Huairou",
+    "Nongzhanguan",
+    "Tiantan",
+    "Wanshouxigong"
+  ],
+  "columns": [
+    "PM2.5",
+    "PM10",
+    "SO2",
+    "NO2",
+    "CO",
+    "O3",
+    "TEMP",
+    "PRES",
+    "DEWP",
+    "RAIN",
+    "WSPM"
+  ],
+  "missing": {
+    "Dingling": 6875,
+    "Gucheng": 4569,
+    "Huairou": 7183,
+    "Nongzhanguan": 4012,
+    "Tiantan": 5199,
+    "Wanshouxigong": 5067
+  },
+  "zip_sha256": "b04da438b2f331ac0ffd45aebdfec0d20d2367feb5f6948c4b1f7ce1191e33c4"
+}

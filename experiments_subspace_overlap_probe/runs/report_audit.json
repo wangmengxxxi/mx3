@@ -1,0 +1,15 @@
+{
+  "report_sha256": "08b78209bb0faca0aefde5598dc394bd37083b571d86f187bb8d9038ceaf9dd3",
+  "original_statistics_reproduced": true,
+  "bootstrap_indices_reused": true,
+  "inference_performed": false,
+  "new_tasks": 25,
+  "diagnostics": 17,
+  "old_reused_tasks": 106,
+  "primary_family": 2,
+  "candidate_family": 15,
+  "final_verified": true,
+  "verification_sha256": "2d5eceeb9e9a05034c9065549e79611e3f8288ddaf1fd406a7d3aa04e47c989e",
+  "summary_sha256": "d16a7f625d2b1eee7bc0f77b83b7ccd318f1cc442d5198dff219d4fff55885a9",
+  "narrative_addendum_sha256": "b3a9bdf7962cc194d2691a1f7ad11922b45692d5d4ec88e2a3e0b997e47db92d"
+}

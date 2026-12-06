@@ -1,0 +1,17 @@
+dataset,scenario,seed,effect,gain,ci_low,ci_high,p,valid_replicates
+Weather,O2,2021,graph_hard_fault,0.0,0.0,0.0,1.0,10000
+Weather,O2,2021,graph_soft_fault,0.0,0.0,0.0,1.0,10000
+Weather,O2,2021,overlap_with_graph_fault,0.016385933971426046,-0.008971387499803418,0.043157797899502796,0.22697730226977303,10000
+Weather,O2,2021,interaction_fault,0.0,0.0,0.0,1.0,10000
+AQBeijing66,O2,2021,graph_hard_fault,0.0,0.0,0.0,1.0,10000
+AQBeijing66,O2,2021,graph_soft_fault,0.0,0.0,0.0,1.0,10000
+AQBeijing66,O2,2021,overlap_with_graph_fault,0.01878556457546906,0.009548278040323988,0.03232843633590724,0.00019998000199980003,10000
+AQBeijing66,O2,2021,interaction_fault,0.0,0.0,0.0,1.0,10000
+AQBeijing_Heldout66,O2,2021,graph_hard_fault,0.0,0.0,0.0,1.0,10000
+AQBeijing_Heldout66,O2,2021,graph_soft_fault,0.0,0.0,0.0,1.0,10000
+AQBeijing_Heldout66,O2,2021,overlap_with_graph_fault,0.007757648318575382,-0.0025999378681988276,0.01783672579109409,0.13738626137386262,10000
+AQBeijing_Heldout66,O2,2021,interaction_fault,0.0,0.0,0.0,1.0,10000
+AQBeijing_Heldout66,RealBlock,2021,graph_hard_fault,0.0,0.0,0.0,1.0,10000
+AQBeijing_Heldout66,RealBlock,2021,graph_soft_fault,0.0,0.0,0.0,1.0,10000
+AQBeijing_Heldout66,RealBlock,2021,overlap_with_graph_fault,0.052368340073465344,0.02183839862989284,0.0929733333294078,0.00019998000199980003,10000
+AQBeijing_Heldout66,RealBlock,2021,interaction_fault,0.0,0.0,0.0,1.0,10000

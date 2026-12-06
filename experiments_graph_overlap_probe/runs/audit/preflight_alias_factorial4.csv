@@ -1,0 +1,5 @@
+id,metric,cells,gain,ci_low,ci_high,p,valid_replicates,p_holm,significant_positive
+graph_hard_fault,fault_mse,4,0.0,0.0,0.0,1.0,10000,1.0,False
+graph_soft_fault,fault_mse,4,0.0,0.0,0.0,1.0,10000,1.0,False
+overlap_with_graph_fault,fault_mse,4,0.023824371734733958,0.013299168510757605,0.03696096949248176,0.00019998000199980003,10000,0.0007999200079992001,True
+interaction_fault,fault_mse,4,0.0,0.0,0.0,1.0,10000,1.0,False

@@ -1,0 +1,9 @@
+DATA_READY AQShunyi__O2__H96__seed2021__B3_CrossRidge_DUET
+EPOCH {"key": "AQShunyi__O2__H96__seed2021__B3_CrossRidge_DUET", "epoch": 1, "stage": "Base", "val_mae": 0.5995969891879287, "best_epoch": 1, "seconds": 3.7162098000007973, "task": 0.54397651100658, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "AQShunyi__O2__H96__seed2021__B3_CrossRidge_DUET", "epoch": 2, "stage": "Base", "val_mae": 0.5942382643203922, "best_epoch": 2, "seconds": 6.159570000003441, "task": 0.5289643319489444, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "AQShunyi__O2__H96__seed2021__B3_CrossRidge_DUET", "epoch": 3, "stage": "Base", "val_mae": 0.5896383655490115, "best_epoch": 3, "seconds": 8.60683500000232, "task": 0.5237042928865443, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "AQShunyi__O2__H96__seed2021__B3_CrossRidge_DUET", "epoch": 4, "stage": "Base", "val_mae": 0.5958918917920395, "best_epoch": 3, "seconds": 11.037630900002114, "task": 0.5207171028197124, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "AQShunyi__O2__H96__seed2021__B3_CrossRidge_DUET", "epoch": 5, "stage": "Base", "val_mae": 0.6028261414672041, "best_epoch": 3, "seconds": 13.43333850000272, "task": 0.517863729393295, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "AQShunyi__O2__H96__seed2021__B3_CrossRidge_DUET", "epoch": 6, "stage": "Base", "val_mae": 0.5985150351613633, "best_epoch": 3, "seconds": 15.83443040000202, "task": 0.5163321468530525, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "AQShunyi__O2__H96__seed2021__B3_CrossRidge_DUET", "epoch": 7, "stage": "Base", "val_mae": 0.6021333630441844, "best_epoch": 3, "seconds": 18.210966600003303, "task": 0.5154958191030312, "rec": 0.0, "structure": 0.0}
+TEST_LOCKED AQShunyi__O2__H96__seed2021__B3_CrossRidge_DUET 0.7389190231906138 0.6413820295198077

@@ -1,0 +1,32 @@
+{
+  "complete": true,
+  "actual_trained": 17,
+  "completed": 17,
+  "terminal": 17,
+  "expected": 17,
+  "execution_seconds": 2102.953410387039,
+  "total_wall_seconds": 2500.0241465568542,
+  "protected": true,
+  "states": {
+    "ETTh1__C1__H96__seed2021__M4_Cluster_SpectralInit": "complete",
+    "AQShunyi__C1__H96__seed2021__M4_Cluster_SpectralInit": "complete",
+    "Weather__C1__H96__seed2021__M4_Cluster_SpectralInit": "complete",
+    "AQShunyi__O1__H96__seed2021__M4_Cluster_SpectralInit": "complete",
+    "Weather__O1__H96__seed2021__M4_Cluster_SpectralInit": "complete",
+    "AQBeijing_Heldout66__O1__H96__seed2021__M4_Cluster_SpectralInit": "complete",
+    "AQShunyi__O2__H96__seed2021__M4_Cluster_SpectralInit": "complete",
+    "Weather__O2__H96__seed2021__M4_Cluster_SpectralInit": "complete",
+    "AQBeijing_Heldout66__O2__H96__seed2021__M4_Cluster_SpectralInit": "complete",
+    "AQBeijing66__O2__H96__seed2021__M4_Cluster_SpectralInit": "complete",
+    "AQShunyi__O2__H96__seed2022__M4_Cluster_SpectralInit": "complete",
+    "AQShunyi__O2__H96__seed2023__M4_Cluster_SpectralInit": "complete",
+    "Weather__O2__H96__seed2022__M4_Cluster_SpectralInit": "complete",
+    "Weather__O2__H96__seed2023__M4_Cluster_SpectralInit": "complete",
+    "AQBeijing_Heldout66__O2__H96__seed2022__M4_Cluster_SpectralInit": "complete",
+    "AQBeijing_Heldout66__O2__H96__seed2023__M4_Cluster_SpectralInit": "complete",
+    "AQBeijing_Heldout66__RealBlock__H96__seed2021__M4_Cluster_SpectralInit": "complete"
+  },
+  "analysis_seconds": 20.647239923477173,
+  "final_total_wall_seconds": 2577.2066736221313,
+  "delivery_wall_seconds": 2656.342282295227
+}

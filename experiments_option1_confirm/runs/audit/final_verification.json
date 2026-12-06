@@ -1,0 +1,871 @@
+{
+  "all_passed": true,
+  "unique_trains": 106,
+  "unique_tests": 106,
+  "diagnostic_checkpoints": 34,
+  "diagnostic_reused_predictions": 7,
+  "formal_retries": 0,
+  "skips": 0,
+  "protected_files": 3367,
+  "source_lock_unchanged": true,
+  "seed_damage_distinct": true,
+  "all_origins_verified": true,
+  "all_hashes_verified": true,
+  "all_validation_selection_verified": true,
+  "pure_M1_warmstarts_verified": true,
+  "stage1_base_frozen": true,
+  "realblock_no_training_corruption": true,
+  "primary_family": 15,
+  "bootstrap": 10000,
+  "holm_recomputed": true,
+  "checks": [
+    {
+      "key": "ETTh1__C1__H96__seed2021__M0_DUET_ffill",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "ETTh1__C1__H96__seed2021__M1_Ch3_Clip",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "ETTh1__C1__H96__seed2021__M2_Ch3_SlowBase",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "ETTh1__C1__H96__seed2021__M4_Cluster_Full",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "ETTh1__C1__H96__seed2022__M0_DUET_ffill",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "ETTh1__C1__H96__seed2022__M1_Ch3_Clip",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "ETTh1__C1__H96__seed2022__M2_Ch3_SlowBase",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "ETTh1__C1__H96__seed2023__M0_DUET_ffill",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "ETTh1__C1__H96__seed2023__M1_Ch3_Clip",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "ETTh1__C1__H96__seed2023__M2_Ch3_SlowBase",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQShunyi__C1__H96__seed2021__M0_DUET_ffill",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQShunyi__C1__H96__seed2021__M1_Ch3_Clip",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQShunyi__C1__H96__seed2021__M2_Ch3_SlowBase",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQShunyi__C1__H96__seed2021__M4_Cluster_Full",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQShunyi__C1__H96__seed2022__M0_DUET_ffill",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQShunyi__C1__H96__seed2022__M1_Ch3_Clip",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQShunyi__C1__H96__seed2022__M2_Ch3_SlowBase",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQShunyi__C1__H96__seed2023__M0_DUET_ffill",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQShunyi__C1__H96__seed2023__M1_Ch3_Clip",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQShunyi__C1__H96__seed2023__M2_Ch3_SlowBase",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "Weather__C1__H96__seed2021__M0_DUET_ffill",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "Weather__C1__H96__seed2021__M1_Ch3_Clip",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "Weather__C1__H96__seed2021__M2_Ch3_SlowBase",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "Weather__C1__H96__seed2021__M4_Cluster_Full",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "Weather__C1__H96__seed2022__M0_DUET_ffill",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "Weather__C1__H96__seed2022__M1_Ch3_Clip",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "Weather__C1__H96__seed2022__M2_Ch3_SlowBase",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "Weather__C1__H96__seed2023__M0_DUET_ffill",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "Weather__C1__H96__seed2023__M1_Ch3_Clip",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "Weather__C1__H96__seed2023__M2_Ch3_SlowBase",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQShunyi__O1__H96__seed2021__M1_Ch3_Clip",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQShunyi__O1__H96__seed2021__B2_Fair_MaskAug",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQShunyi__O1__H96__seed2021__M2_Ch3_SlowBase",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQShunyi__O1__H96__seed2021__B3_CrossRidge_DUET",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQShunyi__O1__H96__seed2021__ChannelTokenFormer",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQShunyi__O1__H96__seed2021__M4_Cluster_Full",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "Weather__O1__H96__seed2021__M1_Ch3_Clip",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "Weather__O1__H96__seed2021__B2_Fair_MaskAug",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "Weather__O1__H96__seed2021__M2_Ch3_SlowBase",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "Weather__O1__H96__seed2021__B3_CrossRidge_DUET",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "Weather__O1__H96__seed2021__ChannelTokenFormer",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "Weather__O1__H96__seed2021__M4_Cluster_Full",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__O1__H96__seed2021__M1_Ch3_Clip",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__O1__H96__seed2021__B2_Fair_MaskAug",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__O1__H96__seed2021__M2_Ch3_SlowBase",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__O1__H96__seed2021__B3_CrossRidge_DUET",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__O1__H96__seed2021__ChannelTokenFormer",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__O1__H96__seed2021__M4_Cluster_Full",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQShunyi__O2__H96__seed2021__M1_Ch3_Clip",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQShunyi__O2__H96__seed2021__B2_Fair_MaskAug",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQShunyi__O2__H96__seed2021__M2_Ch3_SlowBase",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQShunyi__O2__H96__seed2021__B3_CrossRidge_DUET",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQShunyi__O2__H96__seed2021__ChannelTokenFormer",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQShunyi__O2__H96__seed2021__M4_Cluster_Full",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "Weather__O2__H96__seed2021__M1_Ch3_Clip",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "Weather__O2__H96__seed2021__B2_Fair_MaskAug",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "Weather__O2__H96__seed2021__M2_Ch3_SlowBase",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "Weather__O2__H96__seed2021__B3_CrossRidge_DUET",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "Weather__O2__H96__seed2021__ChannelTokenFormer",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "Weather__O2__H96__seed2021__M4_Cluster_Full",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__O2__H96__seed2021__M1_Ch3_Clip",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__O2__H96__seed2021__B2_Fair_MaskAug",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__O2__H96__seed2021__M2_Ch3_SlowBase",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__O2__H96__seed2021__B3_CrossRidge_DUET",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__O2__H96__seed2021__M4_Cluster_Full",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "Weather__O2__H96__seed2021__M4_Dense_Exact",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "Weather__O2__H96__seed2021__M4_Cluster_Hard",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__O2__H96__seed2021__M4_Dense_Exact",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__O2__H96__seed2021__M4_Cluster_Hard",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQBeijing66__O2__H96__seed2021__M1_Ch3_Clip",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQBeijing66__O2__H96__seed2021__M2_Ch3_SlowBase",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQBeijing66__O2__H96__seed2021__M4_Dense_Exact",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQBeijing66__O2__H96__seed2021__M4_Cluster_Hard",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQBeijing66__O2__H96__seed2021__M4_Cluster_Full",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQShunyi__O2__H96__seed2022__M1_Ch3_Clip",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQShunyi__O2__H96__seed2022__M2_Ch3_SlowBase",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQShunyi__O2__H96__seed2022__B3_CrossRidge_DUET",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQShunyi__O2__H96__seed2022__M4_Cluster_Full",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQShunyi__O2__H96__seed2023__M1_Ch3_Clip",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQShunyi__O2__H96__seed2023__M2_Ch3_SlowBase",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQShunyi__O2__H96__seed2023__B3_CrossRidge_DUET",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQShunyi__O2__H96__seed2023__M4_Cluster_Full",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "Weather__O2__H96__seed2022__M1_Ch3_Clip",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "Weather__O2__H96__seed2022__M2_Ch3_SlowBase",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "Weather__O2__H96__seed2022__B3_CrossRidge_DUET",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "Weather__O2__H96__seed2022__M4_Cluster_Full",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "Weather__O2__H96__seed2023__M1_Ch3_Clip",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "Weather__O2__H96__seed2023__M2_Ch3_SlowBase",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "Weather__O2__H96__seed2023__B3_CrossRidge_DUET",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "Weather__O2__H96__seed2023__M4_Cluster_Full",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__O2__H96__seed2022__M1_Ch3_Clip",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__O2__H96__seed2022__M2_Ch3_SlowBase",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__O2__H96__seed2022__B3_CrossRidge_DUET",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__O2__H96__seed2022__M4_Cluster_Full",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__O2__H96__seed2023__M1_Ch3_Clip",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__O2__H96__seed2023__M2_Ch3_SlowBase",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__O2__H96__seed2023__B3_CrossRidge_DUET",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__O2__H96__seed2023__M4_Cluster_Full",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__RealBlock__H96__seed2021__M1_Ch3_Clip",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__RealBlock__H96__seed2021__B2_Fair_MaskAug",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__RealBlock__H96__seed2021__M2_Ch3_SlowBase",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__RealBlock__H96__seed2021__B3_CrossRidge_DUET",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__RealBlock__H96__seed2021__M4_Dense_Exact",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__RealBlock__H96__seed2021__M4_Cluster_Hard",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__RealBlock__H96__seed2021__M4_Cluster_Full",
+      "completed": true,
+      "checkpoint_hash": true,
+      "all_origins": true,
+      "validation_selection": true,
+      "warmstart_verified": true
+    }
+  ]
+}

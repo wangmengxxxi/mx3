@@ -1,0 +1,13 @@
+{
+  "completed": 106,
+  "diagnostic_records": 34,
+  "expected": 106,
+  "primary_tests": 15,
+  "bootstrap_replicates": 10000,
+  "inference_performed": false,
+  "report_sha256": "e2e92b4605333c6ba175cdb08171f0d86ebdd3c0e1e7239cb4382ece95c75c65",
+  "final_verified": true,
+  "verification_sha256": "ea73b0bd03ed9b71d2a7e6a1d2912e579e025df03b88a8946503db419871cfe4",
+  "summary_sha256": "5f10fca985806729b640f031a038f280e437937f6ffd31ed31ca8bbb8bae49bf",
+  "narrative_addendum": true
+}

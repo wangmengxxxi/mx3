@@ -1,0 +1,276 @@
+{
+  "recommendation": "差异有限或存在权衡",
+  "automatic_switch": false,
+  "default_model": "M4_Cluster_Full",
+  "complete": 25,
+  "primary2": [
+    {
+      "id": "new_vs_old_mse",
+      "target": "M4_Subspace_Full",
+      "baseline": "M4_Cluster_Full",
+      "metric": "mse",
+      "variant": "main",
+      "cells": 17,
+      "available": 17,
+      "wins": 11,
+      "gain": 0.0010667321758144332,
+      "ci_low": -0.0010646616550130717,
+      "ci_high": 0.003245507073138028,
+      "p": 0.31596840315968405,
+      "valid_replicates": 10000,
+      "p_holm": 0.6147385261473852,
+      "significant_positive": false
+    },
+    {
+      "id": "new_vs_old_fault",
+      "target": "M4_Subspace_Full",
+      "baseline": "M4_Cluster_Full",
+      "metric": "fault_mse",
+      "variant": "main",
+      "cells": 14,
+      "available": 14,
+      "wins": 10,
+      "gain": 0.004515571628151115,
+      "ci_low": -0.004946215244575998,
+      "ci_high": 0.012460118246036196,
+      "p": 0.3073692630736926,
+      "valid_replicates": 10000,
+      "p_holm": 0.6147385261473852,
+      "significant_positive": false
+    }
+  ],
+  "structural6": [
+    {
+      "id": "subspace_hard_fault",
+      "metric": "fault_mse",
+      "cells": 4,
+      "gain": 0.004973223960267728,
+      "ci_low": -0.004284434786435678,
+      "ci_high": 0.015627288752321705,
+      "p": 0.3063693630636936,
+      "valid_replicates": 10000,
+      "p_holm": 1.0,
+      "significant_positive": false
+    },
+    {
+      "id": "subspace_soft_fault",
+      "metric": "fault_mse",
+      "cells": 4,
+      "gain": 0.005572431261336957,
+      "ci_low": 0.001620456603024426,
+      "ci_high": 0.00966422583701332,
+      "p": 0.0081991800819918,
+      "valid_replicates": 10000,
+      "p_holm": 0.040995900409959006,
+      "significant_positive": true
+    },
+    {
+      "id": "overlap_with_subspace_fault",
+      "metric": "fault_mse",
+      "cells": 4,
+      "gain": 0.024410727947696196,
+      "ci_low": 0.017543803488486706,
+      "ci_high": 0.03296779022582853,
+      "p": 0.00019998000199980003,
+      "valid_replicates": 10000,
+      "p_holm": 0.0011998800119988001,
+      "significant_positive": true
+    },
+    {
+      "id": "interaction_fault",
+      "metric": "fault_mse",
+      "cells": 4,
+      "gain": 0.0005176755682298464,
+      "ci_low": -0.01031579650437862,
+      "ci_high": 0.010560827637891786,
+      "p": 0.950904909509049,
+      "valid_replicates": 10000,
+      "p_holm": 1.0,
+      "significant_positive": false
+    },
+    {
+      "id": "capacity_mse",
+      "target": "M4_Subspace_Full",
+      "baseline": "M4_CapacityPool_Full",
+      "metric": "mse",
+      "variant": "main",
+      "cells": 4,
+      "available": 4,
+      "wins": 1,
+      "gain": -0.00021262794503182358,
+      "ci_low": -0.001341743222183487,
+      "ci_high": 0.0009933800887046871,
+      "p": 0.7099290070992901,
+      "valid_replicates": 10000,
+      "p_holm": 1.0,
+      "significant_positive": false
+    },
+    {
+      "id": "capacity_fault_mse",
+      "target": "M4_Subspace_Full",
+      "baseline": "M4_CapacityPool_Full",
+      "metric": "fault_mse",
+      "variant": "main",
+      "cells": 4,
+      "available": 4,
+      "wins": 1,
+      "gain": -0.0006575579715996371,
+      "ci_low": -0.0036967774447463756,
+      "ci_high": 0.0022434283437454787,
+      "p": 0.6533346665333467,
+      "valid_replicates": 10000,
+      "p_holm": 1.0,
+      "significant_positive": false
+    }
+  ],
+  "healthy": {
+    "id": "new_vs_old_healthy",
+    "target": "M4_Subspace_Full",
+    "baseline": "M4_Cluster_Full",
+    "metric": "healthy_mse",
+    "variant": "main",
+    "cells": 17,
+    "available": 17,
+    "wins": 6,
+    "gain": -0.00084482041601346,
+    "ci_low": -0.0024961839994347775,
+    "ci_high": 0.0009308010700060941,
+    "p": 0.35176482351764826,
+    "valid_replicates": 10000
+  },
+  "retained_M2_fault": [
+    {
+      "id": "O1",
+      "target": "M4_Subspace_Full",
+      "baseline": "M2_Ch3_SlowBase",
+      "metric": "fault_mse",
+      "variant": "main",
+      "cells": 3,
+      "available": 3,
+      "wins": 3,
+      "gain": 0.08740179031091166,
+      "ci_low": 0.06346508905696238,
+      "ci_high": 0.11334436591917299,
+      "p": 0.00019998000199980003,
+      "valid_replicates": 10000
+    },
+    {
+      "id": "O2",
+      "target": "M4_Subspace_Full",
+      "baseline": "M2_Ch3_SlowBase",
+      "metric": "fault_mse",
+      "variant": "main",
+      "cells": 9,
+      "available": 9,
+      "wins": 9,
+      "gain": 0.10923371246852248,
+      "ci_low": 0.08410660979228901,
+      "ci_high": 0.13514792805991757,
+      "p": 0.00019998000199980003,
+      "valid_replicates": 10000
+    },
+    {
+      "id": "RealBlock",
+      "target": "M4_Subspace_Full",
+      "baseline": "M2_Ch3_SlowBase",
+      "metric": "fault_mse",
+      "variant": "main",
+      "cells": 1,
+      "available": 1,
+      "wins": 1,
+      "gain": 0.1426383739550492,
+      "ci_low": 0.08847380450141645,
+      "ci_high": 0.22235613281546093,
+      "p": 0.00019998000199980003,
+      "valid_replicates": 10000
+    }
+  ],
+  "candidate_criteria": [
+    {
+      "criterion": "K1",
+      "status": "通过",
+      "passed": true,
+      "explanation": "M1/M2未改变，原口径复用。"
+    },
+    {
+      "criterion": "K2",
+      "status": "通过",
+      "passed": true,
+      "explanation": "M2与公平B2未改变，原口径复用。"
+    },
+    {
+      "criterion": "K3",
+      "status": "通过",
+      "passed": true,
+      "explanation": "O1/O2/RealBlock故障净收益均>5%且15项候选族Holm显著。"
+    },
+    {
+      "criterion": "K4",
+      "status": "通过",
+      "passed": true,
+      "explanation": "Ridge及CTF按原范围汇总，主族Holm与多数胜出条件均满足。"
+    },
+    {
+      "criterion": "K5",
+      "status": "未达到预设目标",
+      "passed": false,
+      "explanation": "三个66通道关系节省≥35%、MSE退化≤1%；四结构单元平均活跃簇更多且故障不劣。"
+    },
+    {
+      "criterion": "K6",
+      "status": "通过",
+      "passed": true,
+      "explanation": "沿用原C1对M2、其余13单元健康对M1口径；另报告全部17单元健康对M2。"
+    },
+    {
+      "criterion": "K7",
+      "status": "未达到预设目标",
+      "passed": false,
+      "explanation": "真实遮挡故障预测及重构递进改善，对Ridge两指标均候选族Holm显著。"
+    }
+  ],
+  "original_criteria": [
+    {
+      "criterion": "K1",
+      "status": "通过",
+      "passed": true,
+      "explanation": "M1/M2未改变，原口径复用。"
+    },
+    {
+      "criterion": "K2",
+      "status": "通过",
+      "passed": true,
+      "explanation": "M2与公平B2未改变，原口径复用。"
+    },
+    {
+      "criterion": "K3",
+      "status": "通过",
+      "passed": true,
+      "explanation": "O1/O2/RealBlock故障净收益均>5%且15项候选族Holm显著。"
+    },
+    {
+      "criterion": "K4",
+      "status": "通过",
+      "passed": true,
+      "explanation": "Ridge及CTF按原范围汇总，主族Holm与多数胜出条件均满足。"
+    },
+    {
+      "criterion": "K5",
+      "status": "未达到预设目标",
+      "passed": false,
+      "explanation": "三个66通道关系节省≥35%、MSE退化≤1%；四结构单元平均活跃簇更多且故障不劣。"
+    },
+    {
+      "criterion": "K6",
+      "status": "通过",
+      "passed": true,
+      "explanation": "沿用原C1对M2、其余13单元健康对M1口径；另报告全部17单元健康对M2。"
+    },
+    {
+      "criterion": "K7",
+      "status": "未达到预设目标",
+      "passed": false,
+      "explanation": "真实遮挡故障预测及重构递进改善，对Ridge两指标均候选族Holm显著。"
+    }
+  ]
+}

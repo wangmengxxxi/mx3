@@ -1,0 +1,42 @@
+% UTF-8; include with booktabs and a Chinese-capable LaTeX setup.
+\begin{tabular}{lllllllllll}
+\toprule
+question & comparison & baseline & metric & variant & cells & old\_gain & new\_gain & gain\_change\_pp & old\_effect & new\_effect \\
+\midrule
+1 故障净收益 & O1\_fault\_M2 & M2\_Ch3\_SlowBase & fault\_mse & main & 3 & 0.095406 & 0.092201 & -0.320447 & 9.54\%，95\%CI [6.38\%, 12.82\%] & 9.22\%，95\%CI [6.17\%, 12.34\%] \\
+1 故障净收益 & O2\_fault\_M2 & M2\_Ch3\_SlowBase & fault\_mse & main & 9 & 0.100392 & 0.109149 & 0.875714 & 10.04\%，95\%CI [7.18\%, 12.98\%] & 10.91\%，95\%CI [8.55\%, 13.47\%] \\
+1 故障净收益 & RealBlock\_fault\_M2 & M2\_Ch3\_SlowBase & fault\_mse & main & 1 & 0.143709 & 0.141584 & -0.212508 & 14.37\%，95\%CI [8.86\%, 22.60\%] & 14.16\%，95\%CI [8.87\%, 21.81\%] \\
+1 故障净收益 & 前六站O2\_fault\_M2 & M2\_Ch3\_SlowBase & fault\_mse & main & 1 & 0.061895 & 0.067351 & 0.545585 & 6.19\%，95\%CI [3.80\%, 9.40\%] & 6.74\%，95\%CI [4.32\%, 10.00\%] \\
+2 健康代价 & healthy\_ALL\_main & M2\_Ch3\_SlowBase & healthy\_mse & main & 17 & 0.000191 & 0.000374 & 0.018303 & 0.02\%，95\%CI [-0.39\%, 0.45\%] & 0.04\%，95\%CI [-0.35\%, 0.45\%] \\
+2 Weather健康 & healthy\_weather\_main & M2\_Ch3\_SlowBase & healthy\_mse & main & 3 & -0.001306 & -0.003375 & -0.206848 & -0.13\%，95\%CI [-1.28\%, 1.12\%] & -0.34\%，95\%CI [-1.51\%, 0.98\%] \\
+2 健康代价 & healthy\_ALL\_epoch4 & M2\_Ch3\_SlowBase & healthy\_mse & epoch4 & 17 & 0.008182 & 0.008733 & 0.055089 & 0.82\%，95\%CI [0.53\%, 1.17\%] & 0.87\%，95\%CI [0.59\%, 1.22\%] \\
+2 Weather健康 & healthy\_weather\_epoch4 & M2\_Ch3\_SlowBase & healthy\_mse & epoch4 & 3 & 0.019150 & 0.019403 & 0.025351 & 1.91\%，95\%CI [0.52\%, 3.61\%] & 1.94\%，95\%CI [0.58\%, 3.61\%] \\
+3 稠密图差距 & Weather\_\_O2\_\_2021\_Dense\_mse & M4\_Dense\_Exact & mse & main & 1 & -0.020865 & -0.018051 & 0.281470 & -2.09\%，95\%CI [-3.22\%, -1.05\%] & -1.81\%，95\%CI [-2.87\%, -0.85\%] \\
+3 稠密图差距 & Weather\_\_O2\_\_2021\_Dense\_fault\_mse & M4\_Dense\_Exact & fault\_mse & main & 1 & -0.014363 & 0.002606 & 1.696870 & -1.44\%，95\%CI [-3.01\%, 0.12\%] & 0.26\%，95\%CI [-1.28\%, 1.87\%] \\
+3 稠密图差距 & Weather\_\_O2\_\_2021\_Dense\_healthy\_mse & M4\_Dense\_Exact & healthy\_mse & main & 1 & -0.023818 & -0.027430 & -0.361194 & -2.38\%，95\%CI [-4.06\%, -0.79\%] & -2.74\%，95\%CI [-4.38\%, -1.25\%] \\
+3 稠密图差距 & AQBeijing66\_\_O2\_\_2021\_Dense\_mse & M4\_Dense\_Exact & mse & main & 1 & -0.061385 & -0.059099 & 0.228629 & -6.14\%，95\%CI [-8.19\%, -3.61\%] & -5.91\%，95\%CI [-7.93\%, -3.41\%] \\
+3 稠密图差距 & AQBeijing66\_\_O2\_\_2021\_Dense\_fault\_mse & M4\_Dense\_Exact & fault\_mse & main & 1 & -0.021744 & -0.015802 & 0.594228 & -2.17\%，95\%CI [-4.16\%, -0.12\%] & -1.58\%，95\%CI [-3.49\%, 0.46\%] \\
+3 稠密图差距 & AQBeijing66\_\_O2\_\_2021\_Dense\_healthy\_mse & M4\_Dense\_Exact & healthy\_mse & main & 1 & -0.076165 & -0.075242 & 0.092322 & -7.62\%，95\%CI [-9.71\%, -4.87\%] & -7.52\%，95\%CI [-9.65\%, -4.77\%] \\
+3 稠密图差距 & AQBeijing\_Heldout66\_\_O2\_\_2021\_Dense\_mse & M4\_Dense\_Exact & mse & main & 1 & -0.006245 & -0.006347 & -0.010130 & -0.62\%，95\%CI [-1.90\%, 0.48\%] & -0.63\%，95\%CI [-1.85\%, 0.42\%] \\
+3 稠密图差距 & AQBeijing\_Heldout66\_\_O2\_\_2021\_Dense\_fault\_mse & M4\_Dense\_Exact & fault\_mse & main & 1 & 0.023256 & 0.023878 & 0.062276 & 2.33\%，95\%CI [0.49\%, 4.20\%] & 2.39\%，95\%CI [0.68\%, 4.15\%] \\
+3 稠密图差距 & AQBeijing\_Heldout66\_\_O2\_\_2021\_Dense\_healthy\_mse & M4\_Dense\_Exact & healthy\_mse & main & 1 & -0.017537 & -0.017915 & -0.037843 & -1.75\%，95\%CI [-3.08\%, -0.68\%] & -1.79\%，95\%CI [-3.12\%, -0.73\%] \\
+3 稠密图差距 & AQBeijing\_Heldout66\_\_RealBlock\_\_2021\_Dense\_mse & M4\_Dense\_Exact & mse & main & 1 & 0.000478 & 0.000730 & 0.025240 & 0.05\%，95\%CI [-0.13\%, 0.25\%] & 0.07\%，95\%CI [-0.15\%, 0.31\%] \\
+3 稠密图差距 & AQBeijing\_Heldout66\_\_RealBlock\_\_2021\_Dense\_fault\_mse & M4\_Dense\_Exact & fault\_mse & main & 1 & 0.010355 & 0.007899 & -0.245603 & 1.04\%，95\%CI [0.02\%, 2.67\%] & 0.79\%，95\%CI [-0.29\%, 2.21\%] \\
+3 稠密图差距 & AQBeijing\_Heldout66\_\_RealBlock\_\_2021\_Dense\_healthy\_mse & M4\_Dense\_Exact & healthy\_mse & main & 1 & -0.001536 & -0.000916 & 0.061993 & -0.15\%，95\%CI [-0.33\%, 0.05\%] & -0.09\%，95\%CI [-0.25\%, 0.08\%] \\
+4 硬聚类对照 & structure\_Hard\_fault & M4\_Cluster\_Hard & fault\_mse & main & 4 & 0.023824 & 0.028935 & 0.511044 & 2.38\%，95\%CI [1.33\%, 3.70\%] & 2.89\%，95\%CI [1.83\%, 4.23\%] \\
+5 Weather对Ridge & Weather\_O2\_2021\_mse & B3\_CrossRidge\_DUET & mse & main & 1 & -0.000929 & 0.001831 & 0.275973 & -0.09\%，95\%CI [-4.02\%, 3.84\%] & 0.18\%，95\%CI [-3.82\%, 4.25\%] \\
+5 Weather对Ridge & Weather\_O2\_2021\_fault\_mse & B3\_CrossRidge\_DUET & fault\_mse & main & 1 & -0.052467 & -0.034861 & 1.760612 & -5.25\%，95\%CI [-17.27\%, 5.56\%] & -3.49\%，95\%CI [-15.75\%, 7.61\%] \\
+5 Weather对Ridge & Weather\_O2\_2021\_healthy\_mse & B3\_CrossRidge\_DUET & healthy\_mse & main & 1 & 0.020645 & 0.017190 & -0.345508 & 2.06\%，95\%CI [0.31\%, 3.99\%] & 1.72\%，95\%CI [0.01\%, 3.58\%] \\
+5 Weather对Ridge & Weather\_O2\_2022\_mse & B3\_CrossRidge\_DUET & mse & main & 1 & 0.035400 & 0.035228 & -0.017213 & 3.54\%，95\%CI [-6.72\%, 13.18\%] & 3.52\%，95\%CI [-5.77\%, 12.89\%] \\
+5 Weather对Ridge & Weather\_O2\_2022\_fault\_mse & B3\_CrossRidge\_DUET & fault\_mse & main & 1 & 0.005627 & 0.015207 & 0.958014 & 0.56\%，95\%CI [-29.31\%, 26.38\%] & 1.52\%，95\%CI [-25.63\%, 26.83\%] \\
+5 Weather对Ridge & Weather\_O2\_2022\_healthy\_mse & B3\_CrossRidge\_DUET & healthy\_mse & main & 1 & 0.051631 & 0.046143 & -0.548865 & 5.16\%，95\%CI [2.86\%, 7.66\%] & 4.61\%，95\%CI [2.28\%, 7.18\%] \\
+5 Weather对Ridge & Weather\_O2\_2023\_mse & B3\_CrossRidge\_DUET & mse & main & 1 & 0.058355 & 0.062592 & 0.423609 & 5.84\%，95\%CI [-0.49\%, 12.51\%] & 6.26\%，95\%CI [0.56\%, 12.34\%] \\
+5 Weather对Ridge & Weather\_O2\_2023\_fault\_mse & B3\_CrossRidge\_DUET & fault\_mse & main & 1 & 0.065240 & 0.072012 & 0.677275 & 6.52\%，95\%CI [-9.63\%, 20.99\%] & 7.20\%，95\%CI [-6.79\%, 20.45\%] \\
+5 Weather对Ridge & Weather\_O2\_2023\_healthy\_mse & B3\_CrossRidge\_DUET & healthy\_mse & main & 1 & 0.054714 & 0.057608 & 0.289413 & 5.47\%，95\%CI [2.79\%, 8.42\%] & 5.76\%，95\%CI [3.14\%, 8.68\%] \\
+5 Weather三种子汇总 & Weather\_O2\_all\_mse & B3\_CrossRidge\_DUET & mse & main & 3 & 0.030942 & 0.033217 & 0.227456 & 3.09\%，95\%CI [-1.43\%, 7.67\%] & 3.32\%，95\%CI [-1.02\%, 7.90\%] \\
+5 Weather三种子汇总 & Weather\_O2\_all\_fault\_mse & B3\_CrossRidge\_DUET & fault\_mse & main & 3 & 0.006133 & 0.017453 & 1.131967 & 0.61\%，95\%CI [-12.70\%, 13.01\%] & 1.75\%，95\%CI [-11.01\%, 13.98\%] \\
+5 Weather三种子汇总 & Weather\_O2\_all\_healthy\_mse & B3\_CrossRidge\_DUET & healthy\_mse & main & 3 & 0.042330 & 0.040314 & -0.201653 & 4.23\%，95\%CI [2.80\%, 5.82\%] & 4.03\%，95\%CI [2.57\%, 5.64\%] \\
+6 RealBlock对Ridge & RealBlock\_Ridge\_fault\_mse & B3\_CrossRidge\_DUET & fault\_mse & main & 1 & 0.103308 & 0.101082 & -0.222534 & 10.33\%，95\%CI [3.53\%, 22.70\%] & 10.11\%，95\%CI [2.93\%, 22.56\%] \\
+6 RealBlock对Ridge & RealBlock\_Ridge\_reconstruction\_mse & B3\_CrossRidge\_DUET & reconstruction\_mse & main & 1 & 0.327286 & 0.320416 & -0.686958 & 32.73\%，95\%CI [-1.48\%, 61.79\%] & 32.04\%，95\%CI [-4.21\%, 61.73\%] \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,1062 @@
+{
+  "ETTh1__C1__H96__seed2021__M0_DUET_ffill": {
+    "key": "ETTh1__C1__H96__seed2021__M0_DUET_ffill",
+    "dataset": "ETTh1",
+    "scenario": "C1",
+    "seed": 2021,
+    "model": "M0_DUET_ffill",
+    "H": 96,
+    "group": "T1",
+    "diagnostic": false
+  },
+  "ETTh1__C1__H96__seed2021__M1_Ch3_Clip": {
+    "key": "ETTh1__C1__H96__seed2021__M1_Ch3_Clip",
+    "dataset": "ETTh1",
+    "scenario": "C1",
+    "seed": 2021,
+    "model": "M1_Ch3_Clip",
+    "H": 96,
+    "group": "T1",
+    "diagnostic": false
+  },
+  "ETTh1__C1__H96__seed2021__M2_Ch3_SlowBase": {
+    "key": "ETTh1__C1__H96__seed2021__M2_Ch3_SlowBase",
+    "dataset": "ETTh1",
+    "scenario": "C1",
+    "seed": 2021,
+    "model": "M2_Ch3_SlowBase",
+    "H": 96,
+    "group": "T1",
+    "diagnostic": true
+  },
+  "ETTh1__C1__H96__seed2021__M4_Cluster_Full": {
+    "key": "ETTh1__C1__H96__seed2021__M4_Cluster_Full",
+    "dataset": "ETTh1",
+    "scenario": "C1",
+    "seed": 2021,
+    "model": "M4_Cluster_Full",
+    "H": 96,
+    "group": "T1",
+    "diagnostic": true
+  },
+  "ETTh1__C1__H96__seed2022__M0_DUET_ffill": {
+    "key": "ETTh1__C1__H96__seed2022__M0_DUET_ffill",
+    "dataset": "ETTh1",
+    "scenario": "C1",
+    "seed": 2022,
+    "model": "M0_DUET_ffill",
+    "H": 96,
+    "group": "T1",
+    "diagnostic": false
+  },
+  "ETTh1__C1__H96__seed2022__M1_Ch3_Clip": {
+    "key": "ETTh1__C1__H96__seed2022__M1_Ch3_Clip",
+    "dataset": "ETTh1",
+    "scenario": "C1",
+    "seed": 2022,
+    "model": "M1_Ch3_Clip",
+    "H": 96,
+    "group": "T1",
+    "diagnostic": false
+  },
+  "ETTh1__C1__H96__seed2022__M2_Ch3_SlowBase": {
+    "key": "ETTh1__C1__H96__seed2022__M2_Ch3_SlowBase",
+    "dataset": "ETTh1",
+    "scenario": "C1",
+    "seed": 2022,
+    "model": "M2_Ch3_SlowBase",
+    "H": 96,
+    "group": "T1",
+    "diagnostic": false
+  },
+  "ETTh1__C1__H96__seed2023__M0_DUET_ffill": {
+    "key": "ETTh1__C1__H96__seed2023__M0_DUET_ffill",
+    "dataset": "ETTh1",
+    "scenario": "C1",
+    "seed": 2023,
+    "model": "M0_DUET_ffill",
+    "H": 96,
+    "group": "T1",
+    "diagnostic": false
+  },
+  "ETTh1__C1__H96__seed2023__M1_Ch3_Clip": {
+    "key": "ETTh1__C1__H96__seed2023__M1_Ch3_Clip",
+    "dataset": "ETTh1",
+    "scenario": "C1",
+    "seed": 2023,
+    "model": "M1_Ch3_Clip",
+    "H": 96,
+    "group": "T1",
+    "diagnostic": false
+  },
+  "ETTh1__C1__H96__seed2023__M2_Ch3_SlowBase": {
+    "key": "ETTh1__C1__H96__seed2023__M2_Ch3_SlowBase",
+    "dataset": "ETTh1",
+    "scenario": "C1",
+    "seed": 2023,
+    "model": "M2_Ch3_SlowBase",
+    "H": 96,
+    "group": "T1",
+    "diagnostic": false
+  },
+  "AQShunyi__C1__H96__seed2021__M0_DUET_ffill": {
+    "key": "AQShunyi__C1__H96__seed2021__M0_DUET_ffill",
+    "dataset": "AQShunyi",
+    "scenario": "C1",
+    "seed": 2021,
+    "model": "M0_DUET_ffill",
+    "H": 96,
+    "group": "T1",
+    "diagnostic": false
+  },
+  "AQShunyi__C1__H96__seed2021__M1_Ch3_Clip": {
+    "key": "AQShunyi__C1__H96__seed2021__M1_Ch3_Clip",
+    "dataset": "AQShunyi",
+    "scenario": "C1",
+    "seed": 2021,
+    "model": "M1_Ch3_Clip",
+    "H": 96,
+    "group": "T1",
+    "diagnostic": false
+  },
+  "AQShunyi__C1__H96__seed2021__M2_Ch3_SlowBase": {
+    "key": "AQShunyi__C1__H96__seed2021__M2_Ch3_SlowBase",
+    "dataset": "AQShunyi",
+    "scenario": "C1",
+    "seed": 2021,
+    "model": "M2_Ch3_SlowBase",
+    "H": 96,
+    "group": "T1",
+    "diagnostic": true
+  },
+  "AQShunyi__C1__H96__seed2021__M4_Cluster_Full": {
+    "key": "AQShunyi__C1__H96__seed2021__M4_Cluster_Full",
+    "dataset": "AQShunyi",
+    "scenario": "C1",
+    "seed": 2021,
+    "model": "M4_Cluster_Full",
+    "H": 96,
+    "group": "T1",
+    "diagnostic": true
+  },
+  "AQShunyi__C1__H96__seed2022__M0_DUET_ffill": {
+    "key": "AQShunyi__C1__H96__seed2022__M0_DUET_ffill",
+    "dataset": "AQShunyi",
+    "scenario": "C1",
+    "seed": 2022,
+    "model": "M0_DUET_ffill",
+    "H": 96,
+    "group": "T1",
+    "diagnostic": false
+  },
+  "AQShunyi__C1__H96__seed2022__M1_Ch3_Clip": {
+    "key": "AQShunyi__C1__H96__seed2022__M1_Ch3_Clip",
+    "dataset": "AQShunyi",
+    "scenario": "C1",
+    "seed": 2022,
+    "model": "M1_Ch3_Clip",
+    "H": 96,
+    "group": "T1",
+    "diagnostic": false
+  },
+  "AQShunyi__C1__H96__seed2022__M2_Ch3_SlowBase": {
+    "key": "AQShunyi__C1__H96__seed2022__M2_Ch3_SlowBase",
+    "dataset": "AQShunyi",
+    "scenario": "C1",
+    "seed": 2022,
+    "model": "M2_Ch3_SlowBase",
+    "H": 96,
+    "group": "T1",
+    "diagnostic": false
+  },
+  "AQShunyi__C1__H96__seed2023__M0_DUET_ffill": {
+    "key": "AQShunyi__C1__H96__seed2023__M0_DUET_ffill",
+    "dataset": "AQShunyi",
+    "scenario": "C1",
+    "seed": 2023,
+    "model": "M0_DUET_ffill",
+    "H": 96,
+    "group": "T1",
+    "diagnostic": false
+  },
+  "AQShunyi__C1__H96__seed2023__M1_Ch3_Clip": {
+    "key": "AQShunyi__C1__H96__seed2023__M1_Ch3_Clip",
+    "dataset": "AQShunyi",
+    "scenario": "C1",
+    "seed": 2023,
+    "model": "M1_Ch3_Clip",
+    "H": 96,
+    "group": "T1",
+    "diagnostic": false
+  },
+  "AQShunyi__C1__H96__seed2023__M2_Ch3_SlowBase": {
+    "key": "AQShunyi__C1__H96__seed2023__M2_Ch3_SlowBase",
+    "dataset": "AQShunyi",
+    "scenario": "C1",
+    "seed": 2023,
+    "model": "M2_Ch3_SlowBase",
+    "H": 96,
+    "group": "T1",
+    "diagnostic": false
+  },
+  "Weather__C1__H96__seed2021__M0_DUET_ffill": {
+    "key": "Weather__C1__H96__seed2021__M0_DUET_ffill",
+    "dataset": "Weather",
+    "scenario": "C1",
+    "seed": 2021,
+    "model": "M0_DUET_ffill",
+    "H": 96,
+    "group": "T1",
+    "diagnostic": false
+  },
+  "Weather__C1__H96__seed2021__M1_Ch3_Clip": {
+    "key": "Weather__C1__H96__seed2021__M1_Ch3_Clip",
+    "dataset": "Weather",
+    "scenario": "C1",
+    "seed": 2021,
+    "model": "M1_Ch3_Clip",
+    "H": 96,
+    "group": "T1",
+    "diagnostic": false
+  },
+  "Weather__C1__H96__seed2021__M2_Ch3_SlowBase": {
+    "key": "Weather__C1__H96__seed2021__M2_Ch3_SlowBase",
+    "dataset": "Weather",
+    "scenario": "C1",
+    "seed": 2021,
+    "model": "M2_Ch3_SlowBase",
+    "H": 96,
+    "group": "T1",
+    "diagnostic": true
+  },
+  "Weather__C1__H96__seed2021__M4_Cluster_Full": {
+    "key": "Weather__C1__H96__seed2021__M4_Cluster_Full",
+    "dataset": "Weather",
+    "scenario": "C1",
+    "seed": 2021,
+    "model": "M4_Cluster_Full",
+    "H": 96,
+    "group": "T1",
+    "diagnostic": true
+  },
+  "Weather__C1__H96__seed2022__M0_DUET_ffill": {
+    "key": "Weather__C1__H96__seed2022__M0_DUET_ffill",
+    "dataset": "Weather",
+    "scenario": "C1",
+    "seed": 2022,
+    "model": "M0_DUET_ffill",
+    "H": 96,
+    "group": "T1",
+    "diagnostic": false
+  },
+  "Weather__C1__H96__seed2022__M1_Ch3_Clip": {
+    "key": "Weather__C1__H96__seed2022__M1_Ch3_Clip",
+    "dataset": "Weather",
+    "scenario": "C1",
+    "seed": 2022,
+    "model": "M1_Ch3_Clip",
+    "H": 96,
+    "group": "T1",
+    "diagnostic": false
+  },
+  "Weather__C1__H96__seed2022__M2_Ch3_SlowBase": {
+    "key": "Weather__C1__H96__seed2022__M2_Ch3_SlowBase",
+    "dataset": "Weather",
+    "scenario": "C1",
+    "seed": 2022,
+    "model": "M2_Ch3_SlowBase",
+    "H": 96,
+    "group": "T1",
+    "diagnostic": false
+  },
+  "Weather__C1__H96__seed2023__M0_DUET_ffill": {
+    "key": "Weather__C1__H96__seed2023__M0_DUET_ffill",
+    "dataset": "Weather",
+    "scenario": "C1",
+    "seed": 2023,
+    "model": "M0_DUET_ffill",
+    "H": 96,
+    "group": "T1",
+    "diagnostic": false
+  },
+  "Weather__C1__H96__seed2023__M1_Ch3_Clip": {
+    "key": "Weather__C1__H96__seed2023__M1_Ch3_Clip",
+    "dataset": "Weather",
+    "scenario": "C1",
+    "seed": 2023,
+    "model": "M1_Ch3_Clip",
+    "H": 96,
+    "group": "T1",
+    "diagnostic": false
+  },
+  "Weather__C1__H96__seed2023__M2_Ch3_SlowBase": {
+    "key": "Weather__C1__H96__seed2023__M2_Ch3_SlowBase",
+    "dataset": "Weather",
+    "scenario": "C1",
+    "seed": 2023,
+    "model": "M2_Ch3_SlowBase",
+    "H": 96,
+    "group": "T1",
+    "diagnostic": false
+  },
+  "AQShunyi__O1__H96__seed2021__M1_Ch3_Clip": {
+    "key": "AQShunyi__O1__H96__seed2021__M1_Ch3_Clip",
+    "dataset": "AQShunyi",
+    "scenario": "O1",
+    "seed": 2021,
+    "model": "M1_Ch3_Clip",
+    "H": 96,
+    "group": "T2",
+    "diagnostic": false
+  },
+  "AQShunyi__O1__H96__seed2021__B2_Fair_MaskAug": {
+    "key": "AQShunyi__O1__H96__seed2021__B2_Fair_MaskAug",
+    "dataset": "AQShunyi",
+    "scenario": "O1",
+    "seed": 2021,
+    "model": "B2_Fair_MaskAug",
+    "H": 96,
+    "group": "T2",
+    "diagnostic": false
+  },
+  "AQShunyi__O1__H96__seed2021__M2_Ch3_SlowBase": {
+    "key": "AQShunyi__O1__H96__seed2021__M2_Ch3_SlowBase",
+    "dataset": "AQShunyi",
+    "scenario": "O1",
+    "seed": 2021,
+    "model": "M2_Ch3_SlowBase",
+    "H": 96,
+    "group": "T2",
+    "diagnostic": true
+  },
+  "AQShunyi__O1__H96__seed2021__B3_CrossRidge_DUET": {
+    "key": "AQShunyi__O1__H96__seed2021__B3_CrossRidge_DUET",
+    "dataset": "AQShunyi",
+    "scenario": "O1",
+    "seed": 2021,
+    "model": "B3_CrossRidge_DUET",
+    "H": 96,
+    "group": "T2",
+    "diagnostic": false
+  },
+  "AQShunyi__O1__H96__seed2021__ChannelTokenFormer": {
+    "key": "AQShunyi__O1__H96__seed2021__ChannelTokenFormer",
+    "dataset": "AQShunyi",
+    "scenario": "O1",
+    "seed": 2021,
+    "model": "ChannelTokenFormer",
+    "H": 96,
+    "group": "T2",
+    "diagnostic": false
+  },
+  "AQShunyi__O1__H96__seed2021__M4_Cluster_Full": {
+    "key": "AQShunyi__O1__H96__seed2021__M4_Cluster_Full",
+    "dataset": "AQShunyi",
+    "scenario": "O1",
+    "seed": 2021,
+    "model": "M4_Cluster_Full",
+    "H": 96,
+    "group": "T2",
+    "diagnostic": true
+  },
+  "Weather__O1__H96__seed2021__M1_Ch3_Clip": {
+    "key": "Weather__O1__H96__seed2021__M1_Ch3_Clip",
+    "dataset": "Weather",
+    "scenario": "O1",
+    "seed": 2021,
+    "model": "M1_Ch3_Clip",
+    "H": 96,
+    "group": "T2",
+    "diagnostic": false
+  },
+  "Weather__O1__H96__seed2021__B2_Fair_MaskAug": {
+    "key": "Weather__O1__H96__seed2021__B2_Fair_MaskAug",
+    "dataset": "Weather",
+    "scenario": "O1",
+    "seed": 2021,
+    "model": "B2_Fair_MaskAug",
+    "H": 96,
+    "group": "T2",
+    "diagnostic": false
+  },
+  "Weather__O1__H96__seed2021__M2_Ch3_SlowBase": {
+    "key": "Weather__O1__H96__seed2021__M2_Ch3_SlowBase",
+    "dataset": "Weather",
+    "scenario": "O1",
+    "seed": 2021,
+    "model": "M2_Ch3_SlowBase",
+    "H": 96,
+    "group": "T2",
+    "diagnostic": true
+  },
+  "Weather__O1__H96__seed2021__B3_CrossRidge_DUET": {
+    "key": "Weather__O1__H96__seed2021__B3_CrossRidge_DUET",
+    "dataset": "Weather",
+    "scenario": "O1",
+    "seed": 2021,
+    "model": "B3_CrossRidge_DUET",
+    "H": 96,
+    "group": "T2",
+    "diagnostic": false
+  },
+  "Weather__O1__H96__seed2021__ChannelTokenFormer": {
+    "key": "Weather__O1__H96__seed2021__ChannelTokenFormer",
+    "dataset": "Weather",
+    "scenario": "O1",
+    "seed": 2021,
+    "model": "ChannelTokenFormer",
+    "H": 96,
+    "group": "T2",
+    "diagnostic": false
+  },
+  "Weather__O1__H96__seed2021__M4_Cluster_Full": {
+    "key": "Weather__O1__H96__seed2021__M4_Cluster_Full",
+    "dataset": "Weather",
+    "scenario": "O1",
+    "seed": 2021,
+    "model": "M4_Cluster_Full",
+    "H": 96,
+    "group": "T2",
+    "diagnostic": true
+  },
+  "AQBeijing_Heldout66__O1__H96__seed2021__M1_Ch3_Clip": {
+    "key": "AQBeijing_Heldout66__O1__H96__seed2021__M1_Ch3_Clip",
+    "dataset": "AQBeijing_Heldout66",
+    "scenario": "O1",
+    "seed": 2021,
+    "model": "M1_Ch3_Clip",
+    "H": 96,
+    "group": "T2",
+    "diagnostic": false
+  },
+  "AQBeijing_Heldout66__O1__H96__seed2021__B2_Fair_MaskAug": {
+    "key": "AQBeijing_Heldout66__O1__H96__seed2021__B2_Fair_MaskAug",
+    "dataset": "AQBeijing_Heldout66",
+    "scenario": "O1",
+    "seed": 2021,
+    "model": "B2_Fair_MaskAug",
+    "H": 96,
+    "group": "T2",
+    "diagnostic": false
+  },
+  "AQBeijing_Heldout66__O1__H96__seed2021__M2_Ch3_SlowBase": {
+    "key": "AQBeijing_Heldout66__O1__H96__seed2021__M2_Ch3_SlowBase",
+    "dataset": "AQBeijing_Heldout66",
+    "scenario": "O1",
+    "seed": 2021,
+    "model": "M2_Ch3_SlowBase",
+    "H": 96,
+    "group": "T2",
+    "diagnostic": true
+  },
+  "AQBeijing_Heldout66__O1__H96__seed2021__B3_CrossRidge_DUET": {
+    "key": "AQBeijing_Heldout66__O1__H96__seed2021__B3_CrossRidge_DUET",
+    "dataset": "AQBeijing_Heldout66",
+    "scenario": "O1",
+    "seed": 2021,
+    "model": "B3_CrossRidge_DUET",
+    "H": 96,
+    "group": "T2",
+    "diagnostic": false
+  },
+  "AQBeijing_Heldout66__O1__H96__seed2021__ChannelTokenFormer": {
+    "key": "AQBeijing_Heldout66__O1__H96__seed2021__ChannelTokenFormer",
+    "dataset": "AQBeijing_Heldout66",
+    "scenario": "O1",
+    "seed": 2021,
+    "model": "ChannelTokenFormer",
+    "H": 96,
+    "group": "T2",
+    "diagnostic": false
+  },
+  "AQBeijing_Heldout66__O1__H96__seed2021__M4_Cluster_Full": {
+    "key": "AQBeijing_Heldout66__O1__H96__seed2021__M4_Cluster_Full",
+    "dataset": "AQBeijing_Heldout66",
+    "scenario": "O1",
+    "seed": 2021,
+    "model": "M4_Cluster_Full",
+    "H": 96,
+    "group": "T2",
+    "diagnostic": true
+  },
+  "AQShunyi__O2__H96__seed2021__M1_Ch3_Clip": {
+    "key": "AQShunyi__O2__H96__seed2021__M1_Ch3_Clip",
+    "dataset": "AQShunyi",
+    "scenario": "O2",
+    "seed": 2021,
+    "model": "M1_Ch3_Clip",
+    "H": 96,
+    "group": "T3a",
+    "diagnostic": false
+  },
+  "AQShunyi__O2__H96__seed2021__B2_Fair_MaskAug": {
+    "key": "AQShunyi__O2__H96__seed2021__B2_Fair_MaskAug",
+    "dataset": "AQShunyi",
+    "scenario": "O2",
+    "seed": 2021,
+    "model": "B2_Fair_MaskAug",
+    "H": 96,
+    "group": "T3a",
+    "diagnostic": false
+  },
+  "AQShunyi__O2__H96__seed2021__M2_Ch3_SlowBase": {
+    "key": "AQShunyi__O2__H96__seed2021__M2_Ch3_SlowBase",
+    "dataset": "AQShunyi",
+    "scenario": "O2",
+    "seed": 2021,
+    "model": "M2_Ch3_SlowBase",
+    "H": 96,
+    "group": "T3a",
+    "diagnostic": true
+  },
+  "AQShunyi__O2__H96__seed2021__B3_CrossRidge_DUET": {
+    "key": "AQShunyi__O2__H96__seed2021__B3_CrossRidge_DUET",
+    "dataset": "AQShunyi",
+    "scenario": "O2",
+    "seed": 2021,
+    "model": "B3_CrossRidge_DUET",
+    "H": 96,
+    "group": "T3a",
+    "diagnostic": false
+  },
+  "AQShunyi__O2__H96__seed2021__ChannelTokenFormer": {
+    "key": "AQShunyi__O2__H96__seed2021__ChannelTokenFormer",
+    "dataset": "AQShunyi",
+    "scenario": "O2",
+    "seed": 2021,
+    "model": "ChannelTokenFormer",
+    "H": 96,
+    "group": "T3a",
+    "diagnostic": false
+  },
+  "AQShunyi__O2__H96__seed2021__M4_Cluster_Full": {
+    "key": "AQShunyi__O2__H96__seed2021__M4_Cluster_Full",
+    "dataset": "AQShunyi",
+    "scenario": "O2",
+    "seed": 2021,
+    "model": "M4_Cluster_Full",
+    "H": 96,
+    "group": "T3a",
+    "diagnostic": true
+  },
+  "Weather__O2__H96__seed2021__M1_Ch3_Clip": {
+    "key": "Weather__O2__H96__seed2021__M1_Ch3_Clip",
+    "dataset": "Weather",
+    "scenario": "O2",
+    "seed": 2021,
+    "model": "M1_Ch3_Clip",
+    "H": 96,
+    "group": "T3a",
+    "diagnostic": false
+  },
+  "Weather__O2__H96__seed2021__B2_Fair_MaskAug": {
+    "key": "Weather__O2__H96__seed2021__B2_Fair_MaskAug",
+    "dataset": "Weather",
+    "scenario": "O2",
+    "seed": 2021,
+    "model": "B2_Fair_MaskAug",
+    "H": 96,
+    "group": "T3a",
+    "diagnostic": false
+  },
+  "Weather__O2__H96__seed2021__M2_Ch3_SlowBase": {
+    "key": "Weather__O2__H96__seed2021__M2_Ch3_SlowBase",
+    "dataset": "Weather",
+    "scenario": "O2",
+    "seed": 2021,
+    "model": "M2_Ch3_SlowBase",
+    "H": 96,
+    "group": "T3a",
+    "diagnostic": true
+  },
+  "Weather__O2__H96__seed2021__B3_CrossRidge_DUET": {
+    "key": "Weather__O2__H96__seed2021__B3_CrossRidge_DUET",
+    "dataset": "Weather",
+    "scenario": "O2",
+    "seed": 2021,
+    "model": "B3_CrossRidge_DUET",
+    "H": 96,
+    "group": "T3a",
+    "diagnostic": false
+  },
+  "Weather__O2__H96__seed2021__ChannelTokenFormer": {
+    "key": "Weather__O2__H96__seed2021__ChannelTokenFormer",
+    "dataset": "Weather",
+    "scenario": "O2",
+    "seed": 2021,
+    "model": "ChannelTokenFormer",
+    "H": 96,
+    "group": "T3a",
+    "diagnostic": false
+  },
+  "Weather__O2__H96__seed2021__M4_Cluster_Full": {
+    "key": "Weather__O2__H96__seed2021__M4_Cluster_Full",
+    "dataset": "Weather",
+    "scenario": "O2",
+    "seed": 2021,
+    "model": "M4_Cluster_Full",
+    "H": 96,
+    "group": "T3a",
+    "diagnostic": true
+  },
+  "AQBeijing_Heldout66__O2__H96__seed2021__M1_Ch3_Clip": {
+    "key": "AQBeijing_Heldout66__O2__H96__seed2021__M1_Ch3_Clip",
+    "dataset": "AQBeijing_Heldout66",
+    "scenario": "O2",
+    "seed": 2021,
+    "model": "M1_Ch3_Clip",
+    "H": 96,
+    "group": "T3a",
+    "diagnostic": false
+  },
+  "AQBeijing_Heldout66__O2__H96__seed2021__B2_Fair_MaskAug": {
+    "key": "AQBeijing_Heldout66__O2__H96__seed2021__B2_Fair_MaskAug",
+    "dataset": "AQBeijing_Heldout66",
+    "scenario": "O2",
+    "seed": 2021,
+    "model": "B2_Fair_MaskAug",
+    "H": 96,
+    "group": "T3a",
+    "diagnostic": false
+  },
+  "AQBeijing_Heldout66__O2__H96__seed2021__M2_Ch3_SlowBase": {
+    "key": "AQBeijing_Heldout66__O2__H96__seed2021__M2_Ch3_SlowBase",
+    "dataset": "AQBeijing_Heldout66",
+    "scenario": "O2",
+    "seed": 2021,
+    "model": "M2_Ch3_SlowBase",
+    "H": 96,
+    "group": "T3a",
+    "diagnostic": true
+  },
+  "AQBeijing_Heldout66__O2__H96__seed2021__B3_CrossRidge_DUET": {
+    "key": "AQBeijing_Heldout66__O2__H96__seed2021__B3_CrossRidge_DUET",
+    "dataset": "AQBeijing_Heldout66",
+    "scenario": "O2",
+    "seed": 2021,
+    "model": "B3_CrossRidge_DUET",
+    "H": 96,
+    "group": "T3a",
+    "diagnostic": false
+  },
+  "AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer": {
+    "key": "AQBeijing_Heldout66__O2__H96__seed2021__ChannelTokenFormer",
+    "dataset": "AQBeijing_Heldout66",
+    "scenario": "O2",
+    "seed": 2021,
+    "model": "ChannelTokenFormer",
+    "H": 96,
+    "group": "T3a",
+    "diagnostic": false
+  },
+  "AQBeijing_Heldout66__O2__H96__seed2021__M4_Cluster_Full": {
+    "key": "AQBeijing_Heldout66__O2__H96__seed2021__M4_Cluster_Full",
+    "dataset": "AQBeijing_Heldout66",
+    "scenario": "O2",
+    "seed": 2021,
+    "model": "M4_Cluster_Full",
+    "H": 96,
+    "group": "T3a",
+    "diagnostic": true
+  },
+  "Weather__O2__H96__seed2021__M4_Dense_Exact": {
+    "key": "Weather__O2__H96__seed2021__M4_Dense_Exact",
+    "dataset": "Weather",
+    "scenario": "O2",
+    "seed": 2021,
+    "model": "M4_Dense_Exact",
+    "H": 96,
+    "group": "T3b",
+    "diagnostic": false
+  },
+  "Weather__O2__H96__seed2021__M4_Cluster_Hard": {
+    "key": "Weather__O2__H96__seed2021__M4_Cluster_Hard",
+    "dataset": "Weather",
+    "scenario": "O2",
+    "seed": 2021,
+    "model": "M4_Cluster_Hard",
+    "H": 96,
+    "group": "T3b",
+    "diagnostic": false
+  },
+  "AQBeijing_Heldout66__O2__H96__seed2021__M4_Dense_Exact": {
+    "key": "AQBeijing_Heldout66__O2__H96__seed2021__M4_Dense_Exact",
+    "dataset": "AQBeijing_Heldout66",
+    "scenario": "O2",
+    "seed": 2021,
+    "model": "M4_Dense_Exact",
+    "H": 96,
+    "group": "T3b",
+    "diagnostic": false
+  },
+  "AQBeijing_Heldout66__O2__H96__seed2021__M4_Cluster_Hard": {
+    "key": "AQBeijing_Heldout66__O2__H96__seed2021__M4_Cluster_Hard",
+    "dataset": "AQBeijing_Heldout66",
+    "scenario": "O2",
+    "seed": 2021,
+    "model": "M4_Cluster_Hard",
+    "H": 96,
+    "group": "T3b",
+    "diagnostic": false
+  },
+  "AQBeijing66__O2__H96__seed2021__M1_Ch3_Clip": {
+    "key": "AQBeijing66__O2__H96__seed2021__M1_Ch3_Clip",
+    "dataset": "AQBeijing66",
+    "scenario": "O2",
+    "seed": 2021,
+    "model": "M1_Ch3_Clip",
+    "H": 96,
+    "group": "T3b",
+    "diagnostic": false
+  },
+  "AQBeijing66__O2__H96__seed2021__M2_Ch3_SlowBase": {
+    "key": "AQBeijing66__O2__H96__seed2021__M2_Ch3_SlowBase",
+    "dataset": "AQBeijing66",
+    "scenario": "O2",
+    "seed": 2021,
+    "model": "M2_Ch3_SlowBase",
+    "H": 96,
+    "group": "T3b",
+    "diagnostic": true
+  },
+  "AQBeijing66__O2__H96__seed2021__M4_Dense_Exact": {
+    "key": "AQBeijing66__O2__H96__seed2021__M4_Dense_Exact",
+    "dataset": "AQBeijing66",
+    "scenario": "O2",
+    "seed": 2021,
+    "model": "M4_Dense_Exact",
+    "H": 96,
+    "group": "T3b",
+    "diagnostic": false
+  },
+  "AQBeijing66__O2__H96__seed2021__M4_Cluster_Hard": {
+    "key": "AQBeijing66__O2__H96__seed2021__M4_Cluster_Hard",
+    "dataset": "AQBeijing66",
+    "scenario": "O2",
+    "seed": 2021,
+    "model": "M4_Cluster_Hard",
+    "H": 96,
+    "group": "T3b",
+    "diagnostic": false
+  },
+  "AQBeijing66__O2__H96__seed2021__M4_Cluster_Full": {
+    "key": "AQBeijing66__O2__H96__seed2021__M4_Cluster_Full",
+    "dataset": "AQBeijing66",
+    "scenario": "O2",
+    "seed": 2021,
+    "model": "M4_Cluster_Full",
+    "H": 96,
+    "group": "T3b",
+    "diagnostic": true
+  },
+  "AQShunyi__O2__H96__seed2022__M1_Ch3_Clip": {
+    "key": "AQShunyi__O2__H96__seed2022__M1_Ch3_Clip",
+    "dataset": "AQShunyi",
+    "scenario": "O2",
+    "seed": 2022,
+    "model": "M1_Ch3_Clip",
+    "H": 96,
+    "group": "T3c",
+    "diagnostic": false
+  },
+  "AQShunyi__O2__H96__seed2022__M2_Ch3_SlowBase": {
+    "key": "AQShunyi__O2__H96__seed2022__M2_Ch3_SlowBase",
+    "dataset": "AQShunyi",
+    "scenario": "O2",
+    "seed": 2022,
+    "model": "M2_Ch3_SlowBase",
+    "H": 96,
+    "group": "T3c",
+    "diagnostic": true
+  },
+  "AQShunyi__O2__H96__seed2022__B3_CrossRidge_DUET": {
+    "key": "AQShunyi__O2__H96__seed2022__B3_CrossRidge_DUET",
+    "dataset": "AQShunyi",
+    "scenario": "O2",
+    "seed": 2022,
+    "model": "B3_CrossRidge_DUET",
+    "H": 96,
+    "group": "T3c",
+    "diagnostic": false
+  },
+  "AQShunyi__O2__H96__seed2022__M4_Cluster_Full": {
+    "key": "AQShunyi__O2__H96__seed2022__M4_Cluster_Full",
+    "dataset": "AQShunyi",
+    "scenario": "O2",
+    "seed": 2022,
+    "model": "M4_Cluster_Full",
+    "H": 96,
+    "group": "T3c",
+    "diagnostic": true
+  },
+  "AQShunyi__O2__H96__seed2023__M1_Ch3_Clip": {
+    "key": "AQShunyi__O2__H96__seed2023__M1_Ch3_Clip",
+    "dataset": "AQShunyi",
+    "scenario": "O2",
+    "seed": 2023,
+    "model": "M1_Ch3_Clip",
+    "H": 96,
+    "group": "T3c",
+    "diagnostic": false
+  },
+  "AQShunyi__O2__H96__seed2023__M2_Ch3_SlowBase": {
+    "key": "AQShunyi__O2__H96__seed2023__M2_Ch3_SlowBase",
+    "dataset": "AQShunyi",
+    "scenario": "O2",
+    "seed": 2023,
+    "model": "M2_Ch3_SlowBase",
+    "H": 96,
+    "group": "T3c",
+    "diagnostic": true
+  },
+  "AQShunyi__O2__H96__seed2023__B3_CrossRidge_DUET": {
+    "key": "AQShunyi__O2__H96__seed2023__B3_CrossRidge_DUET",
+    "dataset": "AQShunyi",
+    "scenario": "O2",
+    "seed": 2023,
+    "model": "B3_CrossRidge_DUET",
+    "H": 96,
+    "group": "T3c",
+    "diagnostic": false
+  },
+  "AQShunyi__O2__H96__seed2023__M4_Cluster_Full": {
+    "key": "AQShunyi__O2__H96__seed2023__M4_Cluster_Full",
+    "dataset": "AQShunyi",
+    "scenario": "O2",
+    "seed": 2023,
+    "model": "M4_Cluster_Full",
+    "H": 96,
+    "group": "T3c",
+    "diagnostic": true
+  },
+  "Weather__O2__H96__seed2022__M1_Ch3_Clip": {
+    "key": "Weather__O2__H96__seed2022__M1_Ch3_Clip",
+    "dataset": "Weather",
+    "scenario": "O2",
+    "seed": 2022,
+    "model": "M1_Ch3_Clip",
+    "H": 96,
+    "group": "T3c",
+    "diagnostic": false
+  },
+  "Weather__O2__H96__seed2022__M2_Ch3_SlowBase": {
+    "key": "Weather__O2__H96__seed2022__M2_Ch3_SlowBase",
+    "dataset": "Weather",
+    "scenario": "O2",
+    "seed": 2022,
+    "model": "M2_Ch3_SlowBase",
+    "H": 96,
+    "group": "T3c",
+    "diagnostic": true
+  },
+  "Weather__O2__H96__seed2022__B3_CrossRidge_DUET": {
+    "key": "Weather__O2__H96__seed2022__B3_CrossRidge_DUET",
+    "dataset": "Weather",
+    "scenario": "O2",
+    "seed": 2022,
+    "model": "B3_CrossRidge_DUET",
+    "H": 96,
+    "group": "T3c",
+    "diagnostic": false
+  },
+  "Weather__O2__H96__seed2022__M4_Cluster_Full": {
+    "key": "Weather__O2__H96__seed2022__M4_Cluster_Full",
+    "dataset": "Weather",
+    "scenario": "O2",
+    "seed": 2022,
+    "model": "M4_Cluster_Full",
+    "H": 96,
+    "group": "T3c",
+    "diagnostic": true
+  },
+  "Weather__O2__H96__seed2023__M1_Ch3_Clip": {
+    "key": "Weather__O2__H96__seed2023__M1_Ch3_Clip",
+    "dataset": "Weather",
+    "scenario": "O2",
+    "seed": 2023,
+    "model": "M1_Ch3_Clip",
+    "H": 96,
+    "group": "T3c",
+    "diagnostic": false
+  },
+  "Weather__O2__H96__seed2023__M2_Ch3_SlowBase": {
+    "key": "Weather__O2__H96__seed2023__M2_Ch3_SlowBase",
+    "dataset": "Weather",
+    "scenario": "O2",
+    "seed": 2023,
+    "model": "M2_Ch3_SlowBase",
+    "H": 96,
+    "group": "T3c",
+    "diagnostic": true
+  },
+  "Weather__O2__H96__seed2023__B3_CrossRidge_DUET": {
+    "key": "Weather__O2__H96__seed2023__B3_CrossRidge_DUET",
+    "dataset": "Weather",
+    "scenario": "O2",
+    "seed": 2023,
+    "model": "B3_CrossRidge_DUET",
+    "H": 96,
+    "group": "T3c",
+    "diagnostic": false
+  },
+  "Weather__O2__H96__seed2023__M4_Cluster_Full": {
+    "key": "Weather__O2__H96__seed2023__M4_Cluster_Full",
+    "dataset": "Weather",
+    "scenario": "O2",
+    "seed": 2023,
+    "model": "M4_Cluster_Full",
+    "H": 96,
+    "group": "T3c",
+    "diagnostic": true
+  },
+  "AQBeijing_Heldout66__O2__H96__seed2022__M1_Ch3_Clip": {
+    "key": "AQBeijing_Heldout66__O2__H96__seed2022__M1_Ch3_Clip",
+    "dataset": "AQBeijing_Heldout66",
+    "scenario": "O2",
+    "seed": 2022,
+    "model": "M1_Ch3_Clip",
+    "H": 96,
+    "group": "T3c",
+    "diagnostic": false
+  },
+  "AQBeijing_Heldout66__O2__H96__seed2022__M2_Ch3_SlowBase": {
+    "key": "AQBeijing_Heldout66__O2__H96__seed2022__M2_Ch3_SlowBase",
+    "dataset": "AQBeijing_Heldout66",
+    "scenario": "O2",
+    "seed": 2022,
+    "model": "M2_Ch3_SlowBase",
+    "H": 96,
+    "group": "T3c",
+    "diagnostic": true
+  },
+  "AQBeijing_Heldout66__O2__H96__seed2022__B3_CrossRidge_DUET": {
+    "key": "AQBeijing_Heldout66__O2__H96__seed2022__B3_CrossRidge_DUET",
+    "dataset": "AQBeijing_Heldout66",
+    "scenario": "O2",
+    "seed": 2022,
+    "model": "B3_CrossRidge_DUET",
+    "H": 96,
+    "group": "T3c",
+    "diagnostic": false
+  },
+  "AQBeijing_Heldout66__O2__H96__seed2022__M4_Cluster_Full": {
+    "key": "AQBeijing_Heldout66__O2__H96__seed2022__M4_Cluster_Full",
+    "dataset": "AQBeijing_Heldout66",
+    "scenario": "O2",
+    "seed": 2022,
+    "model": "M4_Cluster_Full",
+    "H": 96,
+    "group": "T3c",
+    "diagnostic": true
+  },
+  "AQBeijing_Heldout66__O2__H96__seed2023__M1_Ch3_Clip": {
+    "key": "AQBeijing_Heldout66__O2__H96__seed2023__M1_Ch3_Clip",
+    "dataset": "AQBeijing_Heldout66",
+    "scenario": "O2",
+    "seed": 2023,
+    "model": "M1_Ch3_Clip",
+    "H": 96,
+    "group": "T3c",
+    "diagnostic": false
+  },
+  "AQBeijing_Heldout66__O2__H96__seed2023__M2_Ch3_SlowBase": {
+    "key": "AQBeijing_Heldout66__O2__H96__seed2023__M2_Ch3_SlowBase",
+    "dataset": "AQBeijing_Heldout66",
+    "scenario": "O2",
+    "seed": 2023,
+    "model": "M2_Ch3_SlowBase",
+    "H": 96,
+    "group": "T3c",
+    "diagnostic": true
+  },
+  "AQBeijing_Heldout66__O2__H96__seed2023__B3_CrossRidge_DUET": {
+    "key": "AQBeijing_Heldout66__O2__H96__seed2023__B3_CrossRidge_DUET",
+    "dataset": "AQBeijing_Heldout66",
+    "scenario": "O2",
+    "seed": 2023,
+    "model": "B3_CrossRidge_DUET",
+    "H": 96,
+    "group": "T3c",
+    "diagnostic": false
+  },
+  "AQBeijing_Heldout66__O2__H96__seed2023__M4_Cluster_Full": {
+    "key": "AQBeijing_Heldout66__O2__H96__seed2023__M4_Cluster_Full",
+    "dataset": "AQBeijing_Heldout66",
+    "scenario": "O2",
+    "seed": 2023,
+    "model": "M4_Cluster_Full",
+    "H": 96,
+    "group": "T3c",
+    "diagnostic": true
+  },
+  "AQBeijing_Heldout66__RealBlock__H96__seed2021__M1_Ch3_Clip": {
+    "key": "AQBeijing_Heldout66__RealBlock__H96__seed2021__M1_Ch3_Clip",
+    "dataset": "AQBeijing_Heldout66",
+    "scenario": "RealBlock",
+    "seed": 2021,
+    "model": "M1_Ch3_Clip",
+    "H": 96,
+    "group": "T4",
+    "diagnostic": false
+  },
+  "AQBeijing_Heldout66__RealBlock__H96__seed2021__B2_Fair_MaskAug": {
+    "key": "AQBeijing_Heldout66__RealBlock__H96__seed2021__B2_Fair_MaskAug",
+    "dataset": "AQBeijing_Heldout66",
+    "scenario": "RealBlock",
+    "seed": 2021,
+    "model": "B2_Fair_MaskAug",
+    "H": 96,
+    "group": "T4",
+    "diagnostic": false
+  },
+  "AQBeijing_Heldout66__RealBlock__H96__seed2021__M2_Ch3_SlowBase": {
+    "key": "AQBeijing_Heldout66__RealBlock__H96__seed2021__M2_Ch3_SlowBase",
+    "dataset": "AQBeijing_Heldout66",
+    "scenario": "RealBlock",
+    "seed": 2021,
+    "model": "M2_Ch3_SlowBase",
+    "H": 96,
+    "group": "T4",
+    "diagnostic": true
+  },
+  "AQBeijing_Heldout66__RealBlock__H96__seed2021__B3_CrossRidge_DUET": {
+    "key": "AQBeijing_Heldout66__RealBlock__H96__seed2021__B3_CrossRidge_DUET",
+    "dataset": "AQBeijing_Heldout66",
+    "scenario": "RealBlock",
+    "seed": 2021,
+    "model": "B3_CrossRidge_DUET",
+    "H": 96,
+    "group": "T4",
+    "diagnostic": false
+  },
+  "AQBeijing_Heldout66__RealBlock__H96__seed2021__M4_Dense_Exact": {
+    "key": "AQBeijing_Heldout66__RealBlock__H96__seed2021__M4_Dense_Exact",
+    "dataset": "AQBeijing_Heldout66",
+    "scenario": "RealBlock",
+    "seed": 2021,
+    "model": "M4_Dense_Exact",
+    "H": 96,
+    "group": "T4",
+    "diagnostic": false
+  },
+  "AQBeijing_Heldout66__RealBlock__H96__seed2021__M4_Cluster_Hard": {
+    "key": "AQBeijing_Heldout66__RealBlock__H96__seed2021__M4_Cluster_Hard",
+    "dataset": "AQBeijing_Heldout66",
+    "scenario": "RealBlock",
+    "seed": 2021,
+    "model": "M4_Cluster_Hard",
+    "H": 96,
+    "group": "T4",
+    "diagnostic": false
+  },
+  "AQBeijing_Heldout66__RealBlock__H96__seed2021__M4_Cluster_Full": {
+    "key": "AQBeijing_Heldout66__RealBlock__H96__seed2021__M4_Cluster_Full",
+    "dataset": "AQBeijing_Heldout66",
+    "scenario": "RealBlock",
+    "seed": 2021,
+    "model": "M4_Cluster_Full",
+    "H": 96,
+    "group": "T4",
+    "diagnostic": true
+  }
+}

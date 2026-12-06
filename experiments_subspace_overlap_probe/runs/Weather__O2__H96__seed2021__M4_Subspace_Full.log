@@ -1,0 +1,10 @@
+DATA_READY Weather__O2__H96__seed2021__M4_Subspace_Full
+EPOCH {"key": "Weather__O2__H96__seed2021__M4_Subspace_Full", "epoch": 0, "stage": "Epoch0", "val_mae": 0.3403191065192237, "best_epoch": 0, "seconds": 0.9080321000001277, "task": 0.0, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "Weather__O2__H96__seed2021__M4_Subspace_Full", "epoch": 1, "stage": "Stage1", "val_mae": 0.3120703354325438, "best_epoch": 1, "seconds": 10.15881270000682, "task": 0.0, "rec": 0.1633454535363449, "structure": 0.011706550773750577}
+EPOCH {"key": "Weather__O2__H96__seed2021__M4_Subspace_Full", "epoch": 2, "stage": "Stage1", "val_mae": 0.310378133816339, "best_epoch": 2, "seconds": 18.560388200006855, "task": 0.0, "rec": 0.13570387438974446, "structure": 0.007295514253200963}
+EPOCH {"key": "Weather__O2__H96__seed2021__M4_Subspace_Full", "epoch": 3, "stage": "Stage1", "val_mae": 0.3112236317373732, "best_epoch": 2, "seconds": 26.96231760000228, "task": 0.0, "rec": 0.13139718833069006, "structure": 0.006571847981023084}
+EPOCH {"key": "Weather__O2__H96__seed2021__M4_Subspace_Full", "epoch": 4, "stage": "Stage1", "val_mae": 0.3107399871587338, "best_epoch": 2, "seconds": 35.40064660000644, "task": 0.0, "rec": 0.1281916249750389, "structure": 0.006618571959228979}
+EPOCH {"key": "Weather__O2__H96__seed2021__M4_Subspace_Full", "epoch": 5, "stage": "Stage2", "val_mae": 0.31229004818161143, "best_epoch": 2, "seconds": 45.943286700006865, "task": 0.3290710188448429, "rec": 0.14048732563646305, "structure": 0.006746722252703168}
+EPOCH {"key": "Weather__O2__H96__seed2021__M4_Subspace_Full", "epoch": 6, "stage": "Stage2", "val_mae": 0.3159434479816175, "best_epoch": 2, "seconds": 56.37014580000687, "task": 0.329666150526868, "rec": 0.16681979265477923, "structure": 0.007231279117857209}
+EPOCH {"key": "Weather__O2__H96__seed2021__M4_Subspace_Full", "epoch": 7, "stage": "Stage2", "val_mae": 0.3193606835715287, "best_epoch": 2, "seconds": 66.86491230000684, "task": 0.33071517509718734, "rec": 0.17699248705887133, "structure": 0.007529349205368716}
+TEST_LOCKED Weather__O2__H96__seed2021__M4_Subspace_Full 0.18174068926581136 0.23131374637337565

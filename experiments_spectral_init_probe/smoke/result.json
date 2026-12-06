@@ -1,0 +1,31 @@
+{
+  "status": "locked",
+  "key": "SMOKE_AQShunyi_O2_SPECTRAL",
+  "dataset": "AQShunyi",
+  "scenario": "O2",
+  "model": "M4_Cluster_SpectralInit",
+  "H": 96,
+  "seed": 2021,
+  "group": "smoke",
+  "diagnostic": false,
+  "train_count": 1,
+  "best_epoch": 1,
+  "selected_stage": "Stage1",
+  "best_validation_mae": 0.5799787076822417,
+  "epochs": 1,
+  "train_seconds": 5.963893700005428,
+  "peak_memory_mb": 307.60498046875,
+  "peak_reserved_mb": 348.0,
+  "train_windows": 12177,
+  "val_windows": 1706,
+  "warmstart_m1_sha256": "a1aecb49b17a8aa9c470a707f0e166f0f59b9f3775f8e851cd49d87d8bc4b1ba",
+  "initialization_sha256": "1f311914605cabc55bb1ec34ab9bb7559c202218b2dcfd9245da0d5ec2e53629",
+  "total_relation_parameters": 555,
+  "relation_breakdown": {
+    "gamma": 11,
+    "E": 352,
+    "P": 192
+  },
+  "collaborator_parameters": 22787,
+  "total_model_parameters": 4703978
+}

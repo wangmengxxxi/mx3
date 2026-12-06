@@ -1,0 +1,15 @@
+DATA_READY ETTh1__C1__H96__seed2021__M0_DUET_ffill
+EPOCH {"key": "ETTh1__C1__H96__seed2021__M0_DUET_ffill", "epoch": 1, "stage": "Base", "val_mae": 0.4594056212786332, "best_epoch": 1, "seconds": 2.4129056999991008, "task": 0.5402980155133187, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "ETTh1__C1__H96__seed2021__M0_DUET_ffill", "epoch": 2, "stage": "Base", "val_mae": 0.4464139493041936, "best_epoch": 2, "seconds": 3.607374899998831, "task": 0.5029489943321716, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "ETTh1__C1__H96__seed2021__M0_DUET_ffill", "epoch": 3, "stage": "Base", "val_mae": 0.4460662474965145, "best_epoch": 3, "seconds": 4.866326499999559, "task": 0.4937528191094703, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "ETTh1__C1__H96__seed2021__M0_DUET_ffill", "epoch": 4, "stage": "Base", "val_mae": 0.4399123983255317, "best_epoch": 4, "seconds": 6.128795900000114, "task": 0.48551568864507877, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "ETTh1__C1__H96__seed2021__M0_DUET_ffill", "epoch": 5, "stage": "Base", "val_mae": 0.4379656434996063, "best_epoch": 5, "seconds": 7.339616699999169, "task": 0.48049967910381075, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "ETTh1__C1__H96__seed2021__M0_DUET_ffill", "epoch": 6, "stage": "Base", "val_mae": 0.43430837348165524, "best_epoch": 6, "seconds": 8.505851099998836, "task": 0.4768978436576559, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "ETTh1__C1__H96__seed2021__M0_DUET_ffill", "epoch": 7, "stage": "Base", "val_mae": 0.4320764546035012, "best_epoch": 7, "seconds": 9.700942200001009, "task": 0.47357871779736055, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "ETTh1__C1__H96__seed2021__M0_DUET_ffill", "epoch": 8, "stage": "Base", "val_mae": 0.43549727511747643, "best_epoch": 7, "seconds": 10.906239899999491, "task": 0.4715124660349907, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "ETTh1__C1__H96__seed2021__M0_DUET_ffill", "epoch": 9, "stage": "Base", "val_mae": 0.42867887675955074, "best_epoch": 9, "seconds": 12.082243900000321, "task": 0.47174154856103534, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "ETTh1__C1__H96__seed2021__M0_DUET_ffill", "epoch": 10, "stage": "Base", "val_mae": 0.4293167530470737, "best_epoch": 9, "seconds": 13.289400699999533, "task": 0.469096987488422, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "ETTh1__C1__H96__seed2021__M0_DUET_ffill", "epoch": 11, "stage": "Base", "val_mae": 0.43189737017486474, "best_epoch": 9, "seconds": 14.470164900001691, "task": 0.46884057464751794, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "ETTh1__C1__H96__seed2021__M0_DUET_ffill", "epoch": 12, "stage": "Base", "val_mae": 0.43598364108258025, "best_epoch": 9, "seconds": 15.63547330000074, "task": 0.46723887799902164, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "ETTh1__C1__H96__seed2021__M0_DUET_ffill", "epoch": 13, "stage": "Base", "val_mae": 0.43127550397600445, "best_epoch": 9, "seconds": 16.792101200000616, "task": 0.46713618680517727, "rec": 0.0, "structure": 0.0}
+TEST_LOCKED ETTh1__C1__H96__seed2021__M0_DUET_ffill 0.5426160685281902 None

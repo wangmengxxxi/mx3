@@ -1,0 +1,10 @@
+DATA_READY Weather__O2__H96__seed2021__M4_Cluster_Hard
+EPOCH {"key": "Weather__O2__H96__seed2021__M4_Cluster_Hard", "epoch": 0, "stage": "Epoch0", "val_mae": 0.34012338384638263, "best_epoch": 0, "seconds": 0.7719421000001603, "task": 0.0, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "Weather__O2__H96__seed2021__M4_Cluster_Hard", "epoch": 1, "stage": "Stage1", "val_mae": 0.31834178140395575, "best_epoch": 1, "seconds": 7.288801200000307, "task": 0.0, "rec": 0.17733283061534166, "structure": 0.05896424310695794}
+EPOCH {"key": "Weather__O2__H96__seed2021__M4_Cluster_Hard", "epoch": 2, "stage": "Stage1", "val_mae": 0.3195236038346891, "best_epoch": 1, "seconds": 12.994938799998636, "task": 0.0, "rec": 0.16558772625608575, "structure": 0.060500771557498306}
+EPOCH {"key": "Weather__O2__H96__seed2021__M4_Cluster_Hard", "epoch": 3, "stage": "Stage1", "val_mae": 0.31191542677297807, "best_epoch": 3, "seconds": 18.749387600000773, "task": 0.0, "rec": 0.15326997270393702, "structure": 0.058413876414609454}
+EPOCH {"key": "Weather__O2__H96__seed2021__M4_Cluster_Hard", "epoch": 4, "stage": "Stage1", "val_mae": 0.31543881016774755, "best_epoch": 3, "seconds": 24.47287040000083, "task": 0.0, "rec": 0.15347380925797754, "structure": 0.06580028020673329}
+EPOCH {"key": "Weather__O2__H96__seed2021__M4_Cluster_Hard", "epoch": 5, "stage": "Stage2", "val_mae": 0.31687683339810446, "best_epoch": 3, "seconds": 32.36820340000122, "task": 0.3357633927630054, "rec": 0.1652058328812321, "structure": 0.06681942968215379}
+EPOCH {"key": "Weather__O2__H96__seed2021__M4_Cluster_Hard", "epoch": 6, "stage": "Stage2", "val_mae": 0.3151607171367468, "best_epoch": 3, "seconds": 40.11554469999828, "task": 0.33353608412047225, "rec": 0.1751501677143905, "structure": 0.07121551880199048}
+EPOCH {"key": "Weather__O2__H96__seed2021__M4_Cluster_Hard", "epoch": 7, "stage": "Stage2", "val_mae": 0.3184845153384832, "best_epoch": 3, "seconds": 47.876683700000285, "task": 0.33457059351106483, "rec": 0.18530630071957907, "structure": 0.07753308453700608}
+TEST_LOCKED Weather__O2__H96__seed2021__M4_Cluster_Hard 0.1840584022557968 0.23959834874515848

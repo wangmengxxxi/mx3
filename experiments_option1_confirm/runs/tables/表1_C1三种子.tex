@@ -1,0 +1,19 @@
+% UTF-8; include with booktabs and a Chinese-capable LaTeX setup.
+\begin{tabular}{lllllllll}
+\toprule
+dataset & scenario & model & 数据分组 & mse Mean $\pm$ Std & mae Mean $\pm$ Std & fault\_mse Mean $\pm$ Std & healthy\_mse Mean $\pm$ Std & reconstruction\_mse Mean $\pm$ Std \\
+\midrule
+AQShunyi & C1 & M0\_DUET\_ffill & 开发数据 & 0.735090 $\pm$ 0.010391 (n=3) & 0.516475 $\pm$ 0.002232 (n=3) & — & 0.735090 $\pm$ 0.010391 (n=3) & — \\
+AQShunyi & C1 & M1\_Ch3\_Clip & 开发数据 & 0.729490 $\pm$ 0.009465 (n=3) & 0.498184 $\pm$ 0.002423 (n=3) & — & 0.729490 $\pm$ 0.009465 (n=3) & — \\
+AQShunyi & C1 & M2\_Ch3\_SlowBase & 开发数据 & 0.707680 $\pm$ 0.014945 (n=3) & 0.487393 $\pm$ 0.001459 (n=3) & — & 0.707680 $\pm$ 0.014945 (n=3) & — \\
+AQShunyi & C1 & M4\_Cluster\_Full & 开发数据 & 0.686933 (n=1) & 0.480659 (n=1) & — & 0.686933 (n=1) & — \\
+ETTh1 & C1 & M0\_DUET\_ffill & 开发数据 & 0.548848 $\pm$ 0.006181 (n=3) & 0.526360 $\pm$ 0.002509 (n=3) & — & 0.548848 $\pm$ 0.006181 (n=3) & — \\
+ETTh1 & C1 & M1\_Ch3\_Clip & 开发数据 & 0.498100 $\pm$ 0.008113 (n=3) & 0.489965 $\pm$ 0.002736 (n=3) & — & 0.498100 $\pm$ 0.008113 (n=3) & — \\
+ETTh1 & C1 & M2\_Ch3\_SlowBase & 开发数据 & 0.477551 $\pm$ 0.007797 (n=3) & 0.475471 $\pm$ 0.001562 (n=3) & — & 0.477551 $\pm$ 0.007797 (n=3) & — \\
+ETTh1 & C1 & M4\_Cluster\_Full & 开发数据 & 0.483371 (n=1) & 0.476331 (n=1) & — & 0.483371 (n=1) & — \\
+Weather & C1 & M0\_DUET\_ffill & 开发数据 & 0.174062 $\pm$ 0.004976 (n=3) & 0.227621 $\pm$ 0.004238 (n=3) & — & 0.174062 $\pm$ 0.004976 (n=3) & — \\
+Weather & C1 & M1\_Ch3\_Clip & 开发数据 & 0.163351 $\pm$ 0.001258 (n=3) & 0.204212 $\pm$ 0.001387 (n=3) & — & 0.163351 $\pm$ 0.001258 (n=3) & — \\
+Weather & C1 & M2\_Ch3\_SlowBase & 开发数据 & 0.158075 $\pm$ 0.000245 (n=3) & 0.197212 $\pm$ 0.000376 (n=3) & — & 0.158075 $\pm$ 0.000245 (n=3) & — \\
+Weather & C1 & M4\_Cluster\_Full & 开发数据 & 0.156361 (n=1) & 0.195763 (n=1) & — & 0.156361 (n=1) & — \\
+\bottomrule
+\end{tabular}

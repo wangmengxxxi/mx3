@@ -1,0 +1,364 @@
+{
+  "all_passed": true,
+  "synthetic": [
+    {
+      "n": 7,
+      "model": "M4_Subspace_Full",
+      "future_byte_error": 0,
+      "cross_origin_byte_error": 0,
+      "observed_identity": true,
+      "leave_one_out": true,
+      "frozen_stage1": true,
+      "initial_trainable_states_equal": true,
+      "coordinate_degeneracy_and_gradients": true,
+      "confidence_unchanged": true,
+      "added_NK_parameters": true,
+      "reproducible": true
+    },
+    {
+      "n": 7,
+      "model": "M4_Subspace_Hard",
+      "future_byte_error": 0,
+      "cross_origin_byte_error": 0,
+      "observed_identity": true,
+      "leave_one_out": true,
+      "frozen_stage1": true,
+      "initial_trainable_states_equal": true,
+      "coordinate_degeneracy_and_gradients": true,
+      "confidence_unchanged": true,
+      "added_NK_parameters": true,
+      "reproducible": true
+    },
+    {
+      "n": 7,
+      "model": "M4_CapacityPool_Full",
+      "future_byte_error": 0,
+      "cross_origin_byte_error": 0,
+      "observed_identity": true,
+      "leave_one_out": true,
+      "frozen_stage1": true,
+      "initial_trainable_states_equal": true,
+      "coordinate_degeneracy_and_gradients": true,
+      "confidence_unchanged": true,
+      "added_NK_parameters": true,
+      "reproducible": true
+    },
+    {
+      "n": 11,
+      "model": "M4_Subspace_Full",
+      "future_byte_error": 0,
+      "cross_origin_byte_error": 0,
+      "observed_identity": true,
+      "leave_one_out": true,
+      "frozen_stage1": true,
+      "initial_trainable_states_equal": true,
+      "coordinate_degeneracy_and_gradients": true,
+      "confidence_unchanged": true,
+      "added_NK_parameters": true,
+      "reproducible": true
+    },
+    {
+      "n": 11,
+      "model": "M4_Subspace_Hard",
+      "future_byte_error": 0,
+      "cross_origin_byte_error": 0,
+      "observed_identity": true,
+      "leave_one_out": true,
+      "frozen_stage1": true,
+      "initial_trainable_states_equal": true,
+      "coordinate_degeneracy_and_gradients": true,
+      "confidence_unchanged": true,
+      "added_NK_parameters": true,
+      "reproducible": true
+    },
+    {
+      "n": 11,
+      "model": "M4_CapacityPool_Full",
+      "future_byte_error": 0,
+      "cross_origin_byte_error": 0,
+      "observed_identity": true,
+      "leave_one_out": true,
+      "frozen_stage1": true,
+      "initial_trainable_states_equal": true,
+      "coordinate_degeneracy_and_gradients": true,
+      "confidence_unchanged": true,
+      "added_NK_parameters": true,
+      "reproducible": true
+    },
+    {
+      "n": 21,
+      "model": "M4_Subspace_Full",
+      "future_byte_error": 0,
+      "cross_origin_byte_error": 0,
+      "observed_identity": true,
+      "leave_one_out": true,
+      "frozen_stage1": true,
+      "initial_trainable_states_equal": true,
+      "coordinate_degeneracy_and_gradients": true,
+      "confidence_unchanged": true,
+      "added_NK_parameters": true,
+      "reproducible": true
+    },
+    {
+      "n": 21,
+      "model": "M4_Subspace_Hard",
+      "future_byte_error": 0,
+      "cross_origin_byte_error": 0,
+      "observed_identity": true,
+      "leave_one_out": true,
+      "frozen_stage1": true,
+      "initial_trainable_states_equal": true,
+      "coordinate_degeneracy_and_gradients": true,
+      "confidence_unchanged": true,
+      "added_NK_parameters": true,
+      "reproducible": true
+    },
+    {
+      "n": 21,
+      "model": "M4_CapacityPool_Full",
+      "future_byte_error": 0,
+      "cross_origin_byte_error": 0,
+      "observed_identity": true,
+      "leave_one_out": true,
+      "frozen_stage1": true,
+      "initial_trainable_states_equal": true,
+      "coordinate_degeneracy_and_gradients": true,
+      "confidence_unchanged": true,
+      "added_NK_parameters": true,
+      "reproducible": true
+    },
+    {
+      "n": 66,
+      "model": "M4_Subspace_Full",
+      "future_byte_error": 0,
+      "cross_origin_byte_error": 0,
+      "observed_identity": true,
+      "leave_one_out": true,
+      "frozen_stage1": true,
+      "initial_trainable_states_equal": true,
+      "coordinate_degeneracy_and_gradients": true,
+      "confidence_unchanged": true,
+      "added_NK_parameters": true,
+      "reproducible": true
+    },
+    {
+      "n": 66,
+      "model": "M4_Subspace_Hard",
+      "future_byte_error": 0,
+      "cross_origin_byte_error": 0,
+      "observed_identity": true,
+      "leave_one_out": true,
+      "frozen_stage1": true,
+      "initial_trainable_states_equal": true,
+      "coordinate_degeneracy_and_gradients": true,
+      "confidence_unchanged": true,
+      "added_NK_parameters": true,
+      "reproducible": true
+    },
+    {
+      "n": 66,
+      "model": "M4_CapacityPool_Full",
+      "future_byte_error": 0,
+      "cross_origin_byte_error": 0,
+      "observed_identity": true,
+      "leave_one_out": true,
+      "frozen_stage1": true,
+      "initial_trainable_states_equal": true,
+      "coordinate_degeneracy_and_gradients": true,
+      "confidence_unchanged": true,
+      "added_NK_parameters": true,
+      "reproducible": true
+    }
+  ],
+  "real_initialization": [
+    {
+      "key": "ETTh1__C1__H96__seed2021__M4_Subspace_Full",
+      "cache_sha256": "a8e2acbb2f18e5215e758d1f913c938fdb1a24fe1febf2ca56e448bf0f10f083",
+      "warmstart_sha256": "4bbe523388899f3ef75458ba7b06a33061bd4b0bc0990ad7e4f7619fcc190103",
+      "initial_trainable_states_equal": true,
+      "rng_unchanged": true
+    },
+    {
+      "key": "AQShunyi__C1__H96__seed2021__M4_Subspace_Full",
+      "cache_sha256": "9e143bd5d53220b05a35377251b03b8fd289e3b1e3010d2b7bf25ce81b69581d",
+      "warmstart_sha256": "31ba5f39055c0c3035cf5d2940c550a4f457f87052ae74cbb735a0b6e26db8a6",
+      "initial_trainable_states_equal": true,
+      "rng_unchanged": true
+    },
+    {
+      "key": "Weather__C1__H96__seed2021__M4_Subspace_Full",
+      "cache_sha256": "8b599da48c7332a7e665e83c03c4b33876ebfbf5099793c82d83b1511e8e7e8f",
+      "warmstart_sha256": "126196567d435dd5656659a6ef7282b5a1ec89f3a1da9d2c27153de2e469d72c",
+      "initial_trainable_states_equal": true,
+      "rng_unchanged": true
+    },
+    {
+      "key": "AQShunyi__O1__H96__seed2021__M4_Subspace_Full",
+      "cache_sha256": "f562d8456cbf0883bad4537da91e5bcb263f2492103a2b1226c38e55f4fe72c7",
+      "warmstart_sha256": "3abb975dfde836612f6d3f2c77ab2b0fc0278ae25c0d015f003ca14024f773aa",
+      "initial_trainable_states_equal": true,
+      "rng_unchanged": true
+    },
+    {
+      "key": "Weather__O1__H96__seed2021__M4_Subspace_Full",
+      "cache_sha256": "28719bff7a5f6b86cd2b8dce6a6acb9a2f04820121bfe11c5d98245424bdc4fd",
+      "warmstart_sha256": "ee2df385b379a04026c79b729880be5355ca6f5b4db972d9996b0e20b4163efc",
+      "initial_trainable_states_equal": true,
+      "rng_unchanged": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__O1__H96__seed2021__M4_Subspace_Full",
+      "cache_sha256": "263a4fd0ab535e1dfa7c51334380ee4d767feaaeab9ceb9b03c2568311e43e63",
+      "warmstart_sha256": "7cde9c2762e573fcd46ada49942579f7768a6aa9c20e86cdbfffd1fa3778eda0",
+      "initial_trainable_states_equal": true,
+      "rng_unchanged": true
+    },
+    {
+      "key": "AQShunyi__O2__H96__seed2021__M4_Subspace_Full",
+      "cache_sha256": "cd891907724a89a4e43edee6d7523aeb5f962a0f21ad1bf7a0d1dfc5f7f4799c",
+      "warmstart_sha256": "a1aecb49b17a8aa9c470a707f0e166f0f59b9f3775f8e851cd49d87d8bc4b1ba",
+      "initial_trainable_states_equal": true,
+      "rng_unchanged": true
+    },
+    {
+      "key": "Weather__O2__H96__seed2021__M4_Subspace_Full",
+      "cache_sha256": "31d38ff0fc4f0340a5254a44ae3e28a4c38d9392517a9ae1dd1db0a5a73ff7cd",
+      "warmstart_sha256": "a3ae5753154f4d102f587ef07f7127c9688e34c424002920c196e69f47e2fe02",
+      "initial_trainable_states_equal": true,
+      "rng_unchanged": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__O2__H96__seed2021__M4_Subspace_Full",
+      "cache_sha256": "f111cabd68e7d80528e1df1996589bb91306be9b16c99a3f522e44f1e5fdadca",
+      "warmstart_sha256": "ee3883d8021dbfa737355a6976aa0c0dd7d2f2ffa21c9a92b67ad263ac12547e",
+      "initial_trainable_states_equal": true,
+      "rng_unchanged": true
+    },
+    {
+      "key": "AQBeijing66__O2__H96__seed2021__M4_Subspace_Full",
+      "cache_sha256": "110b63b6537dd4ffcfaedd4d0f423a3acbfd22b6b33f9a93be8abfcb5cfd0378",
+      "warmstart_sha256": "ef1d4e8cfef3976f76cf9235ffa08eb50c06570e4910d1d3f68e215c61b30035",
+      "initial_trainable_states_equal": true,
+      "rng_unchanged": true
+    },
+    {
+      "key": "AQShunyi__O2__H96__seed2022__M4_Subspace_Full",
+      "cache_sha256": "59944050a9e502f2a3ceffd83150bc3e606d97ada297d00b17d6ce621bd67226",
+      "warmstart_sha256": "9411626e81889f575995029f50f564f5c9e968dc8d3382a34e31f2c34997e182",
+      "initial_trainable_states_equal": true,
+      "rng_unchanged": true
+    },
+    {
+      "key": "AQShunyi__O2__H96__seed2023__M4_Subspace_Full",
+      "cache_sha256": "8ceed86739f9aa4e2468ccc62ac7aa236f24932975891db5970b203ac0e4eeda",
+      "warmstart_sha256": "0be501a92a24763e1de08badf64f382305b2e29bb6ecb537436a24f0ae1f8d22",
+      "initial_trainable_states_equal": true,
+      "rng_unchanged": true
+    },
+    {
+      "key": "Weather__O2__H96__seed2022__M4_Subspace_Full",
+      "cache_sha256": "54b8adc94f230c6655224ea44a0998ed52e62c73c46f468a5390ad4f1c0bf225",
+      "warmstart_sha256": "fa9b1646ca16b23a81fe989b4f6fb94d4096d63c5efb10a128f45f83541dee73",
+      "initial_trainable_states_equal": true,
+      "rng_unchanged": true
+    },
+    {
+      "key": "Weather__O2__H96__seed2023__M4_Subspace_Full",
+      "cache_sha256": "57d4fe96882e0a867562bc6b47a782ab13ba569475293dec46ca8f2650ccdc68",
+      "warmstart_sha256": "30a7cfb7289ef4a0d9f59d4651c328c2e578f8d9464e653095f8477042b59ebd",
+      "initial_trainable_states_equal": true,
+      "rng_unchanged": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__O2__H96__seed2022__M4_Subspace_Full",
+      "cache_sha256": "b049adddb834edf011c05f63360a49c53ad4350e90d4a881ae2561927fc9686f",
+      "warmstart_sha256": "441e95796e0f7674a39b9bf1d5dc0925f8dc93b748c6fdb692f0c4db2602a0f2",
+      "initial_trainable_states_equal": true,
+      "rng_unchanged": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__O2__H96__seed2023__M4_Subspace_Full",
+      "cache_sha256": "961209e1ae87c23a61e1485be645c9f4a344fe3ce87e842bd6ed55a90c6003c5",
+      "warmstart_sha256": "c33f2c69cadfafb202e7b18bdb4361c7b4da6fcb9ae53e22c6676c1e1cd45bac",
+      "initial_trainable_states_equal": true,
+      "rng_unchanged": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__RealBlock__H96__seed2021__M4_Subspace_Full",
+      "cache_sha256": "a36ff3ae4f9cf447128c9da2428b74386a77b39953fb710087fb4b553071565a",
+      "warmstart_sha256": "433bb79d5486913b5afdce7fcb15f8a71088520f71272e863fb1abc164e532ae",
+      "initial_trainable_states_equal": true,
+      "rng_unchanged": true
+    },
+    {
+      "key": "Weather__O2__H96__seed2021__M4_Subspace_Hard",
+      "cache_sha256": "31d38ff0fc4f0340a5254a44ae3e28a4c38d9392517a9ae1dd1db0a5a73ff7cd",
+      "warmstart_sha256": "a3ae5753154f4d102f587ef07f7127c9688e34c424002920c196e69f47e2fe02",
+      "initial_trainable_states_equal": true,
+      "rng_unchanged": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__O2__H96__seed2021__M4_Subspace_Hard",
+      "cache_sha256": "f111cabd68e7d80528e1df1996589bb91306be9b16c99a3f522e44f1e5fdadca",
+      "warmstart_sha256": "ee3883d8021dbfa737355a6976aa0c0dd7d2f2ffa21c9a92b67ad263ac12547e",
+      "initial_trainable_states_equal": true,
+      "rng_unchanged": true
+    },
+    {
+      "key": "AQBeijing66__O2__H96__seed2021__M4_Subspace_Hard",
+      "cache_sha256": "110b63b6537dd4ffcfaedd4d0f423a3acbfd22b6b33f9a93be8abfcb5cfd0378",
+      "warmstart_sha256": "ef1d4e8cfef3976f76cf9235ffa08eb50c06570e4910d1d3f68e215c61b30035",
+      "initial_trainable_states_equal": true,
+      "rng_unchanged": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__RealBlock__H96__seed2021__M4_Subspace_Hard",
+      "cache_sha256": "a36ff3ae4f9cf447128c9da2428b74386a77b39953fb710087fb4b553071565a",
+      "warmstart_sha256": "433bb79d5486913b5afdce7fcb15f8a71088520f71272e863fb1abc164e532ae",
+      "initial_trainable_states_equal": true,
+      "rng_unchanged": true
+    },
+    {
+      "key": "Weather__O2__H96__seed2021__M4_CapacityPool_Full",
+      "cache_sha256": "31d38ff0fc4f0340a5254a44ae3e28a4c38d9392517a9ae1dd1db0a5a73ff7cd",
+      "warmstart_sha256": "a3ae5753154f4d102f587ef07f7127c9688e34c424002920c196e69f47e2fe02",
+      "initial_trainable_states_equal": true,
+      "rng_unchanged": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__O2__H96__seed2021__M4_CapacityPool_Full",
+      "cache_sha256": "f111cabd68e7d80528e1df1996589bb91306be9b16c99a3f522e44f1e5fdadca",
+      "warmstart_sha256": "ee3883d8021dbfa737355a6976aa0c0dd7d2f2ffa21c9a92b67ad263ac12547e",
+      "initial_trainable_states_equal": true,
+      "rng_unchanged": true
+    },
+    {
+      "key": "AQBeijing66__O2__H96__seed2021__M4_CapacityPool_Full",
+      "cache_sha256": "110b63b6537dd4ffcfaedd4d0f423a3acbfd22b6b33f9a93be8abfcb5cfd0378",
+      "warmstart_sha256": "ef1d4e8cfef3976f76cf9235ffa08eb50c06570e4910d1d3f68e215c61b30035",
+      "initial_trainable_states_equal": true,
+      "rng_unchanged": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__RealBlock__H96__seed2021__M4_CapacityPool_Full",
+      "cache_sha256": "a36ff3ae4f9cf447128c9da2428b74386a77b39953fb710087fb4b553071565a",
+      "warmstart_sha256": "433bb79d5486913b5afdce7fcb15f8a71088520f71272e863fb1abc164e532ae",
+      "initial_trainable_states_equal": true,
+      "rng_unchanged": true
+    }
+  ],
+  "source_checks": {
+    "inherited_files_identical": true,
+    "evaluation_and_augmentation_ast_identical": true
+  },
+  "pooling_checks": {
+    "reference_solver_max_error": 1.509903313490213e-14,
+    "empty_single_constant_coordinates": true,
+    "leave_one_out": true,
+    "gradient_check": true
+  },
+  "peak_memory_mb": 2741.5830078125,
+  "train_keys": 25,
+  "diagnostic_keys": 17,
+  "elapsed_seconds": 18.33681082725525
+}

@@ -1,0 +1,9 @@
+DATA_READY AQShunyi__O2__H96__seed2021__M1_Ch3_Clip
+EPOCH {"key": "AQShunyi__O2__H96__seed2021__M1_Ch3_Clip", "epoch": 1, "stage": "Base", "val_mae": 0.643934688366263, "best_epoch": 1, "seconds": 3.6095926000016334, "task": 0.5736809335453972, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "AQShunyi__O2__H96__seed2021__M1_Ch3_Clip", "epoch": 2, "stage": "Base", "val_mae": 0.6378469734772527, "best_epoch": 2, "seconds": 6.030873300001986, "task": 0.5586011431604155, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "AQShunyi__O2__H96__seed2021__M1_Ch3_Clip", "epoch": 3, "stage": "Base", "val_mae": 0.6343512903340746, "best_epoch": 3, "seconds": 8.670486400002119, "task": 0.5531651129585287, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "AQShunyi__O2__H96__seed2021__M1_Ch3_Clip", "epoch": 4, "stage": "Base", "val_mae": 0.6383879393891533, "best_epoch": 3, "seconds": 11.196878599999764, "task": 0.5500181841600628, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "AQShunyi__O2__H96__seed2021__M1_Ch3_Clip", "epoch": 5, "stage": "Base", "val_mae": 0.642232615573026, "best_epoch": 3, "seconds": 13.607934300001943, "task": 0.5475561854414915, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "AQShunyi__O2__H96__seed2021__M1_Ch3_Clip", "epoch": 6, "stage": "Base", "val_mae": 0.6476016347522356, "best_epoch": 3, "seconds": 16.048489799999516, "task": 0.5449259465277507, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "AQShunyi__O2__H96__seed2021__M1_Ch3_Clip", "epoch": 7, "stage": "Base", "val_mae": 0.6489271819668935, "best_epoch": 3, "seconds": 18.473797200000263, "task": 0.5440834809036155, "rec": 0.0, "structure": 0.0}
+TEST_LOCKED AQShunyi__O2__H96__seed2021__M1_Ch3_Clip 0.8351497910191165 0.9296743395184316

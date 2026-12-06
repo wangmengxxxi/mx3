@@ -1,0 +1,11 @@
+% UTF-8; include with booktabs and a Chinese-capable LaTeX setup.
+\begin{tabular}{llllllllll}
+\toprule
+id & metric & cells & gain & ci\_low & ci\_high & p & valid\_replicates & p\_holm & significant\_positive \\
+\midrule
+graph\_hard\_fault & fault\_mse & 4 & 0.017350 & 0.009247 & 0.026697 & 0.000200 & 10000 & 0.000800 & True \\
+graph\_soft\_fault & fault\_mse & 4 & 0.001239 & -0.002938 & 0.005549 & 0.570543 & 10000 & 0.570543 & False \\
+overlap\_with\_graph\_fault & fault\_mse & 4 & 0.007823 & 0.001073 & 0.015994 & 0.022798 & 10000 & 0.045595 & True \\
+interaction\_fault & fault\_mse & 4 & -0.016138 & -0.026807 & -0.006917 & 0.000200 & 10000 & 0.000800 & False \\
+\bottomrule
+\end{tabular}
