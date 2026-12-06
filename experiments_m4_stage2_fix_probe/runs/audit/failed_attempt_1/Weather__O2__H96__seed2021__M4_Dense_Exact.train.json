@@ -1,0 +1,14 @@
+{
+  "status": "started",
+  "phase": "train",
+  "pid": 28688,
+  "start_unix": 1796527952.0696244,
+  "key": "Weather__O2__H96__seed2021__M4_Dense_Exact",
+  "dataset": "Weather",
+  "scenario": "O2",
+  "seed": 2021,
+  "model": "M4_Dense_Exact",
+  "H": 96,
+  "group": "structure",
+  "diagnostic": true
+}

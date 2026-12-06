@@ -1,0 +1,270 @@
+{
+  "all_passed": true,
+  "checks": [
+    {
+      "n": 21,
+      "model": "M4_Dense_Exact",
+      "future_byte_error": 0,
+      "cross_origin_byte_error": 0,
+      "total_relation_parameters": 462,
+      "relation_breakdown": {
+        "gamma": 21,
+        "A": 441
+      },
+      "collaborator_parameters": 15962,
+      "total_model_parameters": 4697173
+    },
+    {
+      "n": 21,
+      "model": "M4_Cluster_Hard",
+      "future_byte_error": 0,
+      "cross_origin_byte_error": 0,
+      "total_relation_parameters": 917,
+      "relation_breakdown": {
+        "gamma": 21,
+        "E": 672,
+        "P": 224
+      },
+      "collaborator_parameters": 32881,
+      "total_model_parameters": 4714092
+    },
+    {
+      "n": 21,
+      "model": "M4_Cluster_Full",
+      "future_byte_error": 0,
+      "cross_origin_byte_error": 0,
+      "total_relation_parameters": 917,
+      "relation_breakdown": {
+        "gamma": 21,
+        "E": 672,
+        "P": 224
+      },
+      "collaborator_parameters": 32881,
+      "total_model_parameters": 4714092
+    },
+    {
+      "n": 66,
+      "model": "M4_Dense_Exact",
+      "future_byte_error": 0,
+      "cross_origin_byte_error": 0,
+      "total_relation_parameters": 4422,
+      "relation_breakdown": {
+        "gamma": 66,
+        "A": 4356
+      },
+      "collaborator_parameters": 53132,
+      "total_model_parameters": 4734433
+    },
+    {
+      "n": 66,
+      "model": "M4_Cluster_Hard",
+      "future_byte_error": 0,
+      "cross_origin_byte_error": 0,
+      "total_relation_parameters": 2530,
+      "relation_breakdown": {
+        "gamma": 66,
+        "E": 2112,
+        "P": 352
+      },
+      "collaborator_parameters": 77112,
+      "total_model_parameters": 4758413
+    },
+    {
+      "n": 66,
+      "model": "M4_Cluster_Full",
+      "future_byte_error": 0,
+      "cross_origin_byte_error": 0,
+      "total_relation_parameters": 2530,
+      "relation_breakdown": {
+        "gamma": 66,
+        "E": 2112,
+        "P": 352
+      },
+      "collaborator_parameters": 77112,
+      "total_model_parameters": 4758413
+    },
+    {
+      "model": "M4_Dense_Exact",
+      "m2_base_hash": "bd74c843a2ec1957cd34edb7c314fd48cd5b5a74ed096cd1e5b7f662bc3a3e0d",
+      "m2_tau_hash": "7c55b4d472337559f5e7a1c8a2b282a853353ec582b8e1aa2889cdfdfc285df9"
+    },
+    {
+      "model": "M4_Cluster_Hard",
+      "m2_base_hash": "bd74c843a2ec1957cd34edb7c314fd48cd5b5a74ed096cd1e5b7f662bc3a3e0d",
+      "m2_tau_hash": "7c55b4d472337559f5e7a1c8a2b282a853353ec582b8e1aa2889cdfdfc285df9"
+    },
+    {
+      "model": "M4_Cluster_Full",
+      "m2_base_hash": "bd74c843a2ec1957cd34edb7c314fd48cd5b5a74ed096cd1e5b7f662bc3a3e0d",
+      "m2_tau_hash": "7c55b4d472337559f5e7a1c8a2b282a853353ec582b8e1aa2889cdfdfc285df9"
+    }
+  ],
+  "source_equal": {
+    "models.py": "977febc3e28d4835a461f99cf4ed46118ca1333282b8d8dc633e0feadf766879",
+    "inherited_models.py": "97bbf37ca537ddbff5a1cec2da4b42e2c2638f3fcbcd177ed0b825b342e1ebf1",
+    "data.py": "823cafd11df8addccf55971e911891f97eb712651bcaa572431e2266d0b8088d",
+    "protocol.py": "b134838447f819e5316fa842fd861b8f8da92a361accb85bbc3a8f9d0a2263f8",
+    "augmentation.py": "216434c0c7aaf7c42f60ad3bd867b7e20f4468bfc2ecb590ee42e471feadf9f6",
+    "ctf_adapter.py": "a46236f06e033c9051606e9c76d4103ab1b3d3dcc7a77aad07c6bd2d03688a26"
+  },
+  "warmstarts": [
+    {
+      "cell": [
+        "AQBeijing66",
+        "O2",
+        2021
+      ],
+      "model": "M1_Ch3_Clip",
+      "checkpoint_sha256": "ef1d4e8cfef3976f76cf9235ffa08eb50c06570e4910d1d3f68e215c61b30035",
+      "score_sha256": "8b86be200cfb068134d6e0050fd431f620bb81153935835fd9090609810c3eb0"
+    },
+    {
+      "cell": [
+        "AQBeijing66",
+        "O2",
+        2021
+      ],
+      "model": "M2_Ch3_SlowBase",
+      "checkpoint_sha256": "f85b83251a2f77bb0226479545f7990217419f938bf09c4cc0f73badc71182c0",
+      "score_sha256": "4ed07cdeea5203fe50c8dc847bbcda61ba4f3fa4b81e31c25a4193421706bca7"
+    },
+    {
+      "cell": [
+        "AQBeijing_Heldout66",
+        "O2",
+        2021
+      ],
+      "model": "M1_Ch3_Clip",
+      "checkpoint_sha256": "ee3883d8021dbfa737355a6976aa0c0dd7d2f2ffa21c9a92b67ad263ac12547e",
+      "score_sha256": "3cfb80a4642be1280bde8083ff44b42332537498bd096ec1bee861d1e2e023d3"
+    },
+    {
+      "cell": [
+        "AQBeijing_Heldout66",
+        "O2",
+        2021
+      ],
+      "model": "M2_Ch3_SlowBase",
+      "checkpoint_sha256": "966b69e47932dc38a315b9b995db0645b161992cb6a9c7677e91bbe03606406e",
+      "score_sha256": "998b2545e63af78854e3a1a008b32be0d70b73c4cb8179fdc86fab984f20a0a7"
+    },
+    {
+      "cell": [
+        "AQBeijing_Heldout66",
+        "O2",
+        2022
+      ],
+      "model": "M1_Ch3_Clip",
+      "checkpoint_sha256": "441e95796e0f7674a39b9bf1d5dc0925f8dc93b748c6fdb692f0c4db2602a0f2",
+      "score_sha256": "eb50c34755b764f8dd646b7b4723a8f7d611bca46994f6a848e72c75412bbe4f"
+    },
+    {
+      "cell": [
+        "AQBeijing_Heldout66",
+        "O2",
+        2022
+      ],
+      "model": "M2_Ch3_SlowBase",
+      "checkpoint_sha256": "59b50fb7ca83338e9ff26d83229d20aa14f0167c74529f6adcf9e6abd49b26f3",
+      "score_sha256": "598033bcafa682645599995f267963d47f150dfe0058cad307d208e5d010a5ac"
+    },
+    {
+      "cell": [
+        "AQBeijing_Heldout66",
+        "O2",
+        2023
+      ],
+      "model": "M1_Ch3_Clip",
+      "checkpoint_sha256": "c33f2c69cadfafb202e7b18bdb4361c7b4da6fcb9ae53e22c6676c1e1cd45bac",
+      "score_sha256": "5b2f6f1d614ef4eec1a0b173800fe090be77f952cee01977594389d2644e14c2"
+    },
+    {
+      "cell": [
+        "AQBeijing_Heldout66",
+        "O2",
+        2023
+      ],
+      "model": "M2_Ch3_SlowBase",
+      "checkpoint_sha256": "7bc25b4d24788f831a6c19f8df693dc7e0b83fc030cdbd70dae190f89030ad32",
+      "score_sha256": "83e4838901534c2e33862bbc25d9ed335b34b8e074cc2283cadb939a33d9dde2"
+    },
+    {
+      "cell": [
+        "AQBeijing_Heldout66",
+        "RealBlock",
+        2021
+      ],
+      "model": "M1_Ch3_Clip",
+      "checkpoint_sha256": "433bb79d5486913b5afdce7fcb15f8a71088520f71272e863fb1abc164e532ae",
+      "score_sha256": "494c51049071ae2b3ecaf0a353a379399222a47ac3d1cecc1550ef75e6bd74c4"
+    },
+    {
+      "cell": [
+        "AQBeijing_Heldout66",
+        "RealBlock",
+        2021
+      ],
+      "model": "M2_Ch3_SlowBase",
+      "checkpoint_sha256": "ea71234e832db5baa89c9ca42872e7efc7743a1c186f8b1cf96df7937aa2956d",
+      "score_sha256": "596f323d12f2fb9f9686af3017d2f16df9388b9a17d777777fb946b227ecc753"
+    },
+    {
+      "cell": [
+        "Weather",
+        "O2",
+        2021
+      ],
+      "model": "M1_Ch3_Clip",
+      "checkpoint_sha256": "a3ae5753154f4d102f587ef07f7127c9688e34c424002920c196e69f47e2fe02",
+      "score_sha256": "42c2055fa04a413e2cf3bccf8309db7388ed902176d99ee049d3eaaeffad6ecc"
+    },
+    {
+      "cell": [
+        "Weather",
+        "O2",
+        2021
+      ],
+      "model": "M2_Ch3_SlowBase",
+      "checkpoint_sha256": "f6a3d7ed09047768d266aa9cbd6311329deb67ae7e09a5bb1c880351faa06c00",
+      "score_sha256": "dd80af073f44bca8b28d45c02aec6da72cca59e8ad9897ca435fc663dd3b53a4"
+    }
+  ],
+  "smoke": {
+    "epochs": 1,
+    "test_access": false,
+    "selection": {
+      "status": "locked",
+      "key": "SMOKE_M4_Cluster_Full",
+      "dataset": "AQBeijing66",
+      "scenario": "O2",
+      "seed": 2021,
+      "model": "M4_Cluster_Full",
+      "H": 96,
+      "group": "smoke",
+      "diagnostic": false,
+      "train_count": 1,
+      "best_epoch": 1,
+      "selected_stage": "Stage1",
+      "best_validation_mae": 0.5513515743657614,
+      "epochs": 1,
+      "train_seconds": 19.506739499993273,
+      "peak_memory_mb": 1858.8330078125,
+      "peak_reserved_mb": 2554.0,
+      "train_windows": 6089,
+      "val_windows": 853,
+      "warmstart_m2_sha256": "f85b83251a2f77bb0226479545f7990217419f938bf09c4cc0f73badc71182c0",
+      "stage1_best_epoch": 1,
+      "stage1_best_val_mae": 0.5513515743657614,
+      "stage2_restored_state_sha256": null,
+      "total_relation_parameters": 2530,
+      "relation_breakdown": {
+        "gamma": 66,
+        "E": 2112,
+        "P": 352
+      },
+      "collaborator_parameters": 77112,
+      "total_model_parameters": 4758413
+    }
+  },
+  "seconds": 26.710518836975098
+}

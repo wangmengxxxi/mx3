@@ -1,0 +1,18 @@
+START 1 24 AQBeijing66__O2__H96__seed2022__M1_Ch3_Clip
+FINISH AQBeijing66__O2__H96__seed2022__M1_Ch3_Clip complete
+START 2 24 AQBeijing66__O2__H96__seed2022__M2_Ch3_SlowBase
+FINISH AQBeijing66__O2__H96__seed2022__M2_Ch3_SlowBase complete
+START 3 24 AQBeijing66__O2__H96__seed2023__M1_Ch3_Clip
+FINISH AQBeijing66__O2__H96__seed2023__M1_Ch3_Clip complete
+START 4 24 AQBeijing66__O2__H96__seed2023__M2_Ch3_SlowBase
+FINISH AQBeijing66__O2__H96__seed2023__M2_Ch3_SlowBase complete
+START 5 24 Weather__O2__H96__seed2021__M4_Dense_Exact
+FINISH Weather__O2__H96__seed2021__M4_Dense_Exact failed
+Traceback (most recent call last):
+  File "D:\project\�о�����ҵѡ��\�������𴫸����ݵĶ�Դʱ���ص�˫����Ԥ���о�\experiments_m4_stage2_fix_probe\run_experiment.py", line 227, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "D:\project\�о�����ҵѡ��\�������𴫸����ݵĶ�Դʱ���ص�˫����Ԥ���о�\experiments_m4_stage2_fix_probe\run_experiment.py", line 222, in main
+    if p.returncode:raise RuntimeError('Retained failed token; no retries permitted: '+tag)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Retained failed token; no retries permitted: Weather__O2__H96__seed2021__M4_Dense_Exact

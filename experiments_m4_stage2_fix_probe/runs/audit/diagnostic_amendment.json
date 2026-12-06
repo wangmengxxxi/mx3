@@ -1,0 +1,10 @@
+{
+  "reason": "Dense inherits a memberships method but has no E/P. Route diagnostics must test for E, not method existence.",
+  "changed_training_equations": false,
+  "changed_hyperparameters": false,
+  "failed_task": "Weather__O2__H96__seed2021__M4_Dense_Exact",
+  "failed_before_stage2": true,
+  "failed_before_test": true,
+  "old_source_sha256": "bb10abfed5ac4ed4f7630eda16fad0b8ab1c74b9a06d6ff33c7d6bce06753215",
+  "new_source_sha256": "92f8a828383f0d597b054948dfdc62304a9f7c74d118c099b00c00948c5d8863"
+}

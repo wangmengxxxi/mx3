@@ -1,0 +1,33 @@
+{
+  "status": "locked",
+  "key": "SMOKE_M4_Cluster_Full",
+  "dataset": "AQBeijing66",
+  "scenario": "O2",
+  "seed": 2021,
+  "model": "M4_Cluster_Full",
+  "H": 96,
+  "group": "smoke",
+  "diagnostic": false,
+  "train_count": 1,
+  "best_epoch": 1,
+  "selected_stage": "Stage1",
+  "best_validation_mae": 0.5513515743657614,
+  "epochs": 1,
+  "train_seconds": 19.506739499993273,
+  "peak_memory_mb": 1858.8330078125,
+  "peak_reserved_mb": 2554.0,
+  "train_windows": 6089,
+  "val_windows": 853,
+  "warmstart_m2_sha256": "f85b83251a2f77bb0226479545f7990217419f938bf09c4cc0f73badc71182c0",
+  "stage1_best_epoch": 1,
+  "stage1_best_val_mae": 0.5513515743657614,
+  "stage2_restored_state_sha256": null,
+  "total_relation_parameters": 2530,
+  "relation_breakdown": {
+    "gamma": 66,
+    "E": 2112,
+    "P": 352
+  },
+  "collaborator_parameters": 77112,
+  "total_model_parameters": 4758413
+}

@@ -1,0 +1,12 @@
+{
+  "complete": false,
+  "execution_seconds": 253.04113602638245,
+  "states": {
+    "AQBeijing66__O2__H96__seed2022__M1_Ch3_Clip": "complete",
+    "AQBeijing66__O2__H96__seed2022__M2_Ch3_SlowBase": "complete",
+    "AQBeijing66__O2__H96__seed2023__M1_Ch3_Clip": "complete",
+    "AQBeijing66__O2__H96__seed2023__M2_Ch3_SlowBase": "complete",
+    "Weather__O2__H96__seed2021__M4_Dense_Exact": "failed"
+  },
+  "protected": true
+}

@@ -1,0 +1,8 @@
+{
+  "task": "Weather__O2__H96__seed2021__M4_Dense_Exact",
+  "user_answer": "允许该任务一次工程重启",
+  "reason": "diagnostic-only AttributeError before Stage2 and before test",
+  "maximum_restarts": 1,
+  "training_protocol_unchanged": true,
+  "test_passes_before_restart": 0
+}

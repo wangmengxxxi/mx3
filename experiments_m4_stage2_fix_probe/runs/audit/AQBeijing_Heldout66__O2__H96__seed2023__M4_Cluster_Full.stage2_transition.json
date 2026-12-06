@@ -1,0 +1,5 @@
+{
+  "stage1_best_epoch": 4,
+  "restored_state_sha256": "05a754f1e8c208c6db0aaf391360c6185f2df41a86e53fe813d92fa7f63acd06",
+  "stage1_best_val_mae": 0.5500134069329625
+}

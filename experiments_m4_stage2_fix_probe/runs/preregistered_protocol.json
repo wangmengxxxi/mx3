@@ -1,0 +1,438 @@
+{
+  "L": 96,
+  "H": 96,
+  "seeds": [
+    2021,
+    2022,
+    2023
+  ],
+  "width": 512,
+  "epochs": 15,
+  "patience": 4,
+  "lr": 0.001,
+  "clip": 5.0,
+  "stage1_epochs": 4,
+  "stage1_lr": 0.002,
+  "stage2_epochs": 8,
+  "stage2_collab_lr": 0.0002,
+  "stage2_base_lr": 0.0001,
+  "stage2_patience": 3,
+  "stage1_loss": "rec+.15*obs_rec+.05*struct",
+  "stage2_loss": "task+penalty.mean()+.50*rec+.10*obs_rec+.05*struct",
+  "selection": "minimum validation MAE across all stages; earliest tie",
+  "warmstart": "locked same-cell M2 base + tau_raw; exact M1/M2 prerequisite rules",
+  "loss": "finite-label L1 prediction; smooth_l1 reconstruction",
+  "strides": {
+    "ETTh1": [
+      2,
+      2,
+      4,
+      64
+    ],
+    "AQShunyi": [
+      2,
+      2,
+      4,
+      64
+    ],
+    "Weather": [
+      4,
+      4,
+      8,
+      64
+    ],
+    "AQBeijing66": [
+      4,
+      4,
+      8,
+      32
+    ],
+    "AQBeijing_Heldout66": [
+      4,
+      4,
+      8,
+      32
+    ]
+  },
+  "augmentation": {
+    "C1": 0.25,
+    "O1": 0.5,
+    "O2": 0.5,
+    "RealBlock": 0.5,
+    "block": [
+      32,
+      96
+    ],
+    "rng": "seed+epoch*100000+batch_index"
+  },
+  "B2": "document exact grouped 3-layer convolution; 545*N parameters; observed identity; no slow statistics",
+  "M2": "one tau per channel, initial effective tau=48; 192 valid historical points",
+  "diagnostic": "fixed validation-best Stage1; same sole test session; never selected by test",
+  "bootstrap": {
+    "replicates": 10000,
+    "block_steps": 384,
+    "seed": 7042026,
+    "method": "paired circular moving blocks, shared origins across models and seeds within dataset/scenario; equal cell weights",
+    "p": "plus-one bootstrap sign-tail about preregistered boundary; one-sided superiority/noninferiority, two-sided F2 fault/healthy",
+    "holm_family_size": 9
+  },
+  "primary_family": [
+    {
+      "id": "F1_old_mse",
+      "cells": [
+        [
+          "AQBeijing66",
+          "O2",
+          2021
+        ]
+      ],
+      "target": "M4_Cluster_Full",
+      "baseline": "old:M4_Cluster_Full",
+      "metric": "mse",
+      "threshold": 0.0,
+      "alternative": "less"
+    },
+    {
+      "id": "F1_dense_mse_NI",
+      "cells": [
+        [
+          "AQBeijing66",
+          "O2",
+          2021
+        ]
+      ],
+      "target": "M4_Cluster_Full",
+      "baseline": "M4_Dense_Exact",
+      "metric": "mse",
+      "threshold": 0.015,
+      "alternative": "less"
+    },
+    {
+      "id": "F2_mse_NI",
+      "cells": [
+        [
+          "AQBeijing66",
+          "O2",
+          2021
+        ],
+        [
+          "AQBeijing66",
+          "O2",
+          2022
+        ],
+        [
+          "AQBeijing66",
+          "O2",
+          2023
+        ],
+        [
+          "AQBeijing_Heldout66",
+          "O2",
+          2021
+        ],
+        [
+          "AQBeijing_Heldout66",
+          "O2",
+          2022
+        ],
+        [
+          "AQBeijing_Heldout66",
+          "O2",
+          2023
+        ],
+        [
+          "AQBeijing_Heldout66",
+          "RealBlock",
+          2021
+        ]
+      ],
+      "target": "M4_Cluster_Full",
+      "baseline": "M4_Dense_Exact",
+      "metric": "mse",
+      "threshold": 0.01,
+      "alternative": "less"
+    },
+    {
+      "id": "F2_fault_mse",
+      "cells": [
+        [
+          "AQBeijing66",
+          "O2",
+          2021
+        ],
+        [
+          "AQBeijing66",
+          "O2",
+          2022
+        ],
+        [
+          "AQBeijing66",
+          "O2",
+          2023
+        ],
+        [
+          "AQBeijing_Heldout66",
+          "O2",
+          2021
+        ],
+        [
+          "AQBeijing_Heldout66",
+          "O2",
+          2022
+        ],
+        [
+          "AQBeijing_Heldout66",
+          "O2",
+          2023
+        ],
+        [
+          "AQBeijing_Heldout66",
+          "RealBlock",
+          2021
+        ]
+      ],
+      "target": "M4_Cluster_Full",
+      "baseline": "M4_Dense_Exact",
+      "metric": "fault_mse",
+      "threshold": 0.0,
+      "alternative": "two-sided"
+    },
+    {
+      "id": "F2_healthy_mse",
+      "cells": [
+        [
+          "AQBeijing66",
+          "O2",
+          2021
+        ],
+        [
+          "AQBeijing66",
+          "O2",
+          2022
+        ],
+        [
+          "AQBeijing66",
+          "O2",
+          2023
+        ],
+        [
+          "AQBeijing_Heldout66",
+          "O2",
+          2021
+        ],
+        [
+          "AQBeijing_Heldout66",
+          "O2",
+          2022
+        ],
+        [
+          "AQBeijing_Heldout66",
+          "O2",
+          2023
+        ],
+        [
+          "AQBeijing_Heldout66",
+          "RealBlock",
+          2021
+        ]
+      ],
+      "target": "M4_Cluster_Full",
+      "baseline": "M4_Dense_Exact",
+      "metric": "healthy_mse",
+      "threshold": 0.0,
+      "alternative": "two-sided"
+    },
+    {
+      "id": "F3_fault_mse",
+      "cells": [
+        [
+          "AQBeijing66",
+          "O2",
+          2021
+        ],
+        [
+          "AQBeijing66",
+          "O2",
+          2022
+        ],
+        [
+          "AQBeijing66",
+          "O2",
+          2023
+        ],
+        [
+          "AQBeijing_Heldout66",
+          "O2",
+          2021
+        ],
+        [
+          "AQBeijing_Heldout66",
+          "O2",
+          2022
+        ],
+        [
+          "AQBeijing_Heldout66",
+          "O2",
+          2023
+        ],
+        [
+          "AQBeijing_Heldout66",
+          "RealBlock",
+          2021
+        ],
+        [
+          "Weather",
+          "O2",
+          2021
+        ]
+      ],
+      "target": "M4_Cluster_Full",
+      "baseline": "M2_Ch3_SlowBase",
+      "metric": "fault_mse",
+      "threshold": 0.0,
+      "alternative": "less"
+    },
+    {
+      "id": "F3_mse",
+      "cells": [
+        [
+          "AQBeijing66",
+          "O2",
+          2021
+        ],
+        [
+          "AQBeijing66",
+          "O2",
+          2022
+        ],
+        [
+          "AQBeijing66",
+          "O2",
+          2023
+        ],
+        [
+          "AQBeijing_Heldout66",
+          "O2",
+          2021
+        ],
+        [
+          "AQBeijing_Heldout66",
+          "O2",
+          2022
+        ],
+        [
+          "AQBeijing_Heldout66",
+          "O2",
+          2023
+        ],
+        [
+          "AQBeijing_Heldout66",
+          "RealBlock",
+          2021
+        ],
+        [
+          "Weather",
+          "O2",
+          2021
+        ]
+      ],
+      "target": "M4_Cluster_Full",
+      "baseline": "M2_Ch3_SlowBase",
+      "metric": "mse",
+      "threshold": 0.0,
+      "alternative": "less"
+    },
+    {
+      "id": "F4_healthy_NI",
+      "cells": [
+        [
+          "AQBeijing66",
+          "O2",
+          2021
+        ],
+        [
+          "AQBeijing66",
+          "O2",
+          2022
+        ],
+        [
+          "AQBeijing66",
+          "O2",
+          2023
+        ],
+        [
+          "AQBeijing_Heldout66",
+          "O2",
+          2021
+        ],
+        [
+          "AQBeijing_Heldout66",
+          "O2",
+          2022
+        ],
+        [
+          "AQBeijing_Heldout66",
+          "O2",
+          2023
+        ],
+        [
+          "AQBeijing_Heldout66",
+          "RealBlock",
+          2021
+        ],
+        [
+          "Weather",
+          "O2",
+          2021
+        ]
+      ],
+      "target": "M4_Cluster_Full",
+      "baseline": "M2_Ch3_SlowBase",
+      "metric": "healthy_mse",
+      "threshold": 0.005,
+      "alternative": "less"
+    },
+    {
+      "id": "F5_fault",
+      "cells": [
+        [
+          "Weather",
+          "O2",
+          2021
+        ],
+        [
+          "AQBeijing66",
+          "O2",
+          2021
+        ],
+        [
+          "AQBeijing_Heldout66",
+          "O2",
+          2021
+        ],
+        [
+          "AQBeijing_Heldout66",
+          "RealBlock",
+          2021
+        ]
+      ],
+      "target": "M4_Cluster_Full",
+      "baseline": "M4_Cluster_Hard",
+      "metric": "fault_mse",
+      "threshold": 0.0,
+      "alternative": "less"
+    }
+  ],
+  "decisions": {
+    "F1_rec": "max Stage2 training rec / restored Stage1 epoch rec < 2 (descriptive, augmentation varies)",
+    "F1_dense_relative_tolerance": 0.015,
+    "F2_dense_relative_tolerance": 0.01,
+    "F4_M2_healthy_relative_tolerance": 0.005,
+    "F5": "fault superiority Holm p<.05, mean active clusters higher; coupling descriptive, Weather not applicable"
+  },
+  "timing": "no hard limit, preserve full budget and all origins; foreign GPU load logged",
+  "expected_unique": 24,
+  "stage2_relation_lr": 5e-05,
+  "stage2_eps": 1e-05,
+  "stage2_restore": "validation-best Stage1 before joint Adam; retain Epoch0 as final candidate"
+}

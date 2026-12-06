@@ -1,0 +1,37 @@
+FINALIZATION restart_authorized.py
+Authorized engineering restart completed; original failure preserved; only one test pass.
+FINALIZATION audit.py
+PASS: 24 unique jobs; 25 train attempts (1 authorized engineering restart); 24 tests; all hashes, validation selection, M2 inheritance, Stage1 restore and parameter parity verified
+FINALIZATION plot_curves.py
+FINALIZATION analysis.py
+{
+  "recommended": true,
+  "verdicts": [
+    {
+      "�о�": "F1��ǰ��վ�ν��޸�",
+      "�ö�": "ͨ��",
+      "֤��": "Stage2/Stage1 rec ���� 1.021���� 4.269�����Ծɰ� MSE -5.350%���� Dense +0.009%����ͬʱ�������������� 1.5% ����"
+    },
+    {
+      "�о�": "F2���ߵ�Ԫ��� Dense",
+      "�ö�": "���� MSE ����ͨ��",
+      "֤��": "MSE -0.171%��fault -0.895%��healthy +0.011%����ϵ������ʡ 42.786%"
+    },
+    {
+      "�о�": "F3���˵�Ԫ��� M2 ��ЧӦ",
+      "�ö�": "ͨ��",
+      "֤��": "fault -11.538%��MSE -3.608%�������յ���� Holm p<0.05"
+    },
+    {
+      "�о�": "F4���˵�Ԫ����ͨ��",
+      "�ö�": "0.5% ����ͨ��",
+      "֤��": "healthy -0.726%��95% CI [-1.190%, -0.342%]"
+    },
+    {
+      "�о�": "F5���Ľṹ��Ԫ�� vs Ӳ",
+      "�ö�": "ͨ��",
+      "֤��": "fault -1.643%��ƽ����Ծ�ز� +1.750��coupling_margin ���ṹ����δԤ�����������ż�"
+    }
+  ]
+}
+FINALIZATION_COMPLETE

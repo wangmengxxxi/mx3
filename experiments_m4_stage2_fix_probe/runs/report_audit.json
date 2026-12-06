@@ -1,0 +1,39 @@
+{
+  "tasks": 24,
+  "training_attempts": 25,
+  "authorized_engineering_restarts": 1,
+  "test_passes": 24,
+  "primary_hypotheses": 9,
+  "bootstrap_replicates": 10000,
+  "protected": true,
+  "recommended": true,
+  "verdicts": [
+    {
+      "判据": "F1：前六站衔接修复",
+      "裁定": "通过",
+      "证据": "Stage2/Stage1 rec 最大比 1.021（旧 4.269）；对旧版 MSE -5.350%；对 Dense +0.009%；须同时满足显著改善与 1.5% 非劣"
+    },
+    {
+      "判据": "F2：七单元相对 Dense",
+      "裁定": "总体 MSE 非劣通过",
+      "证据": "MSE -0.171%；fault -0.895%；healthy +0.011%；关系参数节省 42.786%"
+    },
+    {
+      "判据": "F3：八单元相对 M2 主效应",
+      "裁定": "通过",
+      "证据": "fault -11.538%；MSE -3.608%；两个终点均须 Holm p<0.05"
+    },
+    {
+      "判据": "F4：八单元健康通道",
+      "裁定": "0.5% 非劣通过",
+      "证据": "healthy -0.726%；95% CI [-1.190%, -0.342%]"
+    },
+    {
+      "判据": "F5：四结构单元软 vs 硬",
+      "裁定": "通过",
+      "证据": "fault -1.643%；平均活跃簇差 +1.750；coupling_margin 见结构表，未预设其显著性门槛"
+    }
+  ],
+  "front_rec_ratio": 1.0211112233431983,
+  "old_front_rec_ratio": 4.268734590350139
+}

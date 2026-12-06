@@ -1,0 +1,12 @@
+{
+  "status": "failed",
+  "error": "Traceback (most recent call last):\n  File \"D:\\project\\研究生毕业选题\\面向受损传感数据的多源时序重叠双聚类预测研究\\experiments_m4_stage2_fix_probe\\run_experiment.py\", line 202, in worker\n    model,_=train(job,data,d);evaluate_once(model,job,data,d)\n            ^^^^^^^^^^^^^^^^^\n  File \"D:\\project\\研究生毕业选题\\面向受损传感数据的多源时序重叠双聚类预测研究\\experiments_m4_stage2_fix_probe\\run_experiment.py\", line 81, in train\n    if hasattr(model.collab,'memberships'):stage1_route=model.collab.memberships().detach().gt(0)\n                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\project\\研究生毕业选题\\面向受损传感数据的多源时序重叠双聚类预测研究\\experiments_m4_stage2_fix_probe\\models.py\", line 37, in memberships\n    if self.variant!='M4_Cluster_Hard':return super().memberships()\n                                              ^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\project\\研究生毕业选题\\面向受损传感数据的多源时序重叠双聚类预测研究\\experiments_m4_stage2_fix_probe\\inherited_models.py\", line 69, in memberships\n    score=F.normalize(self.E,dim=-1)@F.normalize(self.P,dim=-1).T\n                      ^^^^^^\n  File \"D:\\Miniconda3\\envs\\pytorch\\Lib\\site-packages\\torch\\nn\\modules\\module.py\", line 1968, in __getattr__\n    raise AttributeError(\nAttributeError: 'Collaborator' object has no attribute 'E'\n",
+  "key": "Weather__O2__H96__seed2021__M4_Dense_Exact",
+  "dataset": "Weather",
+  "scenario": "O2",
+  "seed": 2021,
+  "model": "M4_Dense_Exact",
+  "H": 96,
+  "group": "structure",
+  "diagnostic": true
+}

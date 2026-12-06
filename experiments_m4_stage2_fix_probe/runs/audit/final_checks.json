@@ -1,0 +1,235 @@
+{
+  "all_passed": true,
+  "unique_tasks": 24,
+  "successful_task_tokens": 48,
+  "archived_failed_train_tokens": 1,
+  "total_training_attempts": 25,
+  "authorized_engineering_restarts": 1,
+  "test_passes": 24,
+  "source_lock_verified": true,
+  "protected": {
+    "unchanged": true,
+    "files": 5267,
+    "changed": [],
+    "added": [],
+    "removed": []
+  },
+  "tasks": [
+    {
+      "key": "AQBeijing66__O2__H96__seed2022__M1_Ch3_Clip",
+      "single_train": true,
+      "training_attempts": 1,
+      "authorized_engineering_restart": false,
+      "single_test": true,
+      "sha256_verified": true,
+      "validation_selection_verified": true
+    },
+    {
+      "key": "AQBeijing66__O2__H96__seed2022__M2_Ch3_SlowBase",
+      "single_train": true,
+      "training_attempts": 1,
+      "authorized_engineering_restart": false,
+      "single_test": true,
+      "sha256_verified": true,
+      "validation_selection_verified": true
+    },
+    {
+      "key": "AQBeijing66__O2__H96__seed2023__M1_Ch3_Clip",
+      "single_train": true,
+      "training_attempts": 1,
+      "authorized_engineering_restart": false,
+      "single_test": true,
+      "sha256_verified": true,
+      "validation_selection_verified": true
+    },
+    {
+      "key": "AQBeijing66__O2__H96__seed2023__M2_Ch3_SlowBase",
+      "single_train": true,
+      "training_attempts": 1,
+      "authorized_engineering_restart": false,
+      "single_test": true,
+      "sha256_verified": true,
+      "validation_selection_verified": true
+    },
+    {
+      "key": "Weather__O2__H96__seed2021__M4_Dense_Exact",
+      "single_train": false,
+      "training_attempts": 2,
+      "authorized_engineering_restart": true,
+      "single_test": true,
+      "sha256_verified": true,
+      "validation_selection_verified": true
+    },
+    {
+      "key": "Weather__O2__H96__seed2021__M4_Cluster_Hard",
+      "single_train": true,
+      "training_attempts": 1,
+      "authorized_engineering_restart": false,
+      "single_test": true,
+      "sha256_verified": true,
+      "validation_selection_verified": true
+    },
+    {
+      "key": "Weather__O2__H96__seed2021__M4_Cluster_Full",
+      "single_train": true,
+      "training_attempts": 1,
+      "authorized_engineering_restart": false,
+      "single_test": true,
+      "sha256_verified": true,
+      "validation_selection_verified": true
+    },
+    {
+      "key": "AQBeijing66__O2__H96__seed2021__M4_Dense_Exact",
+      "single_train": true,
+      "training_attempts": 1,
+      "authorized_engineering_restart": false,
+      "single_test": true,
+      "sha256_verified": true,
+      "validation_selection_verified": true
+    },
+    {
+      "key": "AQBeijing66__O2__H96__seed2021__M4_Cluster_Hard",
+      "single_train": true,
+      "training_attempts": 1,
+      "authorized_engineering_restart": false,
+      "single_test": true,
+      "sha256_verified": true,
+      "validation_selection_verified": true
+    },
+    {
+      "key": "AQBeijing66__O2__H96__seed2021__M4_Cluster_Full",
+      "single_train": true,
+      "training_attempts": 1,
+      "authorized_engineering_restart": false,
+      "single_test": true,
+      "sha256_verified": true,
+      "validation_selection_verified": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__O2__H96__seed2021__M4_Dense_Exact",
+      "single_train": true,
+      "training_attempts": 1,
+      "authorized_engineering_restart": false,
+      "single_test": true,
+      "sha256_verified": true,
+      "validation_selection_verified": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__O2__H96__seed2021__M4_Cluster_Hard",
+      "single_train": true,
+      "training_attempts": 1,
+      "authorized_engineering_restart": false,
+      "single_test": true,
+      "sha256_verified": true,
+      "validation_selection_verified": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__O2__H96__seed2021__M4_Cluster_Full",
+      "single_train": true,
+      "training_attempts": 1,
+      "authorized_engineering_restart": false,
+      "single_test": true,
+      "sha256_verified": true,
+      "validation_selection_verified": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__RealBlock__H96__seed2021__M4_Dense_Exact",
+      "single_train": true,
+      "training_attempts": 1,
+      "authorized_engineering_restart": false,
+      "single_test": true,
+      "sha256_verified": true,
+      "validation_selection_verified": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__RealBlock__H96__seed2021__M4_Cluster_Hard",
+      "single_train": true,
+      "training_attempts": 1,
+      "authorized_engineering_restart": false,
+      "single_test": true,
+      "sha256_verified": true,
+      "validation_selection_verified": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__RealBlock__H96__seed2021__M4_Cluster_Full",
+      "single_train": true,
+      "training_attempts": 1,
+      "authorized_engineering_restart": false,
+      "single_test": true,
+      "sha256_verified": true,
+      "validation_selection_verified": true
+    },
+    {
+      "key": "AQBeijing66__O2__H96__seed2022__M4_Dense_Exact",
+      "single_train": true,
+      "training_attempts": 1,
+      "authorized_engineering_restart": false,
+      "single_test": true,
+      "sha256_verified": true,
+      "validation_selection_verified": true
+    },
+    {
+      "key": "AQBeijing66__O2__H96__seed2022__M4_Cluster_Full",
+      "single_train": true,
+      "training_attempts": 1,
+      "authorized_engineering_restart": false,
+      "single_test": true,
+      "sha256_verified": true,
+      "validation_selection_verified": true
+    },
+    {
+      "key": "AQBeijing66__O2__H96__seed2023__M4_Dense_Exact",
+      "single_train": true,
+      "training_attempts": 1,
+      "authorized_engineering_restart": false,
+      "single_test": true,
+      "sha256_verified": true,
+      "validation_selection_verified": true
+    },
+    {
+      "key": "AQBeijing66__O2__H96__seed2023__M4_Cluster_Full",
+      "single_train": true,
+      "training_attempts": 1,
+      "authorized_engineering_restart": false,
+      "single_test": true,
+      "sha256_verified": true,
+      "validation_selection_verified": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__O2__H96__seed2022__M4_Dense_Exact",
+      "single_train": true,
+      "training_attempts": 1,
+      "authorized_engineering_restart": false,
+      "single_test": true,
+      "sha256_verified": true,
+      "validation_selection_verified": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__O2__H96__seed2022__M4_Cluster_Full",
+      "single_train": true,
+      "training_attempts": 1,
+      "authorized_engineering_restart": false,
+      "single_test": true,
+      "sha256_verified": true,
+      "validation_selection_verified": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__O2__H96__seed2023__M4_Dense_Exact",
+      "single_train": true,
+      "training_attempts": 1,
+      "authorized_engineering_restart": false,
+      "single_test": true,
+      "sha256_verified": true,
+      "validation_selection_verified": true
+    },
+    {
+      "key": "AQBeijing_Heldout66__O2__H96__seed2023__M4_Cluster_Full",
+      "single_train": true,
+      "training_attempts": 1,
+      "authorized_engineering_restart": false,
+      "single_test": true,
+      "sha256_verified": true,
+      "validation_selection_verified": true
+    }
+  ]
+}

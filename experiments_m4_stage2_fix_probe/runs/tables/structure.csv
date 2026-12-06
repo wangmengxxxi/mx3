@@ -1,0 +1,9 @@
+dataset,scenario,model,active_clusters,dead_clusters,total_clusters,coupling_margin
+Weather,O2,M4_Cluster_Hard,5,2,7,
+Weather,O2,M4_Cluster_Full,7,0,7,
+AQBeijing66,O2,M4_Cluster_Hard,8,3,11,0.4388234620369646
+AQBeijing66,O2,M4_Cluster_Full,10,1,11,0.3963797954012088
+AQBeijing_Heldout66,O2,M4_Cluster_Hard,9,2,11,0.4003224706506001
+AQBeijing_Heldout66,O2,M4_Cluster_Full,11,0,11,0.34032569694441167
+AQBeijing_Heldout66,RealBlock,M4_Cluster_Hard,10,1,11,0.32130914607552014
+AQBeijing_Heldout66,RealBlock,M4_Cluster_Full,11,0,11,0.4191285033222713

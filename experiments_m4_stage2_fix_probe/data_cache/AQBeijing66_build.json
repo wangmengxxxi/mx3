@@ -1,0 +1,36 @@
+{
+  "shape": [
+    35064,
+    66
+  ],
+  "stations": [
+    "Aotizhongxin",
+    "Changping",
+    "Dongsi",
+    "Guanyuan",
+    "Shunyi",
+    "Wanliu"
+  ],
+  "columns": [
+    "PM2.5",
+    "PM10",
+    "SO2",
+    "NO2",
+    "CO",
+    "O3",
+    "TEMP",
+    "PRES",
+    "DEWP",
+    "RAIN",
+    "WSPM"
+  ],
+  "missing": {
+    "Aotizhongxin": 7190,
+    "Changping": 5026,
+    "Dongsi": 7522,
+    "Guanyuan": 5198,
+    "Shunyi": 8040,
+    "Wanliu": 6324
+  },
+  "zip_sha256": "b04da438b2f331ac0ffd45aebdfec0d20d2367feb5f6948c4b1f7ce1191e33c4"
+}

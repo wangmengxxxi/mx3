@@ -1,0 +1,27 @@
+EPOCH {"key": "Weather__O2__H96__seed2021__M4_Dense_Exact", "epoch": 0, "stage": "Epoch0", "val_mae": 0.33134327406024694, "best_epoch": 0, "seconds": 0.6455129000096349, "task": 0.0, "rec": 0.0, "structure": 0.0, "obs_rec": 0.0, "stage1_best_epoch": null, "lr_groups": [], "route_change_fraction": null}
+EPOCH {"key": "Weather__O2__H96__seed2021__M4_Dense_Exact", "epoch": 1, "stage": "Stage1", "val_mae": 0.3087547595921912, "best_epoch": 1, "seconds": 3.4341009000054328, "task": 0.0, "rec": 0.18041610236590108, "structure": 0.0, "obs_rec": 0.08660251158289611, "stage1_best_epoch": 1, "lr_groups": [0.002], "route_change_fraction": null}
+EPOCH {"key": "Weather__O2__H96__seed2021__M4_Dense_Exact", "epoch": 2, "stage": "Stage1", "val_mae": 0.30677622012273625, "best_epoch": 2, "seconds": 5.314151700004004, "task": 0.0, "rec": 0.13645151164382696, "structure": 0.0, "obs_rec": 0.06054234996231066, "stage1_best_epoch": 2, "lr_groups": [0.002], "route_change_fraction": null}
+EPOCH {"key": "Weather__O2__H96__seed2021__M4_Dense_Exact", "epoch": 3, "stage": "Stage1", "val_mae": 0.30678892698311594, "best_epoch": 2, "seconds": 7.1629149000073085, "task": 0.0, "rec": 0.1303270796003441, "structure": 0.0, "obs_rec": 0.05904081494857868, "stage1_best_epoch": 2, "lr_groups": [0.002], "route_change_fraction": null}
+EPOCH {"key": "Weather__O2__H96__seed2021__M4_Dense_Exact", "epoch": 4, "stage": "Stage1", "val_mae": 0.3067596196713004, "best_epoch": 4, "seconds": 9.033594100008486, "task": 0.0, "rec": 0.12654410897650653, "structure": 0.0, "obs_rec": 0.05838691388877729, "stage1_best_epoch": 4, "lr_groups": [0.002], "route_change_fraction": null}
+Traceback (most recent call last):
+  File "D:\project\研究生毕业选题\面向受损传感数据的多源时序重叠双聚类预测研究\experiments_m4_stage2_fix_probe\run_experiment.py", line 227, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "D:\project\研究生毕业选题\面向受损传感数据的多源时序重叠双聚类预测研究\experiments_m4_stage2_fix_probe\run_experiment.py", line 207, in main
+    if args.worker:return worker(args.worker)
+                          ^^^^^^^^^^^^^^^^^^^
+  File "D:\project\研究生毕业选题\面向受损传感数据的多源时序重叠双聚类预测研究\experiments_m4_stage2_fix_probe\run_experiment.py", line 202, in worker
+    model,_=train(job,data,d);evaluate_once(model,job,data,d)
+            ^^^^^^^^^^^^^^^^^
+  File "D:\project\研究生毕业选题\面向受损传感数据的多源时序重叠双聚类预测研究\experiments_m4_stage2_fix_probe\run_experiment.py", line 81, in train
+    if hasattr(model.collab,'memberships'):stage1_route=model.collab.memberships().detach().gt(0)
+                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\project\研究生毕业选题\面向受损传感数据的多源时序重叠双聚类预测研究\experiments_m4_stage2_fix_probe\models.py", line 37, in memberships
+    if self.variant!='M4_Cluster_Hard':return super().memberships()
+                                              ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\project\研究生毕业选题\面向受损传感数据的多源时序重叠双聚类预测研究\experiments_m4_stage2_fix_probe\inherited_models.py", line 69, in memberships
+    score=F.normalize(self.E,dim=-1)@F.normalize(self.P,dim=-1).T
+                      ^^^^^^
+  File "D:\Miniconda3\envs\pytorch\Lib\site-packages\torch\nn\modules\module.py", line 1968, in __getattr__
+    raise AttributeError(
+AttributeError: 'Collaborator' object has no attribute 'E'

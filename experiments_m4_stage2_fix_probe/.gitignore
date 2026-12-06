@@ -1,0 +1,7 @@
+/data_cache/*.csv
+/data_cache/*.pt
+/runs/cache/
+/runs/mpl_cache/
+__pycache__/
+*.pyc
+!/runs/audit/*.bootstrap_indices.npz

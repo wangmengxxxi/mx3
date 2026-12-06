@@ -1,0 +1,11 @@
+EPOCH {"key": "AQBeijing66__O2__H96__seed2023__M1_Ch3_Clip", "epoch": 1, "stage": "Base", "val_mae": 0.6191592020541534, "best_epoch": 1, "seconds": 6.270854099988355, "task": 0.5680274924370631, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "AQBeijing66__O2__H96__seed2023__M1_Ch3_Clip", "epoch": 2, "stage": "Base", "val_mae": 0.6165879218056816, "best_epoch": 2, "seconds": 11.275144999992335, "task": 0.552253782593143, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "AQBeijing66__O2__H96__seed2023__M1_Ch3_Clip", "epoch": 3, "stage": "Base", "val_mae": 0.6126590872626649, "best_epoch": 3, "seconds": 16.253479499995592, "task": 0.5466631825681756, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "AQBeijing66__O2__H96__seed2023__M1_Ch3_Clip", "epoch": 4, "stage": "Base", "val_mae": 0.6122513739444163, "best_epoch": 4, "seconds": 21.23454779999156, "task": 0.5422756812335309, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "AQBeijing66__O2__H96__seed2023__M1_Ch3_Clip", "epoch": 5, "stage": "Base", "val_mae": 0.6270378805950637, "best_epoch": 4, "seconds": 26.192928299991763, "task": 0.5399491165945043, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "AQBeijing66__O2__H96__seed2023__M1_Ch3_Clip", "epoch": 6, "stage": "Base", "val_mae": 0.6020178436621398, "best_epoch": 6, "seconds": 31.2019508999947, "task": 0.5366779270908595, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "AQBeijing66__O2__H96__seed2023__M1_Ch3_Clip", "epoch": 7, "stage": "Base", "val_mae": 0.6190579332379577, "best_epoch": 6, "seconds": 36.210331599999336, "task": 0.533915199222365, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "AQBeijing66__O2__H96__seed2023__M1_Ch3_Clip", "epoch": 8, "stage": "Base", "val_mae": 0.6250205009848655, "best_epoch": 6, "seconds": 41.20725349998975, "task": 0.5322154418648225, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "AQBeijing66__O2__H96__seed2023__M1_Ch3_Clip", "epoch": 9, "stage": "Base", "val_mae": 0.6207302764950047, "best_epoch": 6, "seconds": 46.193161799994414, "task": 0.5293793857721758, "rec": 0.0, "structure": 0.0}
+EPOCH {"key": "AQBeijing66__O2__H96__seed2023__M1_Ch3_Clip", "epoch": 10, "stage": "Base", "val_mae": 0.6032784591717517, "best_epoch": 6, "seconds": 51.15904389999923, "task": 0.5287639606373472, "rec": 0.0, "structure": 0.0}
+TEST_LOCKED AQBeijing66__O2__H96__seed2023__M1_Ch3_Clip 0.807690419883004 1.0537377359748406
